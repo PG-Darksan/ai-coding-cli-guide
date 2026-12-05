@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-coding-cli-guide.hisator-notebook.com/sitemap.xml
