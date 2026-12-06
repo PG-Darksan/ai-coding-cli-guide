@@ -63,7 +63,7 @@
 
         <p class="hero-lead">
           OpenAI <strong>Codex</strong>、Anthropic <strong>Claude Code</strong>、Google <strong>Antigravity</strong> の3大AIコーディングエージェントを横断解説。
-          スラッシュコマンドの即時検索・コピー、3ツール同時生成できる MCP 設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ・ショートカットまでを実務目線で網羅
+          スラッシュコマンドの検索・コピー、3ツール分を同時に出す MCP 設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ・ショートカットをまとめた
         </p>
 
         <div class="hero-stats" aria-label="収録データ数">
@@ -96,7 +96,7 @@
               <span class="platform-vendor">OpenAI</span>
             </div>
             <p class="platform-summary">
-              TOML ベースの一貫した設定と OS サンドボックスを強みに、CLI・ChatGPT Desktop・IDE・Codex Cloud 間で MCP や Skills をシームレス共有。<code>mcp_tool</code> フックや Worktree 分離にも対応。
+              TOML ベースの一貫した設定と OS サンドボックスを強みに、CLI・ChatGPT Desktop・IDE・Codex Cloud 間で MCP や Skills を共有。<code>mcp_tool</code> フックや Worktree 分離にも対応。
             </p>
             <dl class="platform-specs">
               <div class="platform-spec-row"><dt>CLI / 設定</dt><dd>codex · ~/.codex/config.toml</dd></div>
@@ -118,7 +118,7 @@
               <span class="platform-vendor">Anthropic</span>
             </div>
             <p class="platform-summary">
-              圧倒的なコマンド群と20種超の Hooks・Auto Mode 分類器・MCP Tool Search 遅延読込・WebSocket Channels・<code>/batch</code> 並列 worktree 実行・自身を MCP 化する <code>claude mcp serve</code> まで完備。
+              多数のコマンドと20種超の Hooks・Auto Mode 分類器・MCP Tool Search 遅延読込・WebSocket Channels・<code>/batch</code> 並列 worktree 実行・自身を MCP 化する <code>claude mcp serve</code> まで備える。
             </p>
             <dl class="platform-specs">
               <div class="platform-spec-row"><dt>CLI / 設定</dt><dd>claude · ~/.claude/settings.json</dd></div>
@@ -938,9 +938,9 @@ agy -p --sandbox \
           <article class="editorial-card">
             <h3>2. シーン別・おすすめの使い分け指針</h3>
             <ul class="editorial-list">
-              <li><strong>堅牢な差分レビュー＆TOML統一管理：</strong> Codex の <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが快適。</li>
-              <li><strong>細粒度 Hooks・CI 自動化・大規模一括移行：</strong> Claude Code の <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が強力。</li>
-              <li><strong>仕様詰め・実ブラウザ検証・大規模並列設計：</strong> Antigravity の <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が圧倒的。</li>
+              <li><strong>堅牢な差分レビュー＆TOML統一管理：</strong> Codex の <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが向く。</li>
+              <li><strong>細粒度 Hooks・CI 自動化・大規模一括移行：</strong> Claude Code の <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が向く。</li>
+              <li><strong>仕様詰め・実ブラウザ検証・大規模並列設計：</strong> Antigravity の <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が向く。</li>
             </ul>
           </article>
 
