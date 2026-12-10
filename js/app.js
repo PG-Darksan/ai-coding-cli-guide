@@ -1,7 +1,7 @@
 /* ==========================================================================
    AI Coding CLI Reference — Interactive App Controller
    Focused tabbed reference, paginated command explorer, MCP config builder,
-   Trivia-compatible HisatorNotebook ad modal (30 min), and daily visitor counter
+   single ad slot with HisatorNotebook UID ad-free, and daily visitor counter
    ========================================================================== */
 
 (() => {
@@ -96,7 +96,7 @@
         document.execCommand('copy');
         document.body.removeChild(ta);
       }
-      showToast(label ? `「${label}」をコピーしました` : 'クリップボードにコピーしました');
+      showToast(label ? `「${label}」をコピーした` : 'クリップボードにコピーした');
     } catch {
       showToast('コピーに失敗（手動で選択）');
     }
@@ -444,7 +444,7 @@
     if (list.length === 0) {
       host.innerHTML = `
         <div class="empty-state">
-          <p>条件に一致するスラッシュコマンドが見つかりませんでした。</p>
+          <p>条件に一致するスラッシュコマンドが無い</p>
           <button type="button" class="platform-filter-btn" id="empty-reset-btn">条件をリセット</button>
         </div>`;
       const emptyBtn = document.getElementById('empty-reset-btn');
@@ -823,7 +823,7 @@
     });
 
     if (filtered.length === 0) {
-      tbody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:var(--ink-muted);padding:28px;">一致する内蔵ツールがありません。</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:var(--ink-muted);padding:28px;">一致する内蔵ツールが無い</td></tr>`;
       return;
     }
 
@@ -974,29 +974,21 @@
       });
   }
 
-  /* -------------------- HisatorNotebook 30-Min Ad Modal & UID Ad-Free -------------------- */
+  /* -------------------- Single Ad Slot & HisatorNotebook UID Ad-Free -------------------- */
   let activeModalName = null;
   let lastFocusedEl = null;
-  let currentAdIsPreview = false;
 
   function getModalEl(name) {
-    if (name === 'ad') return document.getElementById('dialog-ad-popup');
     if (name === 'adfree') return document.getElementById('dialog-adfree');
     return null;
   }
 
   function closeModal(opts = {}) {
     if (!activeModalName) return;
-    const closingName = activeModalName;
-    const wasPreview = currentAdIsPreview;
-    const el = getModalEl(closingName);
+    const el = getModalEl(activeModalName);
     if (el) el.hidden = true;
     activeModalName = null;
     document.body.style.overflow = '';
-
-    if (closingName === 'ad' && !wasPreview && licenseApi && typeof licenseApi.recordAdDismissed === 'function') {
-      licenseApi.recordAdDismissed();
-    }
 
     if (opts.restoreFocus !== false && lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
       try {
@@ -1006,37 +998,6 @@
       }
     }
     lastFocusedEl = null;
-  }
-
-  function openAdPopup(opts = {}) {
-    const preview = opts.preview === true;
-    if (!preview && licenseApi && licenseApi.getStatus().isAdFree) return;
-    if (activeModalName === 'adfree' && !preview) return; // Don't interrupt UID entry
-
-    if (activeModalName && activeModalName !== 'ad') {
-      closeModal({ restoreFocus: false });
-    }
-
-    const dialog = getModalEl('ad');
-    if (!dialog) return;
-    lastFocusedEl = document.activeElement;
-    currentAdIsPreview = preview;
-
-    const dismissBtn = document.getElementById('ad-popup-dismiss-btn');
-    if (dismissBtn) {
-      dismissBtn.textContent = preview ? '閉じる（プレビュー）' : '閉じる（次は30分後）';
-    }
-
-    dialog.hidden = false;
-    activeModalName = 'ad';
-    document.body.style.overflow = 'hidden';
-
-    if (!preview && licenseApi && typeof licenseApi.recordAdShown === 'function') {
-      licenseApi.recordAdShown();
-    }
-
-    const titleEl = document.getElementById('dialog-ad-title');
-    if (titleEl) titleEl.focus();
   }
 
   function openAdFreeDialog() {
@@ -1058,17 +1019,14 @@
     const lic = licenseApi ? licenseApi.getStatus() : { plan: 'free', isAdFree: false };
     const adFree = Boolean(lic.isAdFree);
 
-    const headerAdBtn = document.getElementById('header-ad-btn');
-    if (headerAdBtn) headerAdBtn.hidden = adFree;
+    const adSlot = document.getElementById('ad-slot');
+    if (adSlot) adSlot.hidden = adFree;
 
     const footerLicBtn = document.getElementById('footer-license-btn');
     if (footerLicBtn) {
       footerLicBtn.textContent = adFree ? `Hisator ${String(lic.plan || 'pro').toUpperCase()}（広告非表示）` : '広告非表示';
     }
 
-    if (adFree && activeModalName === 'ad') {
-      closeModal({ restoreFocus: true });
-    }
     if (activeModalName === 'adfree') {
       renderAdFreeDialog();
     }
@@ -1094,13 +1052,13 @@
     const lic = licenseApi ? licenseApi.getStatus() : { plan: 'free', isAdFree: false, uid: null, verifiedAt: null, reason: null };
     const planLabel = String(lic.plan || 'free').toUpperCase();
 
-    let descText = 'HisatorNotebook に Google アカウントでログインしている方は、Free プランでも利用者 ID (UID) を入力すると広告が非表示になります。';
+    let descText = 'HisatorNotebook に Google アカウントでログイン済みなら、Free プランでも利用者 ID (UID) の入力で広告を非表示にできる';
     if (lic.isAdFree) {
-      descText = `HisatorNotebook ${planLabel} の利用者 ID で広告を非表示にしています。ヘッダー広告と画面中央の広告は表示されません。`;
+      descText = `HisatorNotebook ${planLabel} の利用者 ID で広告を非表示中`;
     } else if (lic.reason === 'lapsed') {
-      descText = '登録した利用者 ID をログイン済みのアカウントとして確認できなくなったため、広告表示に戻りました。';
+      descText = '登録した利用者 ID をログイン済みのアカウントとして確認できず、広告表示に戻った';
     } else if (lic.reason === 'unverified') {
-      descText = 'しばらく利用者 ID を確認できていないため、広告表示に戻っています。オンライン時に自動で再確認します。';
+      descText = '利用者 ID を長く確認できず、広告表示に戻った。接続すると自動で再確認する';
     }
 
     const metaItems = [];
@@ -1109,17 +1067,6 @@
     }
     if (lic.verifiedAt) {
       metaItems.push(`<li>最終確認：${escapeHtml(formatDateJa(lic.verifiedAt))}</li>`);
-    }
-    if (!lic.isAdFree && licenseApi) {
-      const nextAt = licenseApi.getNextAdAt();
-      if (nextAt) {
-        const diffMin = Math.max(0, Math.ceil((nextAt - Date.now()) / 60000));
-        metaItems.push(
-          diffMin <= 1
-            ? '<li>次回の広告：間もなく画面中央に表示されます（30分に1回）</li>'
-            : `<li>次回の広告まで：約 ${diffMin} 分（30分に1回、画面中央に表示）</li>`
-        );
-      }
     }
 
     body.innerHTML = `
@@ -1135,11 +1082,10 @@
       <form class="license-form" id="license-uid-form" novalidate>
         <label for="license-uid-input">HisatorNotebook の利用者 ID (UID)</label>
         <input type="text" id="license-uid-input" value="${escapeHtml(lic.uid || '')}" placeholder="利用者 ID を貼り付け" autocomplete="off" spellcheck="false">
-        <p class="license-how-to">HisatorNotebook の設定 →「Google アカウント」にある「利用者 ID (UID)」をコピーして貼り付けてください。</p>
+        <p class="license-how-to">HisatorNotebook の設定 →「Google アカウント」の「利用者 ID (UID)」をコピーして貼り付け</p>
         <p class="license-feedback" id="license-feedback" hidden></p>
         <div class="license-actions-row">
           <button type="submit" class="ad-btn ad-btn-primary" id="license-submit-btn">確認して広告を非表示にする</button>
-          ${!lic.isAdFree ? '<button type="button" class="ad-btn ad-btn-secondary" id="license-preview-ad-btn">画面中央の広告をプレビュー</button>' : ''}
         </div>
       </form>
     `;
@@ -1148,13 +1094,6 @@
     if (clearBtn && licenseApi) {
       clearBtn.addEventListener('click', () => {
         licenseApi.clearUid();
-      });
-    }
-
-    const previewBtn = document.getElementById('license-preview-ad-btn');
-    if (previewBtn) {
-      previewBtn.addEventListener('click', () => {
-        openAdPopup({ preview: true });
       });
     }
 
@@ -1185,18 +1124,18 @@
 
         if (res.ok) {
           const verifiedPlan = String(res.status?.plan || 'free').toUpperCase();
-          showToast(`HisatorNotebook ${verifiedPlan} を確認しました。広告を非表示にしました。`);
+          showToast(`HisatorNotebook ${verifiedPlan} を確認。広告を非表示にした`);
           renderAdFreeDialog();
           return;
         }
 
         const errorMap = {
-          empty: '利用者 ID (UID) を入力してください。',
-          format: '利用者 ID の形式が正しくありません。HisatorNotebook からコピーした ID をそのまま貼り付けてください。',
-          'not-pro': 'この利用者 ID はログイン済みのアカウントではありません。HisatorNotebook の設定 →「Google アカウント」でログインしてから入力してください。',
-          'rate-limit': '確認の回数が多すぎます。1分ほど待ってから再度お試しください。',
-          storage: 'ブラウザの保存領域が利用できないため、登録できません。',
-          network: '確認できませんでした。インターネット接続を確認して、しばらくしてから再度お試しください。'
+          empty: '利用者 ID (UID) を入力',
+          format: '利用者 ID の形式が不正。HisatorNotebook からコピーした ID をそのまま貼り付け',
+          'not-pro': 'この利用者 ID はログイン済みのアカウントではない。HisatorNotebook の設定 →「Google アカウント」でログインしてから入力',
+          'rate-limit': '確認回数が多すぎる。1分ほど待って再試行',
+          storage: 'ブラウザの保存領域が使えないため登録できない',
+          network: '確認できなかった。接続を確認して、しばらくしてから再試行'
         };
         showMsg(errorMap[res.reason] || errorMap.network, true);
       });
@@ -1204,18 +1143,9 @@
   }
 
   function initAdsAndModals() {
-    document.querySelectorAll('[data-open-ad]').forEach((btn) => {
-      btn.addEventListener('click', () => openAdPopup({ preview: true }));
-    });
-
     document.querySelectorAll('[data-open-license]').forEach((btn) => {
       btn.addEventListener('click', () => openAdFreeDialog());
     });
-
-    const adLicenseBtn = document.getElementById('ad-popup-license-btn');
-    if (adLicenseBtn) {
-      adLicenseBtn.addEventListener('click', () => openAdFreeDialog());
-    }
 
     document.querySelectorAll('.modal-overlay').forEach((overlay) => {
       overlay.addEventListener('click', (e) => {
@@ -1234,9 +1164,6 @@
 
     if (licenseApi) {
       licenseApi.onChange(() => applyLicenseUi());
-      licenseApi.setAdTriggerHandler((opts) => {
-        openAdPopup({ preview: opts && opts.preview === true });
-      });
     }
 
     applyLicenseUi();

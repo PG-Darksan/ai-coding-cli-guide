@@ -897,7 +897,7 @@ description: >-
             <article class="editorial-card">
               <span class="tool-tag tool-tag--codex" style="align-self:flex-start;">Codex</span>
               <h3><code>codex exec</code> / <code>review</code></h3>
-              <p>Worktree 分離での自動修正や、ブランチ差分の非対話コードレビューに向いています。</p>
+              <p>Worktree 分離での自動修正や、ブランチ差分の非対話コードレビューに向く</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>bash</span>
@@ -914,7 +914,7 @@ codex review --base main</code></pre>
             <article class="editorial-card">
               <span class="tool-tag tool-tag--claude" style="align-self:flex-start;">Claude Code</span>
               <h3><code>claude -p</code>（パイプ＆予算上限）</h3>
-              <p>標準入力パイプ・JSON 出力・コスト上限指定を組み合わせた CI 自動化に強力です。</p>
+              <p>標準入力パイプ・JSON 出力・コスト上限指定を組み合わせた CI 自動化に向く</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>bash</span>
@@ -931,7 +931,7 @@ git diff | claude -p --bare \
             <article class="editorial-card">
               <span class="tool-tag tool-tag--agy" style="align-self:flex-start;">Antigravity</span>
               <h3><code>agy -p</code>（JSON Schema 強制）</h3>
-              <p>サンドボックス実行と JSON Schema による厳格な構造化出力をそのまま CI へ組み込めます。</p>
+              <p>サンドボックス実行と JSON Schema による厳格な構造化出力をそのまま CI へ組み込める</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>bash</span>
@@ -1006,9 +1006,9 @@ agy -p --sandbox \
             <article class="editorial-card">
               <h3>3. 複数ツール併用時の運用チェックリスト</h3>
               <ul class="editorial-list">
-                <li><strong>シークレットは設定ファイルに直書きしない：</strong> 環境変数参照や OAuth（PKCE / CIMD）を使い、リポジトリ共有時の漏洩を防止します。</li>
-                <li><strong>作業ブランチを分離する：</strong> 並列稼働させる場合は Git Worktree（<code>--worktree</code> 等）を使い、競合を防ぎます。</li>
-                <li><strong>スキル記述は短く保つ：</strong> どのツールでも説明文がコンテキストを消費するため、手順の詳細は <code>references/</code> へ分けます。</li>
+                <li><strong>シークレットは設定ファイルに直書きしない：</strong> 環境変数参照や OAuth（PKCE / CIMD）を使い、リポジトリ共有時の漏洩を防ぐ</li>
+                <li><strong>作業ブランチを分離する：</strong> 並列稼働させる場合は Git Worktree（<code>--worktree</code> 等）で競合を防ぐ</li>
+                <li><strong>スキル記述は短く保つ：</strong> どのツールでも説明文がコンテキストを消費するため、手順の詳細は <code>references/</code> へ分ける</li>
               </ul>
             </article>
           </div>
@@ -1074,51 +1074,6 @@ agy -p --sandbox \
         </button>
       </div>
       <div class="modal-body" id="adfree-dialog-body"></div>
-    </div>
-  </div>
-
-  <!-- ================= Dialog: 30分に1回、画面中央に表示する広告（Trivia 準拠） ================= -->
-  <div class="modal-overlay ad-overlay" id="dialog-ad-popup" role="dialog" aria-modal="true" aria-labelledby="dialog-ad-title" hidden>
-    <div class="modal-panel ad-modal-panel">
-      <div class="ad-hero">
-        <div class="ad-hero-top">
-          <span class="ad-label" id="ad-popup-label">広告 · 30分に1回表示</span>
-          <button type="button" class="modal-close ad-close" data-dialog-close aria-label="閉じる">
-            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-              <path d="M5 5l10 10M15 5 5 15"/>
-            </svg>
-          </button>
-        </div>
-        <div class="ad-hero-brand">
-          <img class="ad-hero-logo" src="./ad/hisator-logo.webp" width="64" height="64" alt="HisatorNotebook" decoding="async">
-          <div>
-            <span class="ad-promo-eyebrow">SPONSORED</span>
-            <p class="ad-hero-name">HisatorNotebook</p>
-          </div>
-        </div>
-        <h2 class="modal-title ad-promo-title" id="dialog-ad-title" tabindex="-1">知識を整理する&#8203;オールインワンAIワークスペース</h2>
-      </div>
-      <div class="modal-body ad-body">
-        <p class="ad-promo-desc">
-          <strong>HisatorNotebook</strong> は、マインドマップ・ノート・PDF/文書編集・動画メモ・AI連携を一つにまとめた学習・仕事向けワークスペースです。
-        </p>
-        <ul class="ad-features">
-          <li>マインドマップ</li>
-          <li>ノート・PDF編集</li>
-          <li>動画メモ</li>
-          <li>AI連携</li>
-        </ul>
-        <div class="ad-promo-actions">
-          <a class="ad-btn ad-btn-primary" id="ad-popup-visit-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook を詳しく見る ↗</a>
-          <button type="button" class="ad-btn ad-btn-secondary" id="ad-popup-license-btn">HisatorNotebook のログインで広告を非表示</button>
-        </div>
-        <p class="ad-promo-note">
-          HisatorNotebook に <strong>ログイン</strong> している方は（Free プランでも可）、広告非表示設定から利用者 ID を登録すると広告が非表示になります。
-        </p>
-        <div class="ad-popup-footer">
-          <button type="button" class="ad-btn ad-btn-ghost" id="ad-popup-dismiss-btn" data-dialog-close>閉じる（次は30分後）</button>
-        </div>
-      </div>
     </div>
   </div>
 

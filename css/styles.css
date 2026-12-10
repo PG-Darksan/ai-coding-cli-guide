@@ -305,50 +305,6 @@ pre {
   border: 1px solid var(--border-subtle);
 }
 
-/* Header Ad Button (Trivia-identical HisatorNotebook pill) */
-.ad-header-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  height: 34px;
-  padding: 3px 10px 3px 5px;
-  border-radius: 999px;
-  border: 1.5px solid #0E1F3D;
-  background-color: #12264A;
-  background-image: linear-gradient(135deg, #0E1F3D 0%, #1B3A6B 100%);
-  color: #FFFFFF;
-  font-size: 12.5px;
-  font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
-  flex-shrink: 0;
-  transition: filter 0.15s ease, transform 0.15s ease;
-}
-
-.ad-header-btn:hover {
-  filter: brightness(1.14);
-  transform: translateY(-1px);
-}
-
-.ad-header-logo {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  object-fit: cover;
-  box-shadow: 0 0 0 1.5px rgba(214, 170, 92, 0.9);
-}
-
-.ad-header-tag {
-  padding: 1px 5px;
-  border-radius: 4px;
-  background-color: rgba(255, 255, 255, 0.18);
-  color: #F1DDB0;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-}
-
 .theme-toggle {
   display: inline-flex;
   align-items: center;
@@ -1695,7 +1651,7 @@ pre {
 }
 
 /* ==========================================================================
-   Modals: 30-Min Center Ad Popup & Ad-Free UID Dialog (Trivia Style)
+   Modal: Ad-Free UID Dialog (Trivia Style)
    ========================================================================== */
 
 .modal-overlay {
@@ -1782,135 +1738,6 @@ pre {
   padding: 20px;
 }
 
-/* Center Ad Modal (Trivia-identical HisatorNotebook theme) */
-.ad-modal-panel {
-  max-width: 460px;
-  overflow: hidden;
-}
-
-.ad-hero {
-  padding: 16px 20px 20px;
-  color: #FFFFFF;
-  background-color: #12264A;
-  background-image:
-    radial-gradient(circle at 92% -10%, rgba(214, 170, 92, 0.22) 0 20%, transparent 21%),
-    linear-gradient(135deg, #0E1F3D 0%, #1B3A6B 100%);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-.ad-hero-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.ad-label {
-  display: inline-block;
-  padding: 2px 10px;
-  border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  color: #FFFFFF;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
-.ad-close {
-  border-color: rgba(255, 255, 255, 0.28);
-  color: #FFFFFF;
-}
-
-.ad-close:hover {
-  background: rgba(255, 255, 255, 0.16);
-  color: #FFFFFF;
-}
-
-.ad-hero-brand {
-  margin-top: 14px;
-  display: flex;
-  align-items: center;
-  gap: 13px;
-}
-
-.ad-hero-logo {
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  object-fit: cover;
-  box-shadow: 0 0 0 2px rgba(214, 170, 92, 0.88), 0 6px 18px rgba(0, 0, 0, 0.32);
-}
-
-.ad-promo-eyebrow {
-  display: block;
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  color: #E3C27E;
-}
-
-.ad-hero-name {
-  margin: 2px 0 0;
-  font-size: 19px;
-  font-weight: 800;
-  line-height: 1.2;
-  color: #FFFFFF;
-}
-
-.ad-promo-title {
-  margin: 14px 0 0;
-  font-size: 17.5px;
-  font-weight: 800;
-  line-height: 1.45;
-  color: #FFFFFF;
-  word-break: keep-all;
-  overflow-wrap: anywhere;
-}
-
-.ad-body {
-  padding: 20px;
-}
-
-.ad-promo-desc {
-  margin: 0 0 14px;
-  font-size: 14px;
-  color: var(--ink-primary);
-  line-height: 1.7;
-}
-
-.ad-features {
-  margin: 0 0 18px;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.ad-features li {
-  padding: 4px 11px;
-  border-radius: 999px;
-  background-color: #EEF2F8;
-  border: 1px solid #C9D4E6;
-  font-size: 12px;
-  font-weight: 700;
-  color: #12264A;
-}
-
-[data-theme="dark"] .ad-features li {
-  background-color: rgba(107, 168, 255, 0.14);
-  border-color: rgba(107, 168, 255, 0.28);
-  color: #cfe0ff;
-}
-
-.ad-promo-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
 .ad-btn {
   display: inline-flex;
   align-items: center;
@@ -1943,36 +1770,6 @@ pre {
 
 .ad-btn-secondary:hover {
   background: var(--bg-well);
-}
-
-.ad-btn-ghost {
-  width: auto;
-  padding: 7px 14px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-well);
-  color: var(--ink-secondary);
-  font-size: 12.6px;
-}
-
-.ad-btn-ghost:hover {
-  border-color: var(--border-strong);
-  color: var(--ink-primary);
-}
-
-.ad-promo-note {
-  margin: 14px 0 0;
-  padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  background: var(--bg-well);
-  font-size: 12.4px;
-  color: var(--ink-secondary);
-  line-height: 1.6;
-}
-
-.ad-popup-footer {
-  margin-top: 14px;
-  display: flex;
-  justify-content: flex-end;
 }
 
 /* Ad-Free UID Modal Body */
@@ -2142,17 +1939,6 @@ pre {
   .header-search-trigger {
     width: 34px;
     padding: 0;
-    justify-content: center;
-  }
-
-  .ad-header-name,
-  .ad-header-tag {
-    display: none;
-  }
-
-  .ad-header-btn {
-    padding: 3px;
-    width: 34px;
     justify-content: center;
   }
 
