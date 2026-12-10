@@ -3,17 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Codex・Claude Code・Antigravity 完全リファレンス — スラッシュコマンド・MCP・Hooks・Skills ガイド</title>
-  <meta name="description" content="OpenAI Codex CLI、Anthropic Claude Code、Google Antigravity のスラッシュコマンド、MCP（Model Context Protocol）設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ、ショートカットを見やすく整理した日本語リファレンス。">
-  <meta property="og:title" content="Codex・Claude Code・Antigravity 完全リファレンス">
-  <meta property="og:description" content="3大AIコーディングエージェントのスラッシュコマンド・MCP設定ジェネレーター・内蔵ツール・Hooks・Skills・CLIフラグをわかりやすく比較＆検索。">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ai-coding-cli-guide.hisator-notebook.com/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Codex・Claude Code・Antigravity 完全リファレンス">
-  <meta name="twitter:description" content="3大AIコーディングエージェントのスラッシュコマンド・MCP設定ビルダー・Hooks・Skills・CLIフラグの日本語リファレンス。">
+  <title>Codex・Claude Code・Antigravity 比較リファレンス</title>
+  <meta name="description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
   <link rel="canonical" href="https://ai-coding-cli-guide.hisator-notebook.com/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI CLI 徹底リファレンス","url":"https://ai-coding-cli-guide.hisator-notebook.com/","description":"OpenAI Codex・Anthropic Claude Code・Google Antigravity のスラッシュコマンド・MCP・内蔵ツール・Hooks・Skills・CLIフラグをわかりやすくまとめた日本語リファレンスサイト。","inLanguage":"ja"}</script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Codex・Claude Code・Antigravity 比較リファレンス">
+  <meta property="og:description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
+  <meta property="og:url" content="https://ai-coding-cli-guide.hisator-notebook.com/">
+  <meta property="og:site_name" content="AI CLI リファレンス">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://ai-coding-cli-guide.hisator-notebook.com/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Codex・Claude Code・Antigravity 比較リファレンス">
+  <meta name="twitter:description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AI CLI リファレンス",
+    "url": "https://ai-coding-cli-guide.hisator-notebook.com/",
+    "description": "OpenAI Codex・Anthropic Claude Code・Google Antigravity のスラッシュコマンド・MCP 設定・内蔵ツール・Hooks・Skills・CLI フラグを横断して引ける非公式の日本語リファレンス",
+    "inLanguage": "ja"
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,19 +55,6 @@
           <kbd>/</kbd>
         </button>
 
-        <button
-          type="button"
-          class="ad-header-btn"
-          id="header-ad-btn"
-          data-open-ad
-          aria-label="広告：HisatorNotebook のご紹介を見る"
-          title="広告：HisatorNotebook のご紹介を見る"
-        >
-          <img class="ad-header-logo" src="./ad/hisator-logo.webp" width="22" height="22" alt="" decoding="async">
-          <span class="ad-header-name">HisatorNotebook</span>
-          <span class="ad-header-tag">広告</span>
-        </button>
-
         <button type="button" class="theme-toggle" id="theme-toggle" aria-label="カラーテーマ切替"></button>
       </div>
     </div>
@@ -63,9 +64,9 @@
   <section class="hero" id="top" aria-labelledby="hero-heading">
     <div class="container">
       <p class="hero-kicker">2026年12月 公式ドキュメント準拠 · 日本語リファレンス</p>
-      <h1 class="hero-title" id="hero-heading">Codex・Claude Code・Antigravity 完全リファレンス</h1>
+      <h1 class="hero-title" id="hero-heading">Codex・Claude Code・Antigravity 比較リファレンス</h1>
       <p class="hero-lead">
-        3大AIコーディングエージェントのコマンド・MCP設定・内蔵ツール・Hooks・Skills・ショートカットを、迷わず引けるように整理しました。下のタブから目的の項目を選べます。
+        OpenAI <strong>Codex</strong>、Anthropic <strong>Claude Code</strong>、Google <strong>Antigravity</strong> の3大AIコーディングエージェントを横断解説。スラッシュコマンドの検索・コピー、3ツール分を同時に出す MCP 設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ・ショートカットを下のタブで切り替えて引ける
       </p>
 
       <div class="platform-trio" aria-label="対象ツール概要">
@@ -78,7 +79,7 @@
             <span class="platform-vendor">OpenAI</span>
           </div>
           <p class="platform-summary">
-            TOML 設定と OS サンドボックスを軸に、CLI・Desktop・Cloud 間で MCP や Skills を統一。
+            TOML 設定と OS サンドボックスを軸に、CLI・Desktop・Cloud 間で MCP や Skills を統一
           </p>
           <dl class="platform-specs">
             <div class="platform-spec-row"><dt>設定</dt><dd>~/.codex/config.toml</dd></div>
@@ -99,7 +100,7 @@
             <span class="platform-vendor">Anthropic</span>
           </div>
           <p class="platform-summary">
-            豊富なコマンド、20種超の Hooks、MCP Tool Search、<code>/batch</code> 並列実行を標準装備。
+            多数のコマンド、20種超の Hooks、MCP Tool Search、<code>/batch</code> 並列実行を備える
           </p>
           <dl class="platform-specs">
             <div class="platform-spec-row"><dt>設定</dt><dd>~/.claude/settings.json</dd></div>
@@ -120,7 +121,7 @@
             <span class="platform-vendor">Google</span>
           </div>
           <p class="platform-summary">
-            <code>/grill-me</code> 設計対話、<code>/swarm</code> 協調並列、実ブラウザ検証、対話 UI 付き MCP Apps に対応。
+            <code>/grill-me</code> 設計対話、<code>/swarm</code> 協調並列、実ブラウザ検証、対話 UI 付き MCP Apps に対応
           </p>
           <dl class="platform-specs">
             <div class="platform-spec-row"><dt>設定</dt><dd>.agents/mcp_config.json</dd></div>
@@ -171,7 +172,7 @@
           <div>
             <h2 class="section-title">3ツール比較・やりたいこと別早見表</h2>
             <p class="section-desc">
-              まず目的の操作に対応するコマンドを引くか、機能・設計思想の違いを一覧で比較できます。コマンドチップはクリックでそのままコピーできます。
+              やりたいこと別のコマンド早見表と、設定ファイル形式・MCP接続とコンテキスト最適化・Skills・Hooks・マルチエージェント機構の比較表。コマンドチップはクリックでコピーできる
             </p>
           </div>
         </div>
@@ -230,7 +231,7 @@
           <div>
             <h2 class="section-title">スラッシュコマンド辞典</h2>
             <p class="section-desc">
-              ツール・カテゴリ・キーワードで必要なコマンドだけをすばやく絞り込めます（ショートカット: <code>/</code> または <code>⌘K</code>）。
+              CLI・Desktop App・バンドルスキル・動的ワークフローまで網羅。ツール別タブ・カテゴリ・キーワード検索（<code>/</code> または <code>⌘K</code>）で即座に絞り込める。
             </p>
           </div>
         </div>
@@ -297,7 +298,7 @@
           <div>
             <h2 class="section-title">MCP（Model Context Protocol）ガイド</h2>
             <p class="section-desc">
-              3大エージェント共通の外部ツール接続規格「MCP」。プリセットから3ツール分の設定を同時生成したり、運用ノウハウと管理コマンドを確認できます。
+              3大エージェント共通の外部ツール接続標準「MCP」の仕組み、設定ファイル形式（TOML / JSON）、コンテキスト肥大を防ぐ遅延ロード設計、OAuth・セキュリティを解説。プリセットから3ツール分の設定を同時に生成でき、管理コマンドも対照できる
             </p>
           </div>
         </div>
@@ -319,7 +320,7 @@
           <div class="mcp-builder" id="mcp-builder">
             <div class="mcp-builder-head">
               <h3 class="mcp-builder-title">3ツール同時生成 MCP 設定ビルダー</h3>
-              <p class="mcp-builder-sub">プリセットを選ぶか任意入力すると、Codex・Claude Code・Antigravity の CLI コマンドと設定ファイルを即時に生成します。</p>
+              <p class="mcp-builder-sub">代表的なプリセットを選ぶか任意のサーバー情報を入力すると、Codex・Claude Code・Antigravity の CLI コマンドと設定ファイルを同時に生成する</p>
             </div>
 
             <div class="mcp-presets" id="mcp-presets" aria-label="人気MCPサーバープリセット"></div>
@@ -494,41 +495,49 @@
           <div class="feature-grid-2">
             <article class="editorial-card">
               <h3>1. コンテキスト肥大を防ぐツール遅延ロード</h3>
-              <p>多数の MCP サーバーを接続するとツール定義だけでトークンを消費します。各ツールの最適化機能を活用しましょう。</p>
+              <p>
+                MCP サーバーを多数つなぐと数十〜数百ツールの JSON Schema が毎ターンのトークンを圧迫する。各ツールは2026年仕様でそれぞれ高度な最適化を備えている。
+              </p>
               <ul class="editorial-list">
-                <li><strong>Antigravity：</strong> 標準でツール定義をディスクにキャッシュし必要時のみ実行。頻用ツールだけ <code>eager: true</code> を指定可能。</li>
-                <li><strong>Claude Code：</strong> <code>ENABLE_TOOL_SEARCH=auto</code> で遅延ロードし <code>ToolSearch</code> で検索。<code>MCP_DISCOVERY_CACHE=1</code> で起動も高速化。</li>
-                <li><strong>Codex：</strong> <code>enabled_tools</code> / <code>disabled_tools</code> で露出ツールを絞り込み可能。</li>
+                <li><strong>Antigravity（Lazy / Eager 分離）:</strong> デフォルトで全 MCP ツールをディスク（<code>~/.gemini/.../mcp/</code>）にキャッシュし、必要時のみ <code>call_mcp_tool</code> で実行。頻用ツールだけ <code>"tools": {"read_query": {"eager": true}}</code> で常時宣言化できる</li>
+                <li><strong>Claude Code（Tool Search &amp; Cache）:</strong> <code>ENABLE_TOOL_SEARCH=auto</code> で大量ツールを遅延化し <code>ToolSearch</code> で検索ロード。<code>MCP_DISCOVERY_CACHE=1</code> で初回接続待ちも省略可能</li>
+                <li><strong>Codex（フィルタ &amp; Instructions）:</strong> <code>enabled_tools</code> / <code>disabled_tools</code> で露出ツールを絞り込み、サーバー初期化時の <code>instructions</code>（先頭512文字）でツール利用方針を伝達する</li>
               </ul>
             </article>
 
             <article class="editorial-card">
-              <h3>2. OAuth 認証（PKCE / CIMD）とセキュリティ</h3>
-              <p>リモート MCP は Streamable HTTP + OAuth 2.0 PKCE が主流となり、平文 API キーを設定ファイルに書かない運用が推奨されます。</p>
+              <h3>2. OAuth 認証（PKCE / CIMD / DCR）とセキュリティ</h3>
+              <p>
+                リモート MCP の主流は Streamable HTTP + OAuth 2.0 PKCE へ移行し、API キーを平文設定ファイルに書かない運用が標準になっている。
+              </p>
               <ul class="editorial-list">
-                <li><strong>自動クライアント登録：</strong> Codex と Antigravity は CIMD / DCR を自動検出し、手動のクライアント ID 発行なしでログイン可能。</li>
-                <li><strong>動的認証：</strong> Antigravity は Google ADC、Claude Code は <code>headersHelper</code> で短命トークンを動的付与可能。</li>
-                <li><strong>信頼保護：</strong> リポジトリ内の MCP 設定は初回クローン時に自動起動されず、承認後に有効化されます。</li>
+                <li><strong>CIMD &amp; DCR 自動登録:</strong> Codex と Antigravity は Client ID Metadata Document（CIMD）や Dynamic Client Registration（RFC 7591）を自動検出し、クライアント ID の手動発行なしに OAuth ログインできる</li>
+                <li><strong>Google ADC / 動的ヘッダー:</strong> Antigravity は <code>"authProviderType": "google_credentials"</code> で GCP 認証を自動付与。Claude Code は <code>headersHelper</code> スクリプトで短命トークンを接続時に動的生成できる</li>
+                <li><strong>ワークスペース信頼保護:</strong> リポジトリ内の <code>.mcp.json</code> や <code>.codex/config.toml</code> はクローン直後には自動起動されず、ユーザーの信頼承認を経て初めて接続される</li>
               </ul>
             </article>
 
             <article class="editorial-card">
               <h3>3. タイムアウト設計とサイレント失敗の回避</h3>
-              <p>初回起動でパッケージ取得や DB 接続を行うサーバーは、既定タイムアウトが短いと無言で失敗することがあります。</p>
+              <p>
+                初回起動時にパッケージ取得や DB 接続を行う MCP サーバーは、デフォルトタイムアウトが短すぎると無言で接続失敗扱いになる。
+              </p>
               <ul class="editorial-list">
-                <li><strong>Codex：</strong> <code>startup_timeout_sec</code> は既定 10秒。重い <code>npx</code> サーバーは 20〜30秒への引き上げが安全。</li>
-                <li><strong>Claude Code：</strong> 環境変数 <code>MCP_TIMEOUT</code>（既定 30秒）で制御。長時間処理は非同期化可能。</li>
-                <li><strong>Antigravity：</strong> <code>timeoutSeconds</code>（既定 180秒 / <code>-1</code> で無制限）や <code>background: "always"</code> を指定可能。</li>
+                <li><strong>Codex:</strong> <code>startup_timeout_sec</code> はデフォルト <strong>10秒</strong>、<code>tool_timeout_sec</code> は <strong>60秒</strong>。重い <code>npx</code> サーバーでは 20〜30秒へ引き上げが定石</li>
+                <li><strong>Claude Code:</strong> 環境変数 <code>MCP_TIMEOUT</code>（デフォルト 30秒）で起動待機時間を制御。長時間実行ツールは自動でバックグラウンド化または MCP Tasks として非同期処理される</li>
+                <li><strong>Antigravity:</strong> <code>timeoutSeconds</code> で接続（既定300秒）とツール実行（既定180秒）を一括指定。<code>-1</code> で無制限、ツール個別に <code>"background": "always"</code> も指定可能</li>
               </ul>
             </article>
 
             <article class="editorial-card">
               <h3>4. ツールを超えた拡張：UI Apps・Channels・ACP</h3>
-              <p>関数呼び出しだけでなく、リッチ UI・外部イベント通知・エディタ間連携まで広がっています。</p>
+              <p>
+                2026年の MCP エコシステムは単純な関数呼び出しを超え、リッチ UI・プッシュ通知・エディタ相互運用まで拡張されている。
+              </p>
               <ul class="editorial-list">
-                <li><strong>MCP Apps（Antigravity）：</strong> <code>ui://</code> リソースでチャット内にインタラクティブ UI を描画。</li>
-                <li><strong>MCP Channels（Claude Code）：</strong> <code>--channels</code> で Discord や Webhook からの通知をセッションへプッシュ。</li>
-                <li><strong>サーバー化：</strong> <code>claude mcp serve</code> で自身を MCP サーバー化、<code>agy acp</code> で外部エディタと接続。</li>
+                <li><strong>MCP Apps（Antigravity App）:</strong> ツールが <code>ui://</code> HTML リソースを返すことで、チャット内カード・サイドパネル・全画面ビューにインタラクティブ UI を描画できる（<code>/mcp-app-development</code> で開発支援）</li>
+                <li><strong>MCP Channels（Claude Code）:</strong> <code>--channels</code> と WebSocket/HTTP サーバーを組み合わせ、Telegram・Discord・Webhook からの外部イベントを進行中セッションへプッシュ通知できる</li>
+                <li><strong>エージェント自身のサーバー化:</strong> Claude Code は <code>claude mcp serve</code> で自身を他クライアントから呼べる MCP サーバーにでき、Antigravity は <code>agy acp</code> で Zed 等の外部エディタと接続する</li>
               </ul>
             </article>
           </div>
@@ -562,7 +571,7 @@
           <div>
             <h2 class="section-title">内蔵ツール・Hooks・Skills・並列実行</h2>
             <p class="section-desc">
-              権限ルールやフック設定で使う正確な内蔵ツール識別名、ライフサイクルフック契約、共通 Agent Skills、マルチエージェント並列実行を整理しています。
+              エージェント本体が持つ内蔵ツール名（権限ルールや Hook Matcher で指定する正確な識別子）、フック契約、Agent Skills 標準、並列実行アーキテクチャを整理
             </p>
           </div>
         </div>
@@ -611,7 +620,7 @@
             <div class="feature-grid-3 details-body">
               <article class="editorial-card">
                 <h3>Claude Code 権限ルール</h3>
-                <p><code>settings.json</code> や <code>--allowedTools</code> で <code>ToolName(specifier)</code> を指定します。</p>
+                <p><code>settings.json</code> や <code>--allowedTools</code> で <code>ToolName(specifier)</code> 形式を指定する</p>
                 <div class="code-block">
                   <div class="code-block-head"><span>.claude/settings.json</span></div>
                   <pre><code>"allow": [
@@ -625,7 +634,7 @@
 
               <article class="editorial-card">
                 <h3>Antigravity 権限ルール</h3>
-                <p>ファイル・コマンド・URL・MCP をアクション単位で明示的に許可・拒否します。</p>
+                <p>ファイル・コマンド・URL・ブラウザ・MCP をアクション単位で明示的に許可／拒否する</p>
                 <div class="code-block">
                   <div class="code-block-head"><span>access_grants / permissions</span></div>
                   <pre><code>read_file(/workspace/src)
@@ -638,7 +647,7 @@ mcp(postgres/read_query)</code></pre>
 
               <article class="editorial-card">
                 <h3>Codex サンドボックス &amp; 承認</h3>
-                <p>OS コンテインメントと <code>execpolicy</code> ルールを組み合わせて制御します。</p>
+                <p>OS コンテインメント（読取専用／作業ツリー書込可）と <code>execpolicy</code> ルールを組み合わせて制御する</p>
                 <div class="code-block">
                   <div class="code-block-head"><span>~/.codex/config.toml</span></div>
                   <pre><code>sandbox_mode = "workspace-write"
@@ -672,7 +681,7 @@ approval_policy = "on-request"
           <div class="feature-grid-3">
             <article class="editorial-card">
               <h3>Codex：編集後に MCP ツール起動</h3>
-              <p>独自の <code>mcp_tool</code> フックで、ファイル編集直後に MCP サーバーへ構造化引数を渡せます。</p>
+              <p>Codex 独自の <code>mcp_tool</code> フックなら、ファイル編集直後に接続済み MCP サーバーへ構造化引数を直接渡せる</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>.codex/hooks.json</span>
@@ -697,7 +706,7 @@ approval_policy = "on-request"
 
             <article class="editorial-card">
               <h3>Claude Code：危険コマンドを遮断</h3>
-              <p><code>matcher</code> と <code>if</code> の2段フィルタで、対象コマンド時のみフックを実行します。</p>
+              <p><code>matcher</code> と <code>if</code> の2段フィルタにより、対象コマンド時のみスクリプトを起動してオーバーヘッドを抑える</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>.claude/settings.json</span>
@@ -764,11 +773,14 @@ approval_policy = "on-request"
           <div class="feature-grid-2">
             <article class="editorial-card">
               <h3>共通標準 <code>SKILL.md</code> の書き方のコツ</h3>
-              <p>3ツールすべてが段階的開示（Progressive Disclosure）を採用しており、通常時は <code>name</code> と <code>description</code> だけを読み込みます。</p>
+              <p>
+                Codex・Claude Code・Antigravity の3ツールすべてが <strong>Progressive Disclosure（段階的開示）</strong> 方式の <code>SKILL.md</code> 形式を採用している。
+                毎ターン読み込まれるのは <code>name</code> と <code>description</code> のみで、該当タスク時のみ本文や <code>references/</code> を展開するためコンテキスト効率に優れる。
+              </p>
               <ul class="editorial-list">
-                <li><strong>除外条件を添える：</strong> <code>description</code> 末尾に「〜には使用しない」と書くと誤発動を防げます。</li>
-                <li><strong>500行以内＆ファイル分離：</strong> 長い資料は <code>references/</code>、定型スクリプトは <code>scripts/</code> に分離します。</li>
-                <li><strong>説明を簡潔に保つ：</strong> Antigravity は Skills・Subagents・MCP 全体で 20,000 トークンの共通予算を持ちます。</li>
+                <li><strong>ネガティブトリガーを書く:</strong> <code>description</code> 末尾に「Don't use for ...」と除外条件を1文添えることで誤発動を防ぐ</li>
+                <li><strong>500行以内＆スクリプト分離:</strong> 長大な手順書は <code>references/</code> へ分割し、定型処理は <code>scripts/</code> に置いてブラックボックス実行させる</li>
+                <li><strong>トークン予算を意識:</strong> Antigravity は Skills・Subagents・MCP ツール全体で 20,000 トークンの共通予算（Rules は別枠 20,000 トークン）を持ち、超過時は記述が長い項目から退避される</li>
               </ul>
             </article>
 
@@ -840,7 +852,7 @@ description: >-
           <div>
             <h2 class="section-title">CLI サブコマンド・CI 実行例・ショートカット</h2>
             <p class="section-desc">
-              ターミナル起動オプション、CI/CD 向けヘッドレス実行例、日々の操作を速くするキーボードショートカットを一覧にまとめています。
+              ターミナルからの起動オプション、CI/CD で使えるヘッドレス・JSON Schema 出力、TUI 操作を加速するキーボードショートカットを一覧化
             </p>
           </div>
         </div>
@@ -964,7 +976,7 @@ agy -p --sandbox \
             <div>
               <h2 class="section-title">設定の相互移行と 3ツール使い分けガイド</h2>
               <p class="section-desc">
-                <code>AGENTS.md</code>・<code>.agents/skills/</code>・Streamable HTTP MCP の3層を揃えておくと、複数ツールの併用や乗り換えがスムーズになります。
+                2026年現在、<code>AGENTS.md</code>・<code>.agents/skills/</code>・Streamable HTTP MCP の3層で互換性が急速に進んでいる。複数ツールを併用・移行する最短構成をまとめた
               </p>
             </div>
           </div>
@@ -973,7 +985,7 @@ agy -p --sandbox \
             <article class="editorial-card">
               <h3>1. 共通資産を1箇所で管理する</h3>
               <p>
-                リポジトリ直下に <strong><code>.agents/skills/</code></strong> と <strong><code>AGENTS.md</code></strong> を整備すると、Codex と Antigravity はそのまま読み込み、Claude Code でも <code>/import</code> や <code>CLAUDE.md</code> からの参照で二重管理を防げます。
+                リポジトリ直下に <strong><code>.agents/skills/</code></strong> と <strong><code>AGENTS.md</code></strong> を整備すると、Codex と Antigravity はそのまま読み込み、Claude Code でも <code>/import</code> やシンボリックリンク・<code>CLAUDE.md</code> からの参照で二重管理を防げる。
               </p>
               <ul class="editorial-list">
                 <li><strong>Codex → Claude Code：</strong> <code>claude import codex --dry-run</code> で設定差分を確認してから取り込み</li>
@@ -985,9 +997,9 @@ agy -p --sandbox \
             <article class="editorial-card">
               <h3>2. シーン別・おすすめの使い分け</h3>
               <ul class="editorial-list">
-                <li><strong>堅牢な差分レビュー＆TOML統一管理（Codex）：</strong> <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが快適。</li>
-                <li><strong>細粒度 Hooks・CI 自動化・一括移行（Claude Code）：</strong> <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が強力。</li>
-                <li><strong>仕様詰め・実ブラウザ検証・並列設計（Antigravity）：</strong> <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が強み。</li>
+                <li><strong>堅牢な差分レビュー＆TOML統一管理（Codex）：</strong> <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが向く。</li>
+                <li><strong>細粒度 Hooks・CI 自動化・大規模一括移行（Claude Code）：</strong> <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が向く。</li>
+                <li><strong>仕様詰め・実ブラウザ検証・大規模並列設計（Antigravity）：</strong> <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が向く。</li>
               </ul>
             </article>
 
@@ -1004,6 +1016,16 @@ agy -p --sandbox \
       </div>
     </section>
   </main>
+
+  <aside class="ad-slot" id="ad-slot" aria-label="広告 HisatorNotebook">
+    <span class="ad-slot-label">広告</span>
+    <img class="ad-slot-logo" src="./ad/hisator-logo.webp" width="32" height="32" alt="" decoding="async">
+    <div class="ad-slot-text">
+      <p class="ad-slot-name">HisatorNotebook</p>
+      <p class="ad-slot-desc">マインドマップ・ノート・PDF・AI を 1 つのアプリに（Windows / Android）</p>
+    </div>
+    <a class="ad-btn ad-btn-secondary ad-slot-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">公式サイト ↗</a>
+  </aside>
 
   <!-- ================= Clean Footer + Visitor Counter ================= -->
   <footer class="site-footer">
@@ -1031,11 +1053,12 @@ agy -p --sandbox \
         <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer" class="footer-link">Claude Code Docs ↗</a>
         <a href="https://antigravity.google/docs/cli/reference/" target="_blank" rel="noopener noreferrer" class="footer-link">Antigravity Docs ↗</a>
         <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer" class="footer-link">MCP ↗</a>
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" class="footer-link">HisatorNotebook (PR)</a>
       </div>
     </div>
     <div class="container footer-meta">
       <span>最終検証：2026年12月 公式ドキュメント基準 · 非公式日本語リファレンス</span>
-      <span>各製品名・商標は OpenAI / Anthropic / Google に帰属します</span>
+      <span>各製品名・商標は OpenAI / Anthropic / Google に帰属</span>
     </div>
   </footer>
 

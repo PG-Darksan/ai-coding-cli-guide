@@ -1536,6 +1536,73 @@ pre {
 }
 
 /* ==========================================================================
+   Single ad slot (after the main content, just above the footer)
+   ========================================================================== */
+
+.ad-slot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto 24px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+}
+
+.ad-slot[hidden] {
+  display: none;
+}
+
+.ad-slot-label {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.ad-slot-logo {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.ad-slot-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.ad-slot-name,
+.ad-slot-desc {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.ad-slot-name {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ad-slot-desc {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.ad-btn.ad-slot-link {
+  flex-shrink: 0;
+  width: auto;
+  padding: 7px 14px;
+  font-size: 12.8px;
+}
+
+@media (max-width: 760px) {
+  .ad-slot {
+    flex-wrap: wrap;
+    margin-inline: 16px;
+  }
+}
+
+/* ==========================================================================
    Clean Footer + Visitor Counter (Trivia Style)
    ========================================================================== */
 

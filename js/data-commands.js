@@ -30,9 +30,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のチャットで使用するモデル（および CLI では推論強度 reasoning effort）を切り替えます。',
+      desc: '現在のチャットで使用するモデル（および CLI では推論強度 reasoning effort）を切り替える',
       example: '/model',
-      note: 'CLI起動時は -m / --model フラグでも上書き可能です。'
+      note: 'CLI起動時は -m / --model フラグでも上書き可能'
     },
     {
       tool: 'codex',
@@ -42,9 +42,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'App',
       kind: 'Built-in',
-      desc: '現在のチャットに適用する推論強度（Reasoning Effort）を選択します。',
+      desc: '現在のチャットに適用する推論強度（Reasoning Effort）を選択する',
       example: '/reasoning',
-      note: '複雑な設計やデバッグでは高め、単純作業では低めを選ぶことで応答速度を最適化できます。'
+      note: '複雑な設計やデバッグでは高め、単純作業では低めを選ぶことで応答速度を最適化できる'
     },
     {
       tool: 'codex',
@@ -54,9 +54,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'カタログ提供の Fast サービスティア（高速推論モード）のオン／オフを切り替えます。',
+      desc: 'カタログ提供の Fast サービスティア（高速推論モード）のオン／オフを切り替える',
       example: '/fast',
-      note: '利用可能なプラン・モデルでのみ表示されます。'
+      note: '利用可能なプラン・モデルでのみ表示される'
     },
     {
       tool: 'codex',
@@ -66,9 +66,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'マルチステップの実装計画を先に設計・合意する Plan モードを切り替えます。',
+      desc: 'マルチステップの実装計画を先に設計・合意する Plan モードを切り替える',
       example: '/plan 認証フローをOAuth2 PKCEに移行する計画を作成',
-      note: '/plan で要件と方針を詰めたあと /goal に渡すと長時間タスクの精度が大きく向上します。'
+      note: '/plan で要件と方針を詰めたあと /goal に渡すと長時間タスクの精度が大きく向上する'
     },
     {
       tool: 'codex',
@@ -78,9 +78,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '完了条件を満たすまで自律的に作業を継続する永続ゴール（Goal モード）を設定・確認します。',
+      desc: '完了条件を満たすまで自律的に作業を継続する永続ゴール（Goal モード）を設定・確認する',
       example: '/goal 全テストがパスするまでJSからTSへ移行する',
-      note: 'Desktop App ではコンポーザー上部に進捗バーが表示され、一時停止・編集・解除が行えます。'
+      note: 'Desktop App ではコンポーザー上部に進捗バーが表示され、一時停止・編集・解除が行える'
     },
     {
       tool: 'codex',
@@ -90,9 +90,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'コマンド実行・ファイル書き込み時の承認ポリシーやサンドボックス設定を変更します。',
+      desc: 'コマンド実行・ファイル書き込み時の承認ポリシーやサンドボックス設定を変更する',
       example: '/permissions',
-      note: 'read-only / workspace-write / danger-full-access や on-request / never ポリシーを制御します。'
+      note: 'read-only / workspace-write / danger-full-access や on-request / never ポリシーを制御する'
     },
     {
       tool: 'codex',
@@ -102,9 +102,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'App',
       kind: 'Built-in',
-      desc: '自動承認レビュー（Automatic Review）が有効な際、直前の拒否に対して1回限りの再試行を承認します。',
+      desc: '自動承認レビュー（Automatic Review）が有効な際、直前の拒否に対して1回限りの再試行を承認する',
       example: '/approve',
-      note: '自動レビューの誤検知時に安全に1ステップだけ通す用途で使います。'
+      note: '自動レビューの誤検知時に安全に1ステップだけ通す用途で使う'
     },
     {
       tool: 'codex',
@@ -114,9 +114,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のセッションID、使用モデル、サンドボックス状態、コンテキスト消費量、レート制限を表示します。',
+      desc: '現在のセッションID、使用モデル、サンドボックス状態、コンテキスト消費量、レート制限を表示する',
       example: '/status',
-      note: 'コンテキスト上限や制限残量を確認したいときに最速です。'
+      note: 'コンテキスト上限や制限残量を確認したいときに最速'
     },
     {
       tool: 'codex',
@@ -126,9 +126,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'アカウントのトークン使用量や課金・クォータ設定を表示します。',
+      desc: 'アカウントのトークン使用量や課金・クォータ設定を表示する',
       example: '/usage',
-      note: 'ChatGPT サインイン利用時に使用枠の確認画面を開きます。'
+      note: 'ChatGPT サインイン利用時に使用枠の確認画面を開く'
     },
     {
       tool: 'codex',
@@ -138,9 +138,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '同じローカルワークスペースのまま、新しい空白チャットを開始します。',
+      desc: '同じローカルワークスペースのまま、新しい空白チャットを開始する',
       example: '/new',
-      note: '別タスクへ切り替える際にコンテキスト汚染を防げます。'
+      note: '別タスクへ切り替える際にコンテキスト汚染を防げる'
     },
     {
       tool: 'codex',
@@ -150,9 +150,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ターミナル表示をクリアし、フレッシュなチャットセッションを開始します。',
+      desc: 'ターミナル表示をクリアし、フレッシュなチャットセッションを開始する',
       example: '/clear',
-      note: '画面のみ消去して会話を維持したい場合は Ctrl+L を使います。'
+      note: '画面のみ消去して会話を維持したい場合は Ctrl+L を使う'
     },
     {
       tool: 'codex',
@@ -162,9 +162,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '保存済みの過去セッション一覧から選択して会話を再開します。',
+      desc: '保存済みの過去セッション一覧から選択して会話を再開する',
       example: '/resume',
-      note: 'シェルからは codex resume [SESSION_ID] でも起動可能です。'
+      note: 'シェルからは codex resume [SESSION_ID] でも起動可能'
     },
     {
       tool: 'codex',
@@ -174,9 +174,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のローカルチャットを新しいチャットまたは独立した Git worktree へ複製（フォーク）します。',
+      desc: '現在のローカルチャットを新しいチャットまたは独立した Git worktree へ複製（フォーク）する',
       example: '/fork',
-      note: '元の履歴を壊さずに別アプローチを試すときに便利です。'
+      note: '元の履歴を壊さずに別の方針を試せる'
     },
     {
       tool: 'codex',
@@ -186,9 +186,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'メインの会話履歴や進行中タスクを中断せずに、一時的なサイドチャットを開きます。',
+      desc: 'メインの会話履歴や進行中タスクを中断せずに、一時的なサイドチャットを開く',
       example: '/side この正規表現のエッジケースだけ教えて',
-      note: 'Claude Code や Antigravity の /btw に相当する機能です。'
+      note: 'Claude Code や Antigravity の /btw に相当する機能'
     },
     {
       tool: 'codex',
@@ -198,9 +198,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'これまでの会話履歴を要約・圧縮し、コンテキストウィンドウの空き容量を確保します。',
+      desc: 'これまでの会話履歴を要約・圧縮し、コンテキストウィンドウの空き容量を確保する',
       example: '/compact',
-      note: '長時間の開発セッションで応答精度が落ち始めたら早めに実行します。'
+      note: '長時間の開発セッションで応答精度が落ち始めたら早めに実行する'
     },
     {
       tool: 'codex',
@@ -210,9 +210,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '現在のチャット（および派生サブエージェント）をアーカイブし一覧から非表示にします。',
+      desc: '現在のチャット（および派生サブエージェント）をアーカイブし一覧から非表示にする',
       example: '/archive',
-      note: '履歴は削除されず、CLI の codex unarchive で復元できます。'
+      note: '履歴は削除されず、CLI の codex unarchive で復元できる'
     },
     {
       tool: 'codex',
@@ -222,9 +222,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '現在のチャットをサイドバー上部にピン留め／解除します。',
+      desc: '現在のチャットをサイドバー上部にピン留め／解除する',
       example: '/pin',
-      note: 'Desktop App では Ctrl+Alt+P でも切り替えられます。'
+      note: 'Desktop App では Ctrl+Alt+P でも切り替えられる'
     },
     {
       tool: 'codex',
@@ -234,9 +234,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '現在のチャットに分かりやすい名前を付けます。',
+      desc: '現在のチャットに分かりやすい名前を付ける',
       example: '/rename auth-migration',
-      note: '後から codex resume や検索で見つけやすくなります。'
+      note: '後から codex resume や検索で見つけやすくなる'
     },
     {
       tool: 'codex',
@@ -246,9 +246,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '新しいチャットを始める前に、プロジェクトに紐付かない通常チャットを選択します。',
+      desc: '新しいチャットを始める前に、プロジェクトに紐付かない通常チャットを選択する',
       example: '/chat',
-      note: 'リポジトリ外の一般的な技術相談を切り替えたいときに使用します。'
+      note: 'リポジトリ外の一般的な技術相談を切り替えたいときに使用する'
     },
     {
       tool: 'codex',
@@ -258,9 +258,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '新しいチャットを開始する対象プロジェクトを選択します。',
+      desc: '新しいチャットを開始する対象プロジェクトを選択する',
       example: '/project',
-      note: 'Desktop App のショートカット Ctrl+Alt+Shift+O でも開けます。'
+      note: 'Desktop App のショートカット Ctrl+Alt+Shift+O でも開ける'
     },
     {
       tool: 'codex',
@@ -270,9 +270,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'App',
       kind: 'Built-in',
-      desc: '選択中のローカルプロジェクト環境でチャットを実行するモードに切り替えます。',
+      desc: '選択中のローカルプロジェクト環境でチャットを実行するモードに切り替える',
       example: '/local',
-      note: '/cloud や /worktree と実行先をシームレスに切り替えられます。'
+      note: '/cloud や /worktree と実行先を切り替えられる'
     },
     {
       tool: 'codex',
@@ -282,9 +282,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'App',
       kind: 'Built-in',
-      desc: 'クラウド実行が利用可能な環境で、チャットを Codex Cloud サンドボックス上で実行します。',
+      desc: 'クラウド実行が利用可能な環境で、チャットを Codex Cloud サンドボックス上で実行する',
       example: '/cloud',
-      note: '完了した差分は CLI から codex apply <TASK_ID> でローカルへ適用できます。'
+      note: '完了した差分は CLI から codex apply <TASK_ID> でローカルへ適用できる'
     },
     {
       tool: 'codex',
@@ -294,9 +294,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'App',
       kind: 'Built-in',
-      desc: 'Codex Cloud 実行時に使用するクラウド環境（コンテナ・依存関係プロファイル）を選択します。',
+      desc: 'Codex Cloud 実行時に使用するクラウド環境（コンテナ・依存関係プロファイル）を選択する',
       example: '/cloud-environment',
-      note: 'リポジトリごとに用意されたクラウドコンテナを切り替えられます。'
+      note: 'リポジトリごとに用意されたクラウドコンテナを切り替えられる'
     },
     {
       tool: 'codex',
@@ -306,9 +306,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'App',
       kind: 'Built-in',
-      desc: '新しい独立した Git worktree を作成し、その中でチャットを実行します。',
+      desc: '新しい独立した Git worktree を作成し、その中でチャットを実行する',
       example: '/worktree',
-      note: 'メインの作業ツリーを汚さずに並列タスクを進められます。CLIでは --worktree フラグを使用。'
+      note: 'メインの作業ツリーを汚さずに並列タスクを進められる。CLIでは --worktree フラグを使用'
     },
     {
       tool: 'codex',
@@ -318,9 +318,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在の CLI セッションを ChatGPT Desktop アプリへ引き継いで続行します。',
+      desc: '現在の CLI セッションを ChatGPT Desktop アプリへ引き継いで続行する',
       example: '/app',
-      note: '差分レビューやブラウザパネルを使いたいときにデスクトップへシームレス移行できます。'
+      note: '差分レビューやブラウザパネルを使いたい時にデスクトップへ移れる'
     },
     {
       tool: 'codex',
@@ -330,9 +330,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在の作業ツリーにおける Git 差分（ステージング・未ステージング変更）を表示します。',
+      desc: '現在の作業ツリーにおける Git 差分（ステージング・未ステージング変更）を表示する',
       example: '/diff',
-      note: 'エージェントの編集内容をターミナル内で素早く目視確認できます。'
+      note: 'エージェントの編集内容をターミナル内で素早く目視確認できる'
     },
     {
       tool: 'codex',
@@ -342,9 +342,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '未コミットの変更やベースブランチとの差分を検査するコードレビューモードを開始します。',
+      desc: '未コミットの変更やベースブランチとの差分を検査するコードレビューモードを開始する',
       example: '/review',
-      note: '非対話実行したい場合はシェルから codex review --uncommitted / --base main を実行します。'
+      note: '非対話実行したい場合はシェルから codex review --uncommitted / --base main を実行する'
     },
     {
       tool: 'codex',
@@ -354,9 +354,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '連携中の IDE で現在開いているファイルや選択範囲をコンテキストに含めます。',
+      desc: '連携中の IDE で現在開いているファイルや選択範囲をコンテキストに含める',
       example: '/ide',
-      note: 'VS Code / Cursor / Xcode の Codex 拡張機能と連動します。'
+      note: 'VS Code / Cursor / Xcode の Codex 拡張機能と連動する'
     },
     {
       tool: 'codex',
@@ -366,9 +366,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'App',
       kind: 'Built-in',
-      desc: 'IDE との共有コンテキスト（開いているファイル・カーソル位置など）のオン／オフを切り替えます。',
+      desc: 'IDE との共有コンテキスト（開いているファイル・カーソル位置など）のオン／オフを切り替える',
       example: '/ide-context',
-      note: 'エディタと並べて使う際に余計なコンテキスト混入を制御できます。'
+      note: 'エディタと並べて使う際に余計なコンテキスト混入を制御できる'
     },
     {
       tool: 'codex',
@@ -378,9 +378,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ファイルやフォルダをファジー検索してプロンプトに明示的に添付します。',
+      desc: 'ファイルやフォルダをファジー検索してプロンプトに明示的に添付する',
       example: '/mention src/api/auth.ts',
-      note: 'プロンプト内で @ を入力しても同様にファイルを添付できます。'
+      note: 'プロンプト内で @ を入力しても同様にファイルを添付できる'
     },
     {
       tool: 'codex',
@@ -390,9 +390,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のプロジェクト構成を解析し、永続ルールファイル AGENTS.md の雛形を自動生成します。',
+      desc: '現在のプロジェクト構成を解析し、永続ルールファイル AGENTS.md の雛形を自動生成する',
       example: '/init',
-      note: 'ビルド・テストコマンドや規約を記載すると毎セッション自動で読み込まれます。'
+      note: 'ビルド・テストコマンドや規約を記載すると毎セッション自動で読み込まれる'
     },
     {
       tool: 'codex',
@@ -402,9 +402,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'App',
       kind: 'Built-in',
-      desc: '現在のチャットで Memories（過去の作業から学習した記憶）を参照・生成するかを切り替えます。',
+      desc: '現在のチャットで Memories（過去の作業から学習した記憶）を参照・生成するかを切り替える',
       example: '/memories',
-      note: '機密性の高い検証や完全に独立した議論をしたいときにオフにできます。'
+      note: '機密性の高い検証や完全に独立した議論をしたいときにオフにできる'
     },
     {
       tool: 'codex',
@@ -414,9 +414,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '接続中の MCP サーバーと利用可能なツール一覧・接続ステータスを表示します。',
+      desc: '接続中の MCP サーバーと利用可能なツール一覧・接続ステータスを表示する',
       example: '/mcp',
-      note: '~/.codex/config.toml と信頼済みプロジェクトの .codex/config.toml を共有読み込みします。'
+      note: '~/.codex/config.toml と信頼済みプロジェクトの .codex/config.toml を共有読み込みする'
     },
     {
       tool: 'codex',
@@ -426,9 +426,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '利用可能な Agent Skills 一覧をブラウズし、現在のタスクに適用するスキルを選択します。',
+      desc: '利用可能な Agent Skills 一覧をブラウズし、現在のタスクに適用するスキルを選択する',
       example: '/skills',
-      note: 'コンポーザー内で $スキル名 と入力してもスキルを直接呼び出せます。'
+      note: 'コンポーザー内で $スキル名 と入力してもスキルを直接呼び出せる'
     },
     {
       tool: 'codex',
@@ -438,9 +438,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '利用可能な連携アプリや外部コネクタ一覧をブラウズ・管理します。',
+      desc: '利用可能な連携アプリや外部コネクタ一覧をブラウズ・管理する',
       example: '/apps',
-      note: 'ChatGPT アカウントに連携された外部ツール群を確認できます。'
+      note: 'ChatGPT アカウントに連携された外部ツール群を確認できる'
     },
     {
       tool: 'codex',
@@ -450,9 +450,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'スキル・MCPサーバー・フックをまとめたプラグインの検索・管理画面を開きます。',
+      desc: 'スキル・MCPサーバー・フックをまとめたプラグインの検索・管理画面を開く',
       example: '/plugins',
-      note: 'CLI サブコマンド codex plugin install / list からも操作可能です。'
+      note: 'CLI サブコマンド codex plugin install / list からも操作可能'
     },
     {
       tool: 'codex',
@@ -462,9 +462,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '設定済みライフサイクルフックのソース確認、新規・変更フックの信頼（Trust）承認、無効化を行います。',
+      desc: '設定済みライフサイクルフックのソース確認、新規・変更フックの信頼（Trust）承認、無効化',
       example: '/hooks',
-      note: 'Codex は非管理フックをハッシュ検証し、/hooks で承認するまで自動実行をブロックします。'
+      note: 'Codex は非管理フックをハッシュ検証し、/hooks で承認するまで自動実行をブロックする'
     },
     {
       tool: 'codex',
@@ -474,9 +474,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'Claude Code や Cursor などの既存設定・指示ファイル・MCP・スキルを Codex へインポートします。',
+      desc: 'Claude Code や Cursor などの既存設定・指示ファイル・MCP・スキルを Codex へインポートする',
       example: '/import',
-      note: '既存環境からの移行コストを最小化できます。'
+      note: '既存環境からの移行コストを最小化できる'
     },
     {
       tool: 'codex',
@@ -486,9 +486,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'バックグラウンドで動作中のターミナルプロセス一覧を表示します。',
+      desc: 'バックグラウンドで動作中のターミナルプロセス一覧を表示する',
       example: '/ps',
-      note: '開発サーバーや長時間テストの稼働状況を確認できます。'
+      note: '開発サーバーや長時間テストの稼働状況を確認できる'
     },
     {
       tool: 'codex',
@@ -498,9 +498,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'バックグラウンドで動作しているターミナルプロセスを停止します。',
+      desc: 'バックグラウンドで動作しているターミナルプロセスを停止する',
       example: '/stop',
-      note: '/ps で確認した不要なバックグラウンドプロセスを安全に終了します。'
+      note: '/ps で確認した不要なバックグラウンドプロセスを安全に終了する'
     },
     {
       tool: 'codex',
@@ -510,9 +510,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'CLI TUI のキーボードショートカットをカスタマイズ（リマップ）します。',
+      desc: 'CLI TUI のキーボードショートカットをカスタマイズ（リマップ）する',
       example: '/keymap',
-      note: '自分のターミナル環境や Emacs/Vim 癖に合わせて割り当てを調整できます。'
+      note: '自分のターミナル環境や Emacs/Vim 癖に合わせて割り当てを調整できる'
     },
     {
       tool: 'codex',
@@ -522,9 +522,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'コンポーザー（入力欄）での Vim モーダル編集モードをオン／オフします。',
+      desc: 'コンポーザー（入力欄）での Vim モーダル編集モードをオン／オフする',
       example: '/vim',
-      note: '外部エディタで長文編集したい場合は Ctrl+G ($EDITOR) も使えます。'
+      note: '外部エディタで長文編集したい場合は Ctrl+G ($EDITOR) も使える'
     },
     {
       tool: 'codex',
@@ -534,9 +534,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Custom',
-      desc: 'カスタムプロンプトを /prompts:名前 形式で実行します（スキルは $名前 または / 候補から実行）。',
+      desc: 'カスタムプロンプトを /prompts:名前 形式で実行（スキルは $名前 または / 候補から実行）',
       example: '/prompts:release-notes v2.4',
-      note: '繰り返し使うチーム共通プロンプトは .agents/skills/ へ移行するのが2026年の推奨構成です。'
+      note: '繰り返し使うチーム共通プロンプトは .agents/skills/ へ移行するのが2026年の推奨構成'
     },
     {
       tool: 'codex',
@@ -546,9 +546,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'フィードバック送信ダイアログを開きます（必要に応じてセッションログ添付可）。',
+      desc: 'フィードバック送信ダイアログを開く（必要に応じてセッションログ添付可）',
       example: '/feedback',
-      note: '不具合報告時に診断情報を安全に添付できます。'
+      note: '不具合報告時に診断情報を安全に添付できる'
     },
     {
       tool: 'codex',
@@ -558,9 +558,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'App',
       kind: 'Built-in',
-      desc: 'ChatGPT Desktop アプリのデスクトップペットを呼び出す／しまう操作を行います。',
+      desc: 'ChatGPT Desktop アプリのデスクトップペットを呼び出す／しまう',
       example: '/pet',
-      note: 'Desktop App 固有のコンパニオン機能です。'
+      note: 'Desktop App 固有のコンパニオン機能'
     },
     {
       tool: 'codex',
@@ -570,9 +570,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Codex CLI セッションを終了して元のシェルに戻ります。',
+      desc: 'Codex CLI セッションを終了して元のシェルに戻る',
       example: '/quit',
-      note: '空の入力欄で Ctrl+D を押しても同様に終了できます。'
+      note: '空の入力欄で Ctrl+D を押しても同様に終了できる'
     },
 
     /* ======================== ANTHROPIC CLAUDE CODE ======================== */
@@ -584,9 +584,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'リポジトリを解析してプロジェクトガイド CLAUDE.md を自動生成します。Codex / Gemini CLI 設定が見つかれば /import 移行も提案します。',
+      desc: 'リポジトリを解析してプロジェクトガイド CLAUDE.md を自動生成する。Codex / Gemini CLI 設定が見つかれば /import 移行も提案する',
       example: '/init',
-      note: 'CLAUDE_CODE_NEW_INIT=1 を設定するとスキル・フック・メモリまで対話的に初期構築できます。'
+      note: 'CLAUDE_CODE_NEW_INIT=1 を設定するとスキル・フック・メモリまで対話的に初期構築できる'
     },
     {
       tool: 'claude',
@@ -596,9 +596,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'CLAUDE.md の編集、Auto Memory のオン／オフ切替、保存された自動メモリ項目の一覧確認を行います。',
+      desc: 'CLAUDE.md の編集、Auto Memory のオン／オフ切替、保存された自動メモリ項目の一覧確認',
       example: '/memory',
-      note: 'セッションを跨いで覚えておいてほしい好みや規約を管理できます。'
+      note: 'セッションを跨いで覚えておいてほしい好みや規約を管理できる'
     },
     {
       tool: 'claude',
@@ -608,9 +608,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'コンテキストを空にして新しい会話を開始します。引数を渡すと直前の会話にラベルを付けて保存できます。',
+      desc: 'コンテキストを空にして新しい会話を開始する。引数を渡すと直前の会話にラベルを付けて保存できる',
       example: '/clear payment-bugfix',
-      note: 'プロジェクトメモリは保持され、前の会話は /resume や /rewind から復元可能です。'
+      note: 'プロジェクトメモリは保持され、前の会話は /resume や /rewind から復元可能'
     },
     {
       tool: 'claude',
@@ -620,9 +620,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'これまでの会話を要約してコンテキスト領域を解放します。残したい観点を引数で指示できます。',
+      desc: 'これまでの会話を要約してコンテキスト領域を解放する。残したい観点を引数で指示できる',
       example: '/compact APIスキーマの決定事項と未修正テストを重点的に残して',
-      note: 'ルールやメモリファイルは圧縮後も維持されます。'
+      note: 'ルールやメモリファイルは圧縮後も維持される'
     },
     {
       tool: 'claude',
@@ -632,9 +632,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '自動コンパクションが発動するコンテキスト閾値（例: 500k や auto）を設定・確認します。',
+      desc: '自動コンパクションが発動するコンテキスト閾値（例: 500k や auto）を設定・確認する',
       example: '/autocompact 500k',
-      note: 'ユーザー設定に保存され即座に適用されます。起動時は --autocompact でも一時指定可能です。'
+      note: 'ユーザー設定に保存され即座に適用される。起動時は --autocompact でも一時指定可能'
     },
     {
       tool: 'claude',
@@ -644,9 +644,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のコンテキスト消費内訳をカラーグリッドで可視化し、重いツール定義やメモリ肥大の最適化提案を表示します。',
+      desc: '現在のコンテキスト消費内訳をカラーグリッドで可視化し、重いツール定義やメモリ肥大の最適化提案を表示する',
       example: '/context all',
-      note: 'MCPツールがコンテキストを圧迫していないか調べる際に必須です。'
+      note: 'MCP ツールがコンテキストを圧迫していないか調べる時に使う'
     },
     {
       tool: 'claude',
@@ -656,9 +656,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ID・セッション名・対話ピッカーから過去の会話や実行中のバックグラウンドセッション（bg表示）を再開・アタッチします。',
+      desc: 'ID・セッション名・対話ピッカーから過去の会話や実行中のバックグラウンドセッション（bg表示）を再開・アタッチする',
       example: '/resume auth-refactor',
-      note: '実行中の bg セッションを選ぶと現在の会話が背景へ移り、選択セッションにアタッチします。'
+      note: '実行中の bg セッションを選ぶと現在の会話が背景へ移り、選択セッションにアタッチする'
     },
     {
       tool: 'claude',
@@ -668,9 +668,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在地点から会話を分岐（ブランチ）して即座にそちらへ切り替えます。元の会話は /resume で戻れます。',
+      desc: '現在地点から会話を分岐（ブランチ）して即座にそちらへ切り替える。元の会話は /resume で戻れる',
       example: '/branch experiment-graphql',
-      note: '元の会話を続けつつ裏で並列実行したい場合は /fork を使います。'
+      note: '元の会話を続けつつ裏で並列実行したい場合は /fork を使う'
     },
     {
       tool: 'claude',
@@ -680,9 +680,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在の会話を新しいバックグラウンドセッション（必要に応じ独立 worktree）に複製し、今の作業も継続します。',
+      desc: '現在の会話を新しいバックグラウンドセッション（必要に応じ独立 worktree）に複製し、今の作業も継続する',
       example: '/fork テストカバレッジを90%まで引き上げて',
-      note: 'プロンプトを渡すと複製直後にバックグラウンドで自律作業を開始します。'
+      note: 'プロンプトを渡すと複製直後にバックグラウンドで自律作業を開始する'
     },
     {
       tool: 'claude',
@@ -692,9 +692,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '会話履歴およびファイル編集を過去のチェックポイントまで巻き戻すか、指定位置から要約します。',
+      desc: '会話履歴およびファイル編集を過去のチェックポイントまで巻き戻すか、指定位置から要約する',
       example: '/rewind',
-      note: '空のプロンプトで Esc を2回押す（Esc Esc）ことでも素早く開けます。'
+      note: '空のプロンプトで Esc を2回押す（Esc Esc）ことでも素早く開ける'
     },
     {
       tool: 'claude',
@@ -704,9 +704,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のセッション名を変更しプロンプトバーに表示します。引数なしなら会話内容から自動命名します。',
+      desc: '現在のセッション名を変更しプロンプトバーに表示する。引数なしなら会話内容から自動命名する',
       example: '/rename checkout-v2',
-      note: '非対話モード（-p）でも使用可能です。'
+      note: '非対話モード（-p）でも使用可能'
     },
     {
       tool: 'claude',
@@ -716,9 +716,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在の会話ログをプレーンテキストとしてファイル保存またはクリップボードコピーします。',
+      desc: '現在の会話ログをプレーンテキストとしてファイル保存またはクリップボードコピーする',
       example: '/export ./session-log.txt',
-      note: '既存ファイルへの誤上書きを防止する安全設計になっています。'
+      note: '既存ファイルへの誤上書きを防止する安全設計になっている'
     },
     {
       tool: 'claude',
@@ -728,9 +728,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '直前（または N 個前）の応答をクリップボードへコピーします。コードブロック個別選択やファイル書出し（wキー）にも対応。',
+      desc: '直前（または N 個前）の応答をクリップボードへコピーする。コードブロック個別選択やファイル書出し（wキー）にも対応',
       example: '/copy 2',
-      note: 'SSH 環境ではピッカーで w を押すことでファイル出力できるため便利です。'
+      note: 'SSH 環境ではピッカーで w を押せばファイルに出力できる'
     },
     {
       tool: 'claude',
@@ -740,9 +740,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のセッション状況を1行の要約（リキャップ）としてオンデマンド生成します。',
+      desc: '現在のセッション状況を1行の要約（リキャップ）としてオンデマンド生成する',
       example: '/recap',
-      note: 'しばらく離席して戻った際にも自動リキャップが表示されます。'
+      note: 'しばらく離席して戻った際にも自動リキャップが表示される'
     },
     {
       tool: 'claude',
@@ -752,9 +752,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'メイン会話の履歴やコンテキストに追加せずに、ちょっとした横道質問を投げられます。',
+      desc: 'メイン会話の履歴やコンテキストに追加せずに、ちょっとした横道質問を投げられる',
       example: '/btw このリポジトリのNodeバージョンはいくつ？',
-      note: '引数なしで実行すると直前の /btw 回答を閲覧できます。'
+      note: '引数なしで実行すると直前の /btw 回答を閲覧できる'
     },
     {
       tool: 'claude',
@@ -764,9 +764,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '使用モデル（sonnet / opus / haiku / fable 等）を切り替え、デフォルトとして保存します。ピッカーで左右キーにより推論強度も調整可能。',
+      desc: '使用モデル（sonnet / opus / haiku / fable 等）を切り替え、デフォルトとして保存する。ピッカーで左右キーにより推論強度も調整可能',
       example: '/model opus',
-      note: 'ピッカー行で s キーを押すとデフォルトを変えず現在セッションのみ切り替えます。'
+      note: 'ピッカー行で s キーを押すとデフォルトを変えず現在セッションのみ切り替える'
     },
     {
       tool: 'claude',
@@ -776,9 +776,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'モデルの推論強度（low〜xhigh, max, auto）や ultracode モードを設定・確認します。',
+      desc: 'モデルの推論強度（low〜xhigh, max, auto）や ultracode モードを設定・確認する',
       example: '/effort high',
-      note: '応答中にも実行でき、次のステップから反映されます。'
+      note: '応答中にも実行でき、次のステップから反映される'
     },
     {
       tool: 'claude',
@@ -788,9 +788,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '高速応答モード（Fast Mode）をオン／オフします。応答生成中でも即座に切り替えられます。',
+      desc: '高速応答モード（Fast Mode）をオン／オフする。応答生成中でも即座に切り替えられる',
       example: '/fast on',
-      note: '現在実行中のターンは元の速度で完了し、次ターンから高速化されます。'
+      note: '現在実行中のターンは元の速度で完了し、次ターンから高速化される'
     },
     {
       tool: 'claude',
@@ -800,9 +800,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'タスクの重要な判断局面で別モデル（opus / sonnet / fable 等）へ助言を求める Advisor ツールを有効／無効化します。',
+      desc: 'タスクの重要な判断局面で別モデル（opus / sonnet / fable 等）へ助言を求める Advisor ツールを有効／無効化する',
       example: '/advisor opus',
-      note: '高速モデルで実装しつつ、設計判断だけ上位モデルに相談するハイブリッド構成が可能です。'
+      note: '高速モデルで実装し、設計判断だけ上位モデルに相談する構成にできる'
     },
     {
       tool: 'claude',
@@ -812,9 +812,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '読み取り専用の Plan モードに入り、実装前にコードベース調査と変更計画を作成します。',
+      desc: '読み取り専用の Plan モードに入り、実装前にコードベース調査と変更計画を作成する',
       example: '/plan 決済Webhookのリトライ機構を設計して',
-      note: 'Shift+Tab でも Default → Accept Edits → Plan → Auto を循環切替できます。'
+      note: 'Shift+Tab でも Default → Accept Edits → Plan → Auto を循環切替できる'
     },
     {
       tool: 'claude',
@@ -824,9 +824,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'セッションレベルの完了条件（ゴール）を登録し、条件を満たすまで複数ターン自律稼働させます。',
+      desc: 'セッションレベルの完了条件（ゴール）を登録し、条件を満たすまで複数ターン自律稼働させる',
       example: '/goal npm test と lint が両方エラー0になるまで修正する',
-      note: '進捗オーバーレイで経過時間・ターン数・トークン数を監視可能。/goal clear で解除。'
+      note: '進捗オーバーレイで経過時間・ターン数・トークン数を監視可能。/goal clear で解除'
     },
     {
       tool: 'claude',
@@ -836,9 +836,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '作業ツリーの差分（Claude が行った編集を含む）をインタラクティブに確認します。',
+      desc: '作業ツリーの差分（Claude が行った編集を含む）をインタラクティブに確認する',
       example: '/diff',
-      note: 'コミット前の変更精査に最適です。'
+      note: 'コミット前の変更精査に最適'
     },
     {
       tool: 'claude',
@@ -848,9 +848,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '現在の差分や指定 PR・ブランチのバグ・正確性をレビューします。--fix で自動修正、--comment で GitHub PR / GitLab MR に投稿、ultra でクラウド深層マルチエージェントレビューを実行。',
+      desc: '現在の差分や指定 PR・ブランチのバグ・正確性をレビューする。--fix で自動修正、--comment で GitHub PR / GitLab MR に投稿、ultra でクラウド深層マルチエージェントレビューを実行',
       example: '/code-review high 1234 --comment',
-      note: '/review はエイリアス。--max-findings で指摘件数も制御可能です。'
+      note: '/review はエイリアス。--max-findings で指摘件数も制御可能'
     },
     {
       tool: 'claude',
@@ -860,9 +860,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '現在のブランチ差分にセキュリティ脆弱性（XSS、SQLi、認可漏れ、シークレット露出等）がないか重点監査します。',
+      desc: '現在のブランチ差分にセキュリティ脆弱性（XSS、SQLi、認可漏れ、シークレット露出等）がないか重点監査する',
       example: '/security-review',
-      note: 'PR作成前のセキュリティゲートとして組み込むと強力です。'
+      note: 'PR 作成前のセキュリティ確認に使える'
     },
     {
       tool: 'claude',
@@ -872,9 +872,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '変更したコードをリファクタリング観点で点検し、過剰な複雑さ・重複・不要な抽象化を簡潔にします。',
+      desc: '変更したコードをリファクタリング観点で点検し、過剰な複雑さ・重複・不要な抽象化を簡潔にする',
       example: '/simplify',
-      note: '機能実装が完了した直後のクリーンアップに最適です。'
+      note: '機能実装の直後の整理に向く'
     },
     {
       tool: 'claude',
@@ -884,9 +884,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & Cloud',
       kind: 'Built-in',
-      desc: '現在ブランチのオープン PR を監視し、CI 失敗やレビューコメントが届くと自動修正してプッシュするクラウドセッションを起動します。',
+      desc: '現在ブランチのオープン PR を監視し、CI 失敗やレビューコメントが届くと自動修正してプッシュするクラウドセッションを起動する',
       example: '/autofix-pr lintと型エラーのみ自動修正して',
-      note: 'gh CLI とクラウドセッション権限が必要です。'
+      note: 'gh CLI とクラウドセッション権限が必要'
     },
     {
       tool: 'claude',
@@ -896,9 +896,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'プロジェクトのアプリを実際に起動・操作し、変更が動作することを実機検証するバンドルスキルです。',
+      desc: 'プロジェクトのアプリを実際に起動・操作し、変更が動作することを実機検証するバンドルスキル',
       example: '/run',
-      note: '静的チェックだけでなく動作確認まで完結させたいときに呼び出します。'
+      note: '静的チェックだけでなく動作確認まで完結させたいときに呼び出す'
     },
     {
       tool: 'claude',
@@ -908,9 +908,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'プロジェクトをビルド・実行してコード変更が期待通り機能するか検証します。',
+      desc: 'プロジェクトをビルド・実行してコード変更が期待通り機能するか検証する',
       example: '/verify',
-      note: '完了前のエビデンス収集を標準化できます。'
+      note: '完了前のエビデンス収集を標準化できる'
     },
     {
       tool: 'claude',
@@ -920,9 +920,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'コードベース横断の大規模変更を5〜30個の独立単位に分解し、承認後に各単位を独立 worktree のバックグラウンドサブエージェントで並列実行・PR化します。',
+      desc: 'コードベース横断の大規模変更を5〜30個の独立単位に分解し、承認後に各単位を独立 worktree のバックグラウンドサブエージェントで並列実行・PR化する',
       example: '/batch src/ 配下のCommonJSモジュールをESMへ移行',
-      note: '大規模マイグレーションや全ファイル規約適用に絶大な威力を発揮します。'
+      note: '大規模マイグレーションや全ファイル規約適用に効果が大きいする'
     },
     {
       tool: 'claude',
@@ -932,9 +932,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のセッションをバックグラウンドエージェントとしてデタッチし、ターミナルを解放します。',
+      desc: '現在のセッションをバックグラウンドエージェントとしてデタッチし、ターミナルを解放する',
       example: '/bg ビルドとE2Eテストを最後まで完了して',
-      note: 'claude agents や claude attach <id> で後から監視・再接続できます。'
+      note: 'claude agents や claude attach <id> で後から監視・再接続できる'
     },
     {
       tool: 'claude',
@@ -944,9 +944,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のセッションで実行中・完了済みのバックグラウンドタスクやサブエージェント一覧を表示・管理します。',
+      desc: '現在のセッションで実行中・完了済みのバックグラウンドタスクやサブエージェント一覧を表示・管理する',
       example: '/tasks',
-      note: 'Claude の応答中でも中断せず即座に確認できます。'
+      note: 'Claude の応答中でも中断せず即座に確認できる'
     },
     {
       tool: 'claude',
@@ -956,9 +956,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'カスタムサブエージェント（.claude/agents/ や ~/.claude/agents/）の作成・管理ガイドを表示します。',
+      desc: 'カスタムサブエージェント（.claude/agents/ や ~/.claude/agents/）の作成・管理ガイドを表示する',
       example: '/agents',
-      note: 'ターミナルからは claude agents で並列エージェントビューを開けます。'
+      note: 'ターミナルからは claude agents で並列エージェントビューを開ける'
     },
     {
       tool: 'claude',
@@ -968,9 +968,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'SendMessage で通信可能なサブエージェント、Agent Team メンバー、他セッションの一覧と宛先名を表示します。',
+      desc: 'SendMessage で通信可能なサブエージェント、Agent Team メンバー、他セッションの一覧と宛先名を表示する',
       example: '/list-agents',
-      note: 'クロスセッションメッセージングが有効な環境で利用できます。'
+      note: 'クロスセッションメッセージングが有効な環境で利用できる'
     },
     {
       tool: 'claude',
@@ -980,9 +980,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '独立コンテキストのバックグラウンドサブエージェントへ脇道タスクを委譲し、結果のみ現在の会話へ返させます。',
+      desc: '独立コンテキストのバックグラウンドサブエージェントへ脇道タスクを委譲し、結果のみ現在の会話へ返させる',
       example: '/subtask 全依存パッケージのライセンス一覧を調べてまとめて',
-      note: '大量のログや検索結果でメインコンテキストを汚さないための定番コマンドです。'
+      note: '大量のログや検索結果でメインコンテキストを汚さないための定番コマンド'
     },
     {
       tool: 'claude',
@@ -992,9 +992,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在アタッチしているバックグラウンドセッションを停止します。',
+      desc: '現在アタッチしているバックグラウンドセッションを停止する',
       example: '/stop',
-      note: 'デタッチだけしたい場合は /exit を使います。'
+      note: 'デタッチだけしたい場合は /exit を使う'
     },
     {
       tool: 'claude',
@@ -1004,9 +1004,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'MCP サーバーの接続状態・ツール数・OAuth認証を管理します。引数で再接続や有効／無効化を即実行可能。',
+      desc: 'MCP サーバーの接続状態・ツール数・OAuth認証を管理する。引数で再接続や有効／無効化を即実行可能',
       example: '/mcp reconnect all',
-      note: '非対話 -p モードでは接続ステータス一覧をテキスト出力します。'
+      note: '非対話 -p モードでは接続ステータス一覧をテキスト出力する'
     },
     {
       tool: 'claude',
@@ -1016,9 +1016,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'スキル・フック・サブエージェント・MCP をパッケージ化したプラグインを検索・インストール・切替します。',
+      desc: 'スキル・フック・サブエージェント・MCP をパッケージ化したプラグインを検索・インストール・切替する',
       example: '/plugin install mcp-server-dev@claude-plugins-official',
-      note: '公式マーケットプレイスや GitHub リポジトリから追加できます。'
+      note: '公式マーケットプレイスや GitHub リポジトリから追加できる'
     },
     {
       tool: 'claude',
@@ -1028,9 +1028,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'セッションを再起動せずにアクティブなプラグインの変更を再読み込みします。',
+      desc: 'セッションを再起動せずにアクティブなプラグインの変更を再読み込みする',
       example: '/reload-plugins --force',
-      note: 'MCPツール構成が変わる場合はプロンプトキャッシュ無効化を防ぐため警告し、--force で強制適用します。'
+      note: 'MCPツール構成が変わる場合はプロンプトキャッシュ無効化を防ぐため警告し、--force で強制適用する'
     },
     {
       tool: 'claude',
@@ -1040,9 +1040,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'ディスク上のスキル・カスタムコマンドディレクトリを再スキャンし、追加・編集したスキルを即座に反映します。',
+      desc: 'ディスク上のスキル・カスタムコマンドディレクトリを再スキャンし、追加・編集したスキルを即座に反映する',
       example: '/reload-skills',
-      note: 'スキル開発中の試行錯誤サイクルを大幅に短縮できます。'
+      note: 'スキル開発中の試行錯誤サイクルを短縮できる'
     },
     {
       tool: 'claude',
@@ -1052,9 +1052,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '利用可能なスキル一覧と可視性設定を確認・管理します。',
+      desc: '利用可能なスキル一覧と可視性設定を確認・管理する',
       example: '/skills',
-      note: '1メッセージの先頭で /skill-a /skill-b のように最大6スキルまで連結呼び出しできます。'
+      note: '1メッセージの先頭で /skill-a /skill-b のように最大6スキルまで連結呼び出しできる'
     },
     {
       tool: 'claude',
@@ -1064,9 +1064,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在有効なライフサイクルフック（PreToolUse / PostToolUse / Notification 等）の設定を一覧表示します。',
+      desc: '現在有効なライフサイクルフック（PreToolUse / PostToolUse / Notification 等）の設定を一覧表示する',
       example: '/hooks',
-      note: '設定は ~/.claude/settings.json または .claude/settings.json に記述します。'
+      note: '設定は ~/.claude/settings.json または .claude/settings.json に記述する'
     },
     {
       tool: 'claude',
@@ -1076,9 +1076,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ツールの allow / ask / deny 権限ルール、追加作業ディレクトリ、Auto Mode 分類器の拒否履歴を対話管理します。',
+      desc: 'ツールの allow / ask / deny 権限ルール、追加作業ディレクトリ、Auto Mode 分類器の拒否履歴を対話管理する',
       example: '/permissions',
-      note: 'Bash(npm test *) や Edit(/src/**) のような細粒度パターンを登録できます。'
+      note: 'Bash(npm test *) や Edit(/src/**) のような細粒度パターンを登録できる'
     },
     {
       tool: 'claude',
@@ -1088,9 +1088,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'プロジェクトと最近のセッション履歴から autoMode.environment 設定の草案を自動生成し保存します。',
+      desc: 'プロジェクトと最近のセッション履歴から autoMode.environment 設定の草案を自動生成し保存する',
       example: '/auto-mode-setup',
-      note: 'Auto Mode 分類器にプロジェクト固有の安全基準を学習させる際に使います。'
+      note: 'Auto Mode 分類器にプロジェクト固有の安全基準を学習させる際に使う'
     },
     {
       tool: 'claude',
@@ -1100,9 +1100,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '過去のログをスキャンし、頻繁に使われる安全な読み取り専用 Bash / MCP ツールを .claude/settings.json の許可リストへ提案追加します。',
+      desc: '過去のログをスキャンし、頻繁に使われる安全な読み取り専用 Bash / MCP ツールを .claude/settings.json の許可リストへ提案追加する',
       example: '/fewer-permission-prompts',
-      note: '安全性を保ちながら確認ダイアログの煩わしさを大幅に削減できます。'
+      note: '安全性を保ちながら確認ダイアログの煩わしさを削減できる'
     },
     {
       tool: 'claude',
@@ -1112,9 +1112,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'OS レベルのサンドボックス実行モード（ファイル・ネットワーク分離）のオン／オフを切り替えます。',
+      desc: 'OS レベルのサンドボックス実行モード（ファイル・ネットワーク分離）のオン／オフを切り替える',
       example: '/sandbox',
-      note: '対応 OS プラットフォームで利用可能です。'
+      note: '対応 OS プラットフォームで利用可能'
     },
     {
       tool: 'claude',
@@ -1124,9 +1124,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'Claude Approvals ポリシーファイルや分類器ルールの編集・説明・チューニングを行います。',
+      desc: 'Claude Approvals ポリシーファイルや分類器ルールの編集・説明・調整',
       example: '/claude-approvals git push --force を常に拒否するルールを追加',
-      note: 'エンタープライズや厳格な権限設計時に活用します。'
+      note: 'エンタープライズや厳格な権限設計時に活用する'
     },
     {
       tool: 'claude',
@@ -1136,9 +1136,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '設定パネルを開くか、/config theme=dark のようにキーと値を直接指定して変更します。',
+      desc: '設定パネルを開くか、/config theme=dark のようにキーと値を直接指定して変更する',
       example: '/config verbose=true theme=dark',
-      note: 'エディタモード（Vim切替）やモデル設定、Remote Control からの変更にも対応します。'
+      note: 'エディタモード（Vim切替）やモデル設定、Remote Control からの変更にも対応する'
     },
     {
       tool: 'claude',
@@ -1148,9 +1148,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '自然言語で希望する設定変更を伝えるだけで、適切な settings.json の編集を Claude に代行させます。',
+      desc: '自然言語で希望する設定変更を伝えるだけで、適切な settings.json の編集を Claude に代行させる',
       example: '/update-config 保存後にprettierを自動実行するhookを追加して',
-      note: 'JSON スキーマを暗記しなくても安全に設定変更できます。'
+      note: 'JSON スキーマを暗記しなくても安全に設定変更できる'
     },
     {
       tool: 'claude',
@@ -1160,9 +1160,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のセッションでファイルアクセス可能な追加作業ディレクトリを登録します（Tab 補完対応）。',
+      desc: '現在のセッションでファイルにアクセスできる作業ディレクトリを追加登録する（Tab 補完対応）',
       example: '/add-dir ../shared-packages',
-      note: 'モノレポやフロント／バックエンド別リポジトリを横断編集するときに便利です。'
+      note: 'モノレポやフロント／バックエンド別リポジトリを横断して編集する時に使う'
     },
     {
       tool: 'claude',
@@ -1172,9 +1172,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '会話を維持したまま現在のセッションの作業ディレクトリを別パスへ移動します。',
+      desc: '会話を維持したまま現在のセッションの作業ディレクトリを別パスへ移動する',
       example: '/cd ./packages/web',
-      note: '移動先のディレクトリ設定が即座に適用されます。'
+      note: '移動先のディレクトリ設定が即座に適用される'
     },
     {
       tool: 'claude',
@@ -1184,9 +1184,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'VS Code / JetBrains 等の IDE 連携状態を確認・接続切り替えします。',
+      desc: 'VS Code / JetBrains 等の IDE 連携状態を確認・接続切り替えする',
       example: '/ide',
-      note: '起動時に自動接続したい場合は claude --ide を使います。'
+      note: '起動時に自動接続したい場合は claude --ide を使う'
     },
     {
       tool: 'claude',
@@ -1196,9 +1196,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Claude in Chrome ブラウザ拡張連携の設定を開きます。',
+      desc: 'Claude in Chrome ブラウザ拡張連携の設定を開く',
       example: '/chrome',
-      note: '有効化後は /claude-in-chrome でブラウザ操作タスクを指示できます。'
+      note: '有効化後は /claude-in-chrome でブラウザ操作タスクを指示できる'
     },
     {
       tool: 'claude',
@@ -1208,9 +1208,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '連携中の Chrome ブラウザ上でページ検証、フォーム入力、コンソールログ確認などを実行させます。',
+      desc: '連携中の Chrome ブラウザ上でページ検証、フォーム入力、コンソールログ確認などを実行させる',
       example: '/claude-in-chrome localhost:3000 のログイン画面でエラー表示を確認して',
-      note: 'claude --chrome で起動するとブラウザ連携が有効になります。'
+      note: 'claude --chrome で起動するとブラウザ連携が有効になる'
     },
     {
       tool: 'claude',
@@ -1220,9 +1220,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のターミナルセッションを Claude Code Desktop アプリへ引き継いで続行します。',
+      desc: '現在のターミナルセッションを Claude Code Desktop アプリへ引き継いで続行する',
       example: '/desktop',
-      note: 'Claude サブスクリプションが必要です。'
+      note: 'Claude サブスクリプションが必要'
     },
     {
       tool: 'claude',
@@ -1232,9 +1232,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ローカルのセッションを claude.ai やモバイルアプリから遠隔操作できる Remote Control を有効化します。',
+      desc: 'ローカルのセッションを claude.ai やモバイルアプリから遠隔操作できる Remote Control を有効化する',
       example: '/rc',
-      note: '外出先からローカルマシンの開発タスクに承認・追加指示を送れます。'
+      note: '外出先からローカルマシンの開発タスクに承認・追加指示を送れる'
     },
     {
       tool: 'claude',
@@ -1244,9 +1244,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'CLI から起動するクラウドセッションのデフォルト環境を選択します。',
+      desc: 'CLI から起動するクラウドセッションのデフォルト環境を選択する',
       example: '/remote-env',
-      note: 'セルフホストランナー環境（ccpool_...）やクラウド環境を切り替えられます。'
+      note: 'セルフホストランナー環境（ccpool_...）やクラウド環境を切り替えられる'
     },
     {
       tool: 'claude',
@@ -1256,9 +1256,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'claude.ai 上のクラウドセッションと変更内容をローカルのターミナルへ引き寄せます。',
+      desc: 'claude.ai 上のクラウドセッションと変更内容をローカルのターミナルへ引き寄せる',
       example: '/tp',
-      note: 'クラウドで途中まで進めた作業をローカルで仕上げる際に使います。'
+      note: 'クラウドで途中まで進めた作業をローカルで仕上げる際に使う'
     },
     {
       tool: 'claude',
@@ -1268,9 +1268,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'セッションが開いている間、指定間隔（または自律ペース）でプロンプトを定期反復実行します。',
+      desc: 'セッションが開いている間、指定間隔（または自律ペース）でプロンプトを定期反復実行する',
       example: '/loop 5m デプロイ完了とヘルスチェックを確認して',
-      note: '間隔省略時は ScheduleWakeup ツールで Claude が次回実行時刻を自律調整します。'
+      note: '間隔省略時は ScheduleWakeup ツールで Claude が次回実行時刻を自律調整する'
     },
     {
       tool: 'claude',
@@ -1280,9 +1280,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & Cloud',
       kind: 'Built-in',
-      desc: 'claude.ai 上のクラウド定期タスク（旧 routines）を対話的に作成・更新・一覧表示・実行します。',
+      desc: 'claude.ai 上のクラウド定期タスク（旧 routines）を対話的に作成・更新・一覧表示・実行する',
       example: '/schedule 毎朝9時に未対応Issueを要約してSlackに送る',
-      note: 'RemoteTrigger 内蔵ツールをバックエンドに利用します。'
+      note: 'RemoteTrigger 内蔵ツールをバックエンドに利用する'
     },
     {
       tool: 'claude',
@@ -1292,9 +1292,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Workflow',
-      desc: '複数サブエージェントで Web 検索・ソース取得・クロスチェックを並列展開し、出典付きレポートを合成する動的ワークフローです。',
+      desc: '複数サブエージェントで Web 検索・ソース取得・クロスチェックを並列展開し、出典付きレポートを合成する動的ワークフロー',
       example: '/deep-research WebGPUとWebNNの2026年ブラウザ対応状況を比較調査して',
-      note: 'バックグラウンドで並列調査が進行し、統合結果のみ会話へ返されます。'
+      note: 'バックグラウンドで並列調査が進行し、統合結果のみ会話へ返される'
     },
     {
       tool: 'claude',
@@ -1304,9 +1304,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '実行中・完了済みの動的ワークフローの進捗確認、一時停止、再開、保存を行うビューを開きます。',
+      desc: '実行中・完了済みの動的ワークフローの進捗確認、一時停止、再開、保存のビューを開く',
       example: '/workflows',
-      note: '複雑なマルチエージェント自動化の状態を一元管理できます。'
+      note: '複雑なマルチエージェント自動化の状態を一元管理できる'
     },
     {
       tool: 'claude',
@@ -1316,9 +1316,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'App & Cloud',
       kind: 'Built-in',
-      desc: '所有または共有されているインタラクティブ Artifact 一覧を表示し、添付・ブラウザ閲覧・リンクコピーを行います。',
+      desc: '所有・共有中のインタラクティブ Artifact 一覧を表示し、添付・ブラウザ閲覧・リンクコピーができる',
       example: '/artifacts',
-      note: '関連スキルとして /artifact-capabilities や /artifact-diagramming もバンドルされています。'
+      note: '関連スキルとして /artifact-capabilities や /artifact-diagramming もバンドルされている'
     },
     {
       tool: 'claude',
@@ -1328,9 +1328,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'UI モックアップ・画面遷移・LP などを Claude Design Artifact 上の複数アートボードとして生成します（PNG/PDF出力可）。',
+      desc: 'UI モックアップ・画面遷移・LP などを Claude Design Artifact 上の複数アートボードとして生成する（PNG/PDF出力可）',
       example: '/design モバイルバンキングの設定画面モックを作って',
-      note: 'React デザインシステムを同期する /design-sync も提供されています。'
+      note: 'React デザインシステムを同期する /design-sync も提供されている'
     },
     {
       tool: 'claude',
@@ -1340,9 +1340,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'データに最適なグラフ形式選定・色覚バリアフリー検証・アクセシビリティ基準に沿った可視化設計ガイドを適用します。',
+      desc: 'データに最適なグラフ形式選定・色覚バリアフリー検証・アクセシビリティ基準に沿った可視化設計ガイドを適用する',
       example: '/dataviz 月別レイテンシ分布のダッシュボードを設計して',
-      note: '色覚多様性チェック用スクリプトを内蔵しています。'
+      note: '色覚多様性チェック用スクリプトを内蔵している'
     },
     {
       tool: 'claude',
@@ -1352,9 +1352,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'App & Cloud',
       kind: 'Skill',
-      desc: '解説アニメーションなどを Claude Motion Artifact として生成します（Desktop / Cloud 向け）。',
+      desc: '解説アニメーションなどを Claude Motion Artifact として生成する（Desktop / Cloud 向け）',
       example: '/motion デプロイパイプラインの流れを説明するアニメーションを作成',
-      note: 'Team / Enterprise プランの対応セッションで利用できます。'
+      note: 'Team / Enterprise プランの対応セッションで利用できる'
     },
     {
       tool: 'claude',
@@ -1364,9 +1364,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'プロジェクトの使用言語に合わせた Claude API・Managed Agents・評価・コスト最適化の最新リファレンスを読み込みます。',
+      desc: 'プロジェクトの使用言語に合わせた Claude API・Managed Agents・評価・コスト最適化の最新リファレンスを読み込む',
       example: '/claude-api cost-optimize',
-      note: 'migrate / upgrade / prompt-audit / build-eval 等のサブコマンドを受け付けます。'
+      note: 'migrate / upgrade / prompt-audit / build-eval 等のサブコマンドを受け付ける'
     },
     {
       tool: 'claude',
@@ -1376,9 +1376,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ローカルの OpenAI Codex・Google Gemini CLI・Cursor から指示ファイル、MCPサーバー、コマンド、サブエージェント、スキルを取り込みます。',
+      desc: 'ローカルの OpenAI Codex・Google Gemini CLI・Cursor から指示ファイル、MCPサーバー、コマンド、サブエージェント、スキルを取り込む',
       example: '/import codex --dry-run',
-      note: 'まずは --dry-run で取り込み対象を確認するのが安全です。'
+      note: 'まずは --dry-run で取り込み対象を確認するのが安全'
     },
     {
       tool: 'claude',
@@ -1388,9 +1388,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Skill',
-      desc: 'インストール・設定・拡張機能・CLAUDE.md の不備を診断し、承認後に自動修正します。prompt-audit で指示書の品質監査も可能。',
+      desc: 'インストール・設定・拡張機能・CLAUDE.md の不備を診断し、承認後に自動修正する。prompt-audit で指示書の品質監査も可能',
       example: '/doctor prompt-audit',
-      note: 'ターミナルから読み取り専用診断だけ行う claude doctor もあります。'
+      note: 'ターミナルから読み取り専用診断だけ行う claude doctor もある'
     },
     {
       tool: 'claude',
@@ -1400,9 +1400,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Skill',
-      desc: '現在セッションのデバッグログ記録を開始し、ログを解析して実行時エラーや MCP 接続不良の原因を特定します。',
+      desc: '現在セッションのデバッグログ記録を開始し、ログを解析して実行時エラーや MCP 接続不良の原因を特定する',
       example: '/debug MCPサーバーの認証が失敗する原因を調べて',
-      note: '起動直後から記録したい場合は claude --debug="mcp,startup" を使用します。'
+      note: '起動直後から記録したい場合は claude --debug="mcp,startup" を使用する'
     },
     {
       tool: 'claude',
@@ -1412,9 +1412,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'このマシンでの最近のセッション履歴を分析し、利用傾向・つまずきポイント・活用すべき機能の HTML レポートを生成します。',
+      desc: 'このマシンでの最近のセッション履歴を分析し、利用傾向・つまずきポイント・活用すべき機能の HTML レポートを生成する',
       example: '/insights',
-      note: 'ローカル利用のワークフロー改善に役立つ自己分析機能です。'
+      note: 'ローカル利用のワークフロー改善に役立つ自己分析機能'
     },
     {
       tool: 'claude',
@@ -1424,9 +1424,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'セッションの推定コスト、プランの5時間／週間利用枠、スキル・MCP・サブエージェント別の消費内訳を表示します。',
+      desc: 'セッションの推定コスト、プランの5時間／週間利用枠、スキル・MCP・サブエージェント別の消費内訳を表示する',
       example: '/usage',
-      note: '応答中でも中断せず即座に確認できます。/stats は統計タブを直接開きます。'
+      note: '応答中でも中断せず即座に確認できる。/stats は統計タブを直接開く'
     },
     {
       tool: 'claude',
@@ -1436,9 +1436,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Claude Code バージョン、アクティブモデル、アカウント、接続状態、セッション種別を一覧表示します。',
+      desc: 'Claude Code バージョン、アクティブモデル、アカウント、接続状態、セッション種別を一覧表示する',
       example: '/status',
-      note: '応答中にも割り込みなしで即座に実行されます。'
+      note: '応答中にも割り込みなしで即座に実行される'
     },
     {
       tool: 'claude',
@@ -1448,9 +1448,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '画面下部のカスタムステータスライン（モデル名、ブランチ、使用率ゲージ等）を設定します。',
+      desc: '画面下部のカスタムステータスライン（モデル名、ブランチ、使用率ゲージ等）を設定する',
       example: '/statusline',
-      note: '5時間／週間利用枠のリセット時刻表示なども組み込めます。'
+      note: '5時間／週間利用枠のリセット時刻表示なども組み込める'
     },
     {
       tool: 'claude',
@@ -1460,9 +1460,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'CLI のカラーテーマ（ライト／ダーク／ANSI／色覚配慮テーマ）を切り替えます。',
+      desc: 'CLI のカラーテーマ（ライト／ダーク／ANSI／色覚配慮テーマ）を切り替える',
       example: '/theme',
-      note: 'フルスクリーン描画時は応答中でも即座にダイアログを開けます。'
+      note: 'フルスクリーン描画時は応答中でも即座にダイアログを開ける'
     },
     {
       tool: 'claude',
@@ -1472,9 +1472,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在のセッションのプロンプトバー色（red, blue, green, yellow, purple, orange, pink, cyan）を設定します。',
+      desc: '現在のセッションのプロンプトバー色（red, blue, green, yellow, purple, orange, pink, cyan）を設定する',
       example: '/color green',
-      note: '複数ターミナルを並べて作業する際の視覚的な区別に重宝します。'
+      note: '複数ターミナルを並べて作業する際の視覚的な区別に重宝する'
     },
     {
       tool: 'claude',
@@ -1484,9 +1484,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '直前プロンプト・1行ツール要約（差分統計付き）・最終応答のみを表示するコンパクトな Focus ビューを切り替えます。',
+      desc: '直前プロンプト・1行ツール要約（差分統計付き）・最終応答のみを表示するコンパクトな Focus ビューを切り替える',
       example: '/focus',
-      note: 'フルスクリーンレンダリング時にセッションを跨いで維持されます。'
+      note: 'フルスクリーンレンダリング時にセッションを跨いで維持される'
     },
     {
       tool: 'claude',
@@ -1496,9 +1496,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ターミナル UI レンダラー（通常インライン描画／フルスクリーン代替画面）を切り替えて再描画します。',
+      desc: 'ターミナル UI レンダラー（通常インライン描画／フルスクリーン代替画面）を切り替えて再描画する',
       example: '/tui fullscreen',
-      note: 'フルスクリーンでは応答中のダイアログ操作やスクロールが快適になります。'
+      note: 'フルスクリーンでは応答中のダイアログ操作やスクロールが快適'
     },
     {
       tool: 'claude',
@@ -1508,9 +1508,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'Claude の応答スタイル（例: concise, explanatory 等）を一覧表示・切替します。',
+      desc: 'Claude の応答スタイル（例: concise, explanatory 等）を一覧表示・切替する',
       example: '/output-style concise',
-      note: '自分の好みに合わせた出力密度を即座に変更できます。'
+      note: '自分の好みに合わせた出力密度を即座に変更できる'
     },
     {
       tool: 'claude',
@@ -1520,9 +1520,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'キーボードショートカット設定ファイルを開いて編集します。',
+      desc: 'キーボードショートカット設定ファイルを開いて編集する',
       example: '/keybindings',
-      note: 'ターミナルの改行キー設定は /terminal-setup で自動構成できます。'
+      note: 'ターミナルの改行キー設定は /terminal-setup で自動構成できる'
     },
     {
       tool: 'claude',
@@ -1532,9 +1532,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'VS Code・Cursor・主要ターミナルで Shift+Enter 改行が機能するようキーバインドを自動設定します。',
+      desc: 'VS Code・Cursor・主要ターミナルで Shift+Enter 改行が機能するようキーバインドを自動設定する',
       example: '/terminal-setup',
-      note: '初回導入時に実行しておくと複数行プロンプト入力が快適になります。'
+      note: '初回導入時に実行しておくと複数行プロンプト入力が快適'
     },
     {
       tool: 'claude',
@@ -1544,9 +1544,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '音声ディクテーション入力をオン／オフまたは操作モード（hold / tap）指定で切り替えます。',
+      desc: '音声ディクテーション入力をオン／オフまたは操作モード（hold / tap）指定で切り替える',
       example: '/voice tap',
-      note: 'claude.ai アカウント接続時に利用できます。'
+      note: 'claude.ai アカウント接続時に利用できる'
     },
     {
       tool: 'claude',
@@ -1556,9 +1556,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'リポジトリに Claude GitHub App と GitHub Actions ワークフロー・シークレットを対話形式でセットアップします。',
+      desc: 'リポジトリに Claude GitHub App と GitHub Actions ワークフロー・シークレットを対話形式でセットアップする',
       example: '/install-github-app',
-      note: 'PR での @claude メンション自動レビュー／修正を有効化できます。Slack 版は /install-slack-app。'
+      note: 'PR での @claude メンション自動レビュー／修正を有効化できる。Slack 版は /install-slack-app'
     },
     {
       tool: 'claude',
@@ -1568,9 +1568,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & Cloud',
       kind: 'Skill',
-      desc: '自身の Claude Code 利用履歴からチーム向けのオンボーディングガイド（ONBOARDING.md）を生成・共有します。',
+      desc: '自身の Claude Code 利用履歴からチーム向けのオンボーディングガイド（ONBOARDING.md）を生成・共有する',
       example: '/team-onboarding',
-      note: 'Team / Enterprise プランでは共有リンクの発行まで自動化されます。'
+      note: 'Team / Enterprise プランでは共有リンクの発行まで自動化される'
     },
     {
       tool: 'claude',
@@ -1580,9 +1580,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'アニメーションデモ付きの短いインタラクティブレッスンで Claude Code の実践機能を学べます。',
+      desc: 'アニメーションデモ付きの短いインタラクティブレッスンで Claude Code の実践機能を学べる',
       example: '/powerup',
-      note: '新機能のキャッチアップに便利です。'
+      note: '新機能のキャッチアップに便利'
     },
     {
       tool: 'claude',
@@ -1592,9 +1592,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'バージョンピッカーから更新履歴（Changelog）を閲覧します。会話コンテキストは消費しません。',
+      desc: 'バージョンピッカーから更新履歴（Changelog）を閲覧。会話コンテキストは消費しない',
       example: '/release-notes',
-      note: '更新適用時の再起動には /restart（エイリアス /update）を使用します。'
+      note: '更新適用時の再起動には /restart（エイリアス /update）を使用する'
     },
     {
       tool: 'claude',
@@ -1604,9 +1604,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'インストール済みの更新を適用するため Claude Code を再起動し、現在のセッションをそのまま復元します。',
+      desc: 'インストール済みの更新を適用するため Claude Code を再起動し、現在のセッションをそのまま復元する',
       example: '/restart',
-      note: 'macOS / Linux のネイティブインストール環境で利用可能です。'
+      note: 'macOS / Linux のネイティブインストール環境で利用可能'
     },
     {
       tool: 'claude',
@@ -1616,9 +1616,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Anthropic アカウントへのサインイン（/logout でサインアウト）を行います。',
+      desc: 'Anthropic アカウントにサインインする（/logout でサインアウト）',
       example: '/login',
-      note: '課金アップグレードは /upgrade、利用制限時の自動再開設定は /rate-limit-options。'
+      note: '課金アップグレードは /upgrade、利用制限時の自動再開設定は /rate-limit-options'
     },
     {
       tool: 'claude',
@@ -1628,9 +1628,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '同意画面で履歴範囲を選択してバグ報告や製品フィードバックを送信（またはローカルアーカイブ保存）します。',
+      desc: '同意画面で履歴範囲を選択してバグ報告や製品フィードバックを送信（またはローカルアーカイブ保存）する',
       example: '/bug',
-      note: 'メモリ高騰の診断には隠しコマンド /heapdump をフル入力して使用します。'
+      note: 'メモリ高騰の診断には隠しコマンド /heapdump をフル入力して使用する'
     },
     {
       tool: 'claude',
@@ -1640,9 +1640,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '利用可能なコマンドとショートカット一覧を表示します。',
+      desc: '利用可能なコマンドとショートカット一覧を表示する',
       example: '/help',
-      note: 'MCPサーバーが提供するプロンプトは /mcp__<server>__<prompt> として自動展開されます。'
+      note: 'MCPサーバーが提供するプロンプトは /mcp__<server>__<prompt> として自動展開される'
     },
     {
       tool: 'claude',
@@ -1652,9 +1652,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'CLI を終了します。アタッチ中のバックグラウンドセッションではデタッチとなりバックグラウンド実行は継続します。',
+      desc: 'CLI を終了する。アタッチ中のバックグラウンドセッションではデタッチとなりバックグラウンド実行は継続する',
       example: '/exit',
-      note: 'Ctrl+D でも同様に終了できます。'
+      note: 'Ctrl+D でも同様に終了できる'
     },
     {
       tool: 'claude',
@@ -1664,9 +1664,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Deprecated',
-      desc: 'v2.1.92 で廃止されました。Vim 編集モードの切り替えは /config の editorMode 設定から行います。',
+      desc: 'v2.1.92 で廃止。Vim 編集モードの切り替えは /config の editorMode 設定から行う',
       example: '/config editorMode=vim',
-      note: '同様に /pr-comments も v2.1.91 で廃止され、自然言語でPRコメント閲覧を指示する方式へ統合されました。'
+      note: '/pr-comments も v2.1.91 で廃止。自然言語でPRコメント閲覧を指示する方式へ統合'
     },
 
     /* ======================== GOOGLE ANTIGRAVITY ======================== */
@@ -1678,9 +1678,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'コードベースを調査し、要件を明確化したうえでレビュー可能な Implementation Plan（Artifact）を起草します。',
+      desc: 'コードベースを調査し、要件を明確化したうえでレビュー可能な Implementation Plan（Artifact）を起草する',
       example: '/plan 決済APIの冪等性キー導入プランを作成',
-      note: '実装前に設計合意を取り、承認（Proceed）してからコード編集へ進めます。'
+      note: '実装前に設計合意を取り、承認（Proceed）してからコード編集へ進める'
     },
     {
       tool: 'agy',
@@ -1690,9 +1690,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'エージェントが1問ずつ推奨案付きで設計インタビューを行い、曖昧な仕様やトレードオフを解消してから実装に入ります。',
+      desc: 'エージェントが1問ずつ推奨案付きで設計インタビューを行い、曖昧な仕様やトレードオフを解消してから実装に入る',
       example: '/grill-me マルチテナント認可設計',
-      note: '仕様が固まりきっていない新規開発やアーキテクチャ選定に非常に効果的です。'
+      note: '仕様が固まりきっていない新規開発やアーキテクチャ選定に効果的'
     },
     {
       tool: 'agy',
@@ -1702,9 +1702,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '途中の確認停止を挟まず、指定したゴールが検証完了するまで徹底的に自律実行を継続します。',
+      desc: '途中の確認停止を挟まず、指定したゴールの検証が終わるまで自律実行を続ける',
       example: '/goal すべてのE2Eテストと型チェックが通る状態にする',
-      note: '夜間バッチ的な長時間タスクや完遂重視の実装に向いています。'
+      note: '夜間バッチ的な長時間タスクや完遂重視の実装に向いている'
     },
     {
       tool: 'agy',
@@ -1714,9 +1714,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'オンデマンドでマルチエージェント深層推論ループ（Deep Reasoning）を起動し、難問の調査・設計精度を極限まで高めます。',
+      desc: 'オンデマンドでマルチエージェント深層推論ループ（Deep Reasoning）を起動し、難問の調査・設計精度を極限まで高める',
       example: '/boost 分散ロックのデッドロック根本原因を特定して修正案を検証',
-      note: '通常の単一エージェント推論で解けない複雑なバグ・アルゴリズム設計に最適です。'
+      note: '通常の単一エージェント推論で解けない複雑なバグ・アルゴリズム設計に向く'
     },
     {
       tool: 'agy',
@@ -1726,9 +1726,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '名前付きの複数ワーカーと検証役（Verifier）が共有メッセージボード上で協調しながらタスクを並列遂行します。',
+      desc: '名前付きの複数ワーカーと検証役（Verifier）が共有メッセージボード上で協調しながらタスクを並列遂行する',
       example: '/swarm 全APIエンドポイントのOpenAPI仕様とテストを並列生成',
-      note: '最大10ワーカーを並列稼働させ、ボード上で進捗と検証を可視化できます。'
+      note: '最大10ワーカーを並列稼働させ、ボード上で進捗と検証を可視化できる'
     },
     {
       tool: 'agy',
@@ -1738,9 +1738,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '実行中スウォームの共有メッセージボードとワーカー状態をフルスクリーン表示します。',
+      desc: '実行中スウォームの共有メッセージボードとワーカー状態をフルスクリーン表示する',
       example: '/swarm board',
-      note: 'CLI TUI では Alt+S で即座に開き、終了後のステータス行は Alt+X で閉じられます。'
+      note: 'CLI TUI では Alt+S で即座に開き、終了後のステータス行は Alt+X で閉じられる'
     },
     {
       tool: 'agy',
@@ -1750,9 +1750,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '長期・大規模プロジェクト向けに、複数の自律エージェントチーム（オーケストレーター＋センチネル）を協調稼働させます。',
+      desc: '長期・大規模プロジェクト向けに、複数の自律エージェントチーム（オーケストレーター＋センチネル）を協調稼働させる',
       example: '/teamwork レガシーRailsアプリをNext.js+Goへ段階移行',
-      note: '有料プラン向け。定期進捗報告と長期タスク管理を自律的に回します。'
+      note: '有料プラン向け。定期進捗報告と長期タスク管理を自律的に回す'
     },
     {
       tool: 'agy',
@@ -1762,9 +1762,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI & App',
       kind: 'Workflow',
-      desc: 'エージェントが Python スクリプトを生成・実行し、parallel() や pipeline() で多数エージェントをフェーズ制御する Dynamic Workflows を起動します。',
+      desc: 'エージェントが Python スクリプトを生成・実行し、parallel() や pipeline() で多数エージェントをフェーズ制御する Dynamic Workflows を起動する',
       example: '/run-workflow 変更された各ファイルを並列レビューし、修正後に再検証する',
-      note: '各エージェントは構造化 JSON を返し、大量ログでメイン会話を汚染しません。全プラン利用可。'
+      note: '各エージェントは構造化 JSON を返し、大量ログでメイン会話を汚染しない。全プラン利用可'
     },
     {
       tool: 'agy',
@@ -1774,9 +1774,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '内蔵ブラウザサブエージェント（CLIでは Chrome DevTools MCP 経由）へ Web 操作・UI 検証・スクリーンショット確認を委譲します。',
+      desc: '内蔵ブラウザサブエージェント（CLIでは Chrome DevTools MCP 経由）へ Web 操作・UI 検証・スクリーンショット確認を委譲する',
       example: '/browser http://localhost:3000 を開きコンソールエラーとレスポンシブ表示を検証',
-      note: 'CLI では Chrome v144+ のリモートデバッグ有効化でローカル Chrome を直接操作できます。'
+      note: 'CLI では Chrome v144+ のリモートデバッグ有効化でローカル Chrome を直接操作できる'
     },
     {
       tool: 'agy',
@@ -1786,9 +1786,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'メイン会話の流れを止めずにバックグラウンドで脇道質問を実行します。',
+      desc: 'メイン会話の流れを止めずにバックグラウンドで脇道質問を実行する',
       example: '/btw GraphQL の Relay Cursor 仕様を簡単に確認したい',
-      note: '回答は /copy btw で即座にクリップボードへコピーできます。'
+      note: '回答は /copy btw で即座にクリップボードへコピーできる'
     },
     {
       tool: 'agy',
@@ -1798,9 +1798,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'これまでの会話をチェックポイント要約してコンテキストを解放します。引数を渡せば圧縮後にそのまま続行します。',
+      desc: 'これまでの会話をチェックポイント要約してコンテキストを解放する。引数を渡せば圧縮後にそのまま続行する',
       example: '/compact 次は単体テストの作成に進んで',
-      note: '長時間の開発でコンテキスト効率を維持するために使います。'
+      note: '長時間の開発でコンテキスト効率を維持するために使う'
     },
     {
       tool: 'agy',
@@ -1810,9 +1810,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: '現在セッションで行った修正や指摘を分析し、永続的な Rule や Agent Skill として保存するためのレビュー付き提案を生成します。',
+      desc: '現在セッションで行った修正や指摘を分析し、永続的な Rule や Agent Skill として保存するためのレビュー付き提案を生成する',
       example: '/learn 日付処理は常にTemporalまたはdate-fnsを使うルールにして',
-      note: '同じ指摘を二度と繰り返さないためのフィードバックループ構築コマンドです。'
+      note: '同じ指摘を二度と繰り返さないためのフィードバックループ構築コマンド'
     },
     {
       tool: 'agy',
@@ -1822,9 +1822,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'CLI & App',
       kind: 'Built-in',
-      desc: 'ワンショットタイマーまたは cron 定期スケジュールを登録し、指定時刻にエージェントを起こしてタスク実行します。',
+      desc: 'ワンショットタイマーまたは cron 定期スケジュールを登録し、指定時刻にエージェントを起こしてタスク実行する',
       example: '/schedule "every 10m" CIのステータスを確認して失敗していたら原因を報告',
-      note: 'ビルド待ち監視や定期チェックの自動化に便利です。'
+      note: 'ビルド待ちの監視や定期チェックの自動化に使う'
     },
     {
       tool: 'agy',
@@ -1834,9 +1834,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: '公式カスタマイズリファレンスを読み込み、Rules・Skills・Plugins・Hooks・MCP サーバーの作成・修正・解説を行わせます。',
+      desc: '公式カスタマイズリファレンスを読み込み、Rules・Skills・Plugins・Hooks・MCP サーバーの作成・修正・解説を行わせる',
       example: '/agy-customizations Postgres MCPと保存後lintフックをセットアップして',
-      note: '設定ファイルの仕様を調べずに一発で正しい JSON / SKILL.md を生成できます。'
+      note: '設定ファイルの仕様を調べずに一発で正しい JSON / SKILL.md を生成できる'
     },
     {
       tool: 'agy',
@@ -1846,9 +1846,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI & App',
       kind: 'Skill',
-      desc: 'Antigravity の使い方や設定方法について公式ドキュメントに基づく回答を取得します。',
+      desc: 'Antigravity の使い方や設定方法について公式ドキュメントに基づく回答を取得する',
       example: '/antigravity-guide Terminal Sandboxの許可ルールの書き方は？',
-      note: 'セッションから離れずに最新仕様を確認できます。'
+      note: 'セッションから離れずに最新仕様を確認できる'
     },
     {
       tool: 'agy',
@@ -1858,9 +1858,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'plan',
       surface: 'App Only',
       kind: 'Built-in',
-      desc: 'スケジュール実行＋事前承認権限（access_grants）を組み合わせた無人バックグラウンド自動化（Sidecar Automation）を作成・管理します。',
+      desc: 'スケジュール実行＋事前承認権限（access_grants）を組み合わせた無人バックグラウンド自動化（Sidecar Automation）を作成・管理する',
       example: '/automation 毎朝オープンPRを監査してサマリーを作成',
-      note: 'Antigravity App 専用機能です。'
+      note: 'Antigravity App 専用機能'
     },
     {
       tool: 'agy',
@@ -1870,9 +1870,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'App Only',
       kind: 'Skill',
-      desc: 'インタラクティブな HTML ウィジェット・図解・可視化ツールをチャット内埋め込みまたは Artifact として生成します。',
+      desc: 'インタラクティブな HTML ウィジェット・図解・可視化ツールをチャット内埋め込みまたは Artifact として生成する',
       example: '/generative_ui ステートマシンのインタラクティブ可視化ツールを作って',
-      note: 'Antigravity App 専用。単体 HTML Artifact としてプレビュー可能です。'
+      note: 'Antigravity App 専用。単体 HTML Artifact としてプレビュー可能'
     },
     {
       tool: 'agy',
@@ -1882,9 +1882,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'App Only',
       kind: 'Skill',
-      desc: 'MCP Apps（ui:// リソース、@modelcontextprotocol/ext-apps、CSP設定、inline/side panel/global UI）開発の公式リファレンスを読み込みます。',
+      desc: 'MCP Apps（ui:// リソース、@modelcontextprotocol/ext-apps、CSP設定、inline/side panel/global UI）開発の公式リファレンスを読み込む',
       example: '/mcp-app-development リリースチェックリスト用サイドパネルMCPアプリを作成',
-      note: 'Antigravity App 専用の対話 UI 付き MCP プラグイン構築に必須です。'
+      note: 'Antigravity App 専用の対話 UI 付き MCP プラグインを作る時に読み込む'
     },
     {
       tool: 'agy',
@@ -1894,9 +1894,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'App Only',
       kind: 'Skill',
-      desc: '旧形式の Markdown ワークフローファイルを最新のオープン標準 Agent Skills（SKILL.md）へ自動移行します。',
+      desc: '旧形式の Markdown ワークフローファイルを最新のオープン標準 Agent Skills（SKILL.md）へ自動移行する',
       example: '/migrate-workflows',
-      note: '旧ワークフローを安全にアーカイブしつつ /skill-name として即座に有効化します。'
+      note: '旧ワークフローを安全にアーカイブしつつ /skill-name として即座に有効化する'
     },
     {
       tool: 'agy',
@@ -1906,9 +1906,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Agent Manager パネルを開き、カスタムエージェントの切替やバックグラウンドサブエージェントの稼働状況・思考ログ・承認待ちを監視します。',
+      desc: 'Agent Manager パネルを開き、カスタムエージェントの切替やバックグラウンドサブエージェントの稼働状況・思考ログ・承認待ちを監視する',
       example: '/agents',
-      note: '行を選択して Enter で詳細ログ表示、K キーで対象サブエージェントと子スレッドを即時強制終了可能。'
+      note: '行を選択して Enter で詳細ログ表示、K キーで対象サブエージェントと子スレッドを即時強制終了可能'
     },
     {
       tool: 'agy',
@@ -1918,9 +1918,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Artifact Review パネルを開き、実装計画やウォークスルー等の生成物をレビュー・承認します。',
+      desc: 'Artifact Review パネルを開き、実装計画やウォークスルー等の生成物をレビュー・承認する',
       example: '/artifact',
-      note: 'パネル内では Shift+A で全 Artifact を一括承認できます。'
+      note: 'パネル内では Shift+A で全 Artifact を一括承認できる'
     },
     {
       tool: 'agy',
@@ -1930,9 +1930,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'インタラクティブ MCP サーバーマネージャを開き、稼働ステータス確認・再読み込み・接続ログ閲覧を行います。',
+      desc: 'インタラクティブ MCP サーバーマネージャを開き、稼働状態の確認・再読み込み・接続ログ閲覧',
       example: '/mcp',
-      note: '~/.gemini/config/mcp_config.json と .agents/mcp_config.json を統合管理します。'
+      note: '~/.gemini/config/mcp_config.json と .agents/mcp_config.json を統合管理する'
     },
     {
       tool: 'agy',
@@ -1942,9 +1942,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '読み込み済みのローカル／グローバル Agent Skills 一覧を表示します。/skills reload でディスクから即時再読み込み。',
+      desc: '読み込み済みのローカル／グローバル Agent Skills 一覧を表示する。/skills reload でディスクから即時再読み込み',
       example: '/skills reload',
-      note: '定義されたスキルは自動的に /<skill-name> としてスラッシュコマンド化されます。'
+      note: '定義されたスキルは自動的に /<skill-name> としてスラッシュコマンド化される'
     },
     {
       tool: 'agy',
@@ -1954,9 +1954,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Plugins Manager パネルを開くか、インライン引数でプラグインのインストール・有効化・一覧表示を行います。',
+      desc: 'Plugins Manager パネルを開くか、インライン引数でプラグインのインストール・有効化・一覧表示',
       example: '/plugin list',
-      note: 'シェルからは agy plugin validate --strict ./my-plugin で検証も可能です。'
+      note: 'シェルからは agy plugin validate --strict ./my-plugin で検証も可能'
     },
     {
       tool: 'agy',
@@ -1966,9 +1966,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'mcp',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'アクティブなライフサイクルフック（PreToolUse / PostToolUse 等）を閲覧・追加・オン／オフ切替します。',
+      desc: 'アクティブなライフサイクルフック（PreToolUse / PostToolUse 等）を閲覧・追加・オン／オフ切替する',
       example: '/hooks',
-      note: '~/.gemini/config/hooks.json および .agents/hooks.json から読み込まれます。'
+      note: '~/.gemini/config/hooks.json および .agents/hooks.json から読み込まれる'
     },
     {
       tool: 'agy',
@@ -1978,9 +1978,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Task Manager パネルを開き、バックグラウンドシェル実行ログや Dynamic Workflow の各フェーズ進捗を確認します。',
+      desc: 'Task Manager パネルを開き、バックグラウンドシェル実行ログや Dynamic Workflow の各フェーズ進捗を確認する',
       example: '/tasks',
-      note: 'ワークフロー行で Enter を押すとスクリプト・ログ・各エージェント会話まで掘り下げられます。'
+      note: 'ワークフロー行で Enter を押すとスクリプト・ログ・各エージェント会話まで掘り下げられる'
     },
     {
       tool: 'agy',
@@ -1990,9 +1990,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のアクティブワークスペースへ追加ディレクトリパスをマウントします。',
+      desc: '現在のアクティブワークスペースへ追加ディレクトリパスをマウントする',
       example: '/add-dir ../api-schema',
-      note: '起動時の --add-dir フラグ（複数回指定可）でも追加できます。'
+      note: '起動時の --add-dir フラグ（複数回指定可）でも追加できる'
     },
     {
       tool: 'agy',
@@ -2002,9 +2002,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ワークスペース全体を高速検索できるインタラクティブ Code Search パネルを開きます。',
+      desc: 'ワークスペース全体を高速検索できるインタラクティブ Code Search パネルを開く',
       example: '/cs verifyJwtToken',
-      note: 'エイリアス /cs や /search で素早く呼び出せます。'
+      note: 'エイリアス /cs や /search で素早く呼び出せる'
     },
     {
       tool: 'agy',
@@ -2014,9 +2014,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在の変更差分、ターンごとの変更、コミット差分を閲覧できるインタラクティブ Diff ビューアを開きます。',
+      desc: '現在の変更差分、ターンごとの変更、コミット差分を閲覧できるインタラクティブ Diff ビューアを開く',
       example: '/diff',
-      note: 'ターン単位での変更追跡ができるためレビューが容易です。'
+      note: 'ターン単位での変更追跡ができるためレビューが容易'
     },
     {
       tool: 'agy',
@@ -2026,9 +2026,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のコンテキストウィンドウ消費状況・内訳（ルール／スキル／MCP／会話）を可視化パネルで表示します。',
+      desc: '現在のコンテキストウィンドウ消費状況・内訳（ルール／スキル／MCP／会話）を可視化パネルで表示する',
       example: '/context',
-      note: '20,000トークンのカスタマイズ予算やコンテキスト残量の監視に有用です。'
+      note: '20,000トークンのカスタマイズ予算やコンテキスト残量の監視に有用'
     },
     {
       tool: 'agy',
@@ -2038,9 +2038,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '直前のエージェント応答、n 個前の応答、または最新の /btw 回答をクリップボードにコピーします。',
+      desc: '直前のエージェント応答、n 個前の応答、または最新の /btw 回答をクリップボードにコピーする',
       example: '/copy btw',
-      note: 'settings.json の copyOnSelect によりマウス選択自動コピーも有効です。'
+      note: 'settings.json の copyOnSelect によりマウス選択自動コピーも有効'
     },
     {
       tool: 'agy',
@@ -2050,9 +2050,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'code',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '指定したファイルパスをシステムのデフォルトエディタで直接開きます。',
+      desc: '指定したファイルパスをシステムのデフォルトエディタで直接開く',
       example: '/open src/index.ts',
-      note: 'settings.json の editor キーで外部エディタを指定できます。'
+      note: 'settings.json の editor キーで外部エディタを指定できる'
     },
     {
       tool: 'agy',
@@ -2062,9 +2062,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ターミナルをクリアし、アクティブな会話コンテキストをリセットして新規スレッドを始めます。',
+      desc: 'ターミナルをクリアし、アクティブな会話コンテキストをリセットして新規スレッドを始める',
       example: '/clear',
-      note: '見た目だけのクリアは Ctrl+L を使用します。'
+      note: '見た目だけのクリアは Ctrl+L を使用する'
     },
     {
       tool: 'agy',
@@ -2074,9 +2074,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在の会話スレッドを新しい並列セッションとして複製（フォーク）します。',
+      desc: '現在の会話スレッドを新しい並列セッションとして複製（フォーク）する',
       example: '/fork',
-      note: '設計の別案を同時検証したいときに便利です。'
+      note: '設計の別案を同時検証したいときに便利'
     },
     {
       tool: 'agy',
@@ -2086,9 +2086,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '会話ピッカーオーバーレイを開き、過去の会話スレッドを選択して読み込みます。',
+      desc: '会話ピッカーオーバーレイを開き、過去の会話スレッドを選択して読み込む',
       example: '/resume',
-      note: 'settings.json の pickerGrouping: "grouped" でワークスペース別グループ表示が可能です。'
+      note: 'settings.json の pickerGrouping: "grouped" でワークスペース別にグループ表示できる'
     },
     {
       tool: 'agy',
@@ -2098,9 +2098,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '会話履歴を過去の任意のメッセージ地点までロールバックします。',
+      desc: '会話履歴を過去の任意のメッセージ地点までロールバックする',
       example: '/rewind',
-      note: '方向性を誤ったターンからやり直す際に重宝します。'
+      note: '方向性を誤ったターンからやり直す際に重宝する'
     },
     {
       tool: 'agy',
@@ -2110,9 +2110,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '現在のセッションスレッドに分かりやすい名前を付けます。',
+      desc: '現在のセッションスレッドに分かりやすい名前を付ける',
       example: '/rename checkout-refactor',
-      note: '/resume ピッカーでの検索性が向上します。'
+      note: '/resume ピッカーでの検索性が向上する'
     },
     {
       tool: 'agy',
@@ -2122,9 +2122,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '優先推論モデルを選択・保存します。/model <モデル> <プロンプト> と書くとデフォルトを変えず1回だけ別モデルで実行できます。',
+      desc: '優先推論モデルを選択・保存する。/model <モデル> <プロンプト> と書くとデフォルトを変えず1回だけ別モデルで実行できる',
       example: '/model gemini-4-neon この設計のボトルネックを指摘して',
-      note: '1回限りのモデル切替構文が標準で用意されている点が便利です。'
+      note: '1回限りのモデル切替構文が標準で用意されている'
     },
     {
       tool: 'agy',
@@ -2134,9 +2134,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'model',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'アクティブモデルの推論強度（low〜max）を設定・確認します。',
+      desc: 'アクティブモデルの推論強度（low〜max）を設定・確認する',
       example: '/effort max',
-      note: '起動時は agy --effort high でも指定できます。'
+      note: '起動時は agy --effort high でも指定できる'
     },
     {
       tool: 'agy',
@@ -2146,9 +2146,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'インタラクティブ Settings Editor（~/.gemini/antigravity-cli/settings.json）を開きます。',
+      desc: 'インタラクティブ Settings Editor（~/.gemini/antigravity-cli/settings.json）を開く',
       example: '/config',
-      note: 'agentMode / colorScheme / enableTerminalSandbox / verbosity などをGUI風に調整可能。'
+      note: 'agentMode / colorScheme / enableTerminalSandbox / verbosity などをGUI風に調整可能'
     },
     {
       tool: 'agy',
@@ -2158,9 +2158,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ツール権限マネージャを開き、read_file / write_file / command / mcp / read_url などの許可・拒否ルールを管理します。',
+      desc: 'ツール権限マネージャを開き、read_file / write_file / command / mcp / read_url などの許可・拒否ルールを管理する',
       example: '/permissions',
-      note: 'Shift+Tab で実行モード（default → accept-edits → auto → plan）も循環切替できます。'
+      note: 'Shift+Tab で実行モード（default → accept-edits → auto → plan）も循環切替できる'
     },
     {
       tool: 'agy',
@@ -2170,9 +2170,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'キーボードショートカットエディタ（~/.gemini/antigravity-cli/keybindings.json）を開きます。',
+      desc: 'キーボードショートカットエディタ（~/.gemini/antigravity-cli/keybindings.json）を開く',
       example: '/keybindings',
-      note: 'Vim モードは settings.json の editorMode: "vim" で設定します。'
+      note: 'Vim モードは settings.json の editorMode: "vim" で設定する'
     },
     {
       tool: 'agy',
@@ -2182,9 +2182,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '画面下部のステータスバー表示項目をカスタマイズするオーバーレイを開きます。',
+      desc: '画面下部のステータスバー表示項目をカスタマイズするオーバーレイを開く',
       example: '/statusline',
-      note: 'モデル、モード、クレジット、ブランチ等の表示を最適化できます。'
+      note: 'モデル、モード、クレジット、ブランチ等の表示を最適化できる'
     },
     {
       tool: 'agy',
@@ -2194,9 +2194,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'ターミナルウィンドウタイトルの自動更新をオン／オフまたは任意のタイトルへ設定します。',
+      desc: 'ターミナルウィンドウタイトルの自動更新をオン／オフまたは任意のタイトルへ設定する',
       example: '/title on',
-      note: '複数タブ運用時に作業中のセッションを一目で判別できます。'
+      note: '複数タブ運用時に作業中のセッションを一目で判別できる'
     },
     {
       tool: 'agy',
@@ -2206,9 +2206,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'agents',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'アクティブなターミナルセッションを任意のブラウザから遠隔操作できる Remote Control を切り替えます。',
+      desc: 'アクティブなターミナルセッションを任意のブラウザから遠隔操作できる Remote Control を切り替える',
       example: '/remote-control on',
-      note: 'バックグラウンド常駐デーモンは agy remote-control start で管理できます。'
+      note: 'バックグラウンド常駐デーモンは agy remote-control start で管理できる'
     },
     {
       tool: 'agy',
@@ -2218,9 +2218,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'モデルのクォータ使用状況を表示します。',
+      desc: 'モデルのクォータ使用状況を表示する',
       example: '/usage',
-      note: '追加 AI クレジットの残高確認には /credits を使用します。'
+      note: '追加 AI クレジットの残高確認には /credits を使用する'
     },
     {
       tool: 'agy',
@@ -2230,9 +2230,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '残りの AI クレジット残高と追加購入リンクを表示します。',
+      desc: '残りの AI クレジット残高と追加購入リンクを表示する',
       example: '/credits',
-      note: 'settings.json の useG1Credits: true でプラン枠超過時に自動消費できます。'
+      note: 'settings.json の useG1Credits: true でプラン枠超過時に自動消費できる'
     },
     {
       tool: 'agy',
@@ -2242,9 +2242,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'config',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: '音声会話（/voice live）または音声ディクテーション（/voice dictate / /record）を開始します。',
+      desc: '音声会話（/voice live）または音声ディクテーション（/voice dictate / /record）を開始する',
       example: '/voice dictate',
-      note: 'TUI では F5 キーでもディクテーション開始／停止が可能です。SSH先では agy mic-serve と併用可。'
+      note: 'TUI では F5 キーでもディクテーションを開始／停止できる。SSH先では agy mic-serve と併用可'
     },
     {
       tool: 'agy',
@@ -2254,9 +2254,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'インタラクティブなリリースノートビューアを開きます（ヘッドレス時は標準出力へ表示）。',
+      desc: 'インタラクティブなリリースノートビューアを開く（ヘッドレス時は標準出力へ表示）',
       example: '/changelog',
-      note: 'シェルからは agy changelog でも閲覧できます。'
+      note: 'シェルからは agy changelog でも閲覧できる'
     },
     {
       tool: 'agy',
@@ -2266,9 +2266,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'フィードバック送信パネルを開きます。',
+      desc: 'フィードバック送信パネルを開く',
       example: '/feedback',
-      note: '改善要望やバグ報告を直接送信できます。'
+      note: '改善要望やバグ報告を直接送信できる'
     },
     {
       tool: 'agy',
@@ -2278,9 +2278,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'コマンド一覧とショートカットのヘルプパネルを開きます。',
+      desc: 'コマンド一覧とショートカットのヘルプパネルを開く',
       example: '/help',
-      note: 'プロンプトで / を打つだけでもリアルタイム補完候補が表示されます。'
+      note: 'プロンプトで / を打つだけでもリアルタイム補完候補が表示される'
     },
     {
       tool: 'agy',
@@ -2290,9 +2290,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'diag',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'プロファイルを切断し、OS のセキュアキーリングから認証トークンを削除します。',
+      desc: 'プロファイルを切断し、OS のセキュアキーリングから認証トークンを削除する',
       example: '/logout',
-      note: 'アカウント切り替え前に安全にトークンを消去できます。'
+      note: 'アカウント切り替え前に安全にトークンを消去できる'
     },
     {
       tool: 'agy',
@@ -2302,9 +2302,9 @@ window.CLI_GUIDE_COMMANDS = (() => {
       category: 'session',
       surface: 'CLI',
       kind: 'Built-in',
-      desc: 'Antigravity CLI の TUI セッションを終了して元のシェルに戻ります。',
+      desc: 'Antigravity CLI の TUI セッションを終了して元のシェルに戻る',
       example: '/exit',
-      note: '空プロンプトでの Ctrl+D または Ctrl+C 2回押しでも終了できます。'
+      note: '空プロンプトでの Ctrl+D または Ctrl+C 2回押しでも終了できる'
     }
   ];
 
@@ -2315,147 +2315,147 @@ window.CLI_GUIDE_COMMANDS = (() => {
       codex: '/plan',
       claude: '/plan',
       agy: '/plan',
-      note: 'Antigravity には仕様を1問ずつ詰める /grill-me もあります。'
+      note: 'Antigravity には仕様を1問ずつ詰める /grill-me もある'
     },
     {
       intent: '完了条件まで自律継続する（Goal モード）',
       codex: '/goal',
       claude: '/goal',
       agy: '/goal',
-      note: '3ツールすべて /goal で統一。長時間タスクの完遂に必須。'
+      note: '3ツールとも /goal で統一。長時間タスクの完遂に使う'
     },
     {
       intent: 'プロジェクト指示ファイルを自動生成',
       codex: '/init',
       claude: '/init',
       agy: '/learn',
-      note: 'Codex は AGENTS.md、Claude は CLAUDE.md を生成。Antigravity は /learn や /agy-customizations でルール化。'
+      note: 'Codex は AGENTS.md、Claude は CLAUDE.md を生成。Antigravity は /learn や /agy-customizations でルール化'
     },
     {
       intent: '会話コンテキストを要約・圧縮',
       codex: '/compact',
       claude: '/compact',
       agy: '/compact',
-      note: 'Claude / Antigravity は引数で重点指示・継続メッセージを渡せます。'
+      note: 'Claude / Antigravity は引数で重点指示・継続メッセージを渡せる'
     },
     {
       intent: '会話履歴を汚さずに脇道質問する',
       codex: '/side',
       claude: '/btw',
       agy: '/btw',
-      note: 'Codex は /side、Claude Code と Antigravity は /btw。'
+      note: 'Codex は /side、Claude Code と Antigravity は /btw'
     },
     {
       intent: '接続中の MCP サーバー一覧・管理',
       codex: '/mcp',
       claude: '/mcp',
       agy: '/mcp',
-      note: 'CLI 管理はそれぞれ codex mcp / claude mcp / agy mcp。'
+      note: 'CLI 管理はそれぞれ codex mcp / claude mcp / agy mcp'
     },
     {
       intent: 'Agent Skills を参照・実行する',
       codex: '/skills',
       claude: '/skills',
       agy: '/skills',
-      note: 'Codex は $skill でも明示呼び出し可能。Claude / Antigravity は /skill-name で即実行。'
+      note: 'Codex は $skill でも明示呼び出し可能。Claude / Antigravity は /skill-name で即実行'
     },
     {
       intent: 'ライフサイクルフックを確認・管理',
       codex: '/hooks',
       claude: '/hooks',
       agy: '/hooks',
-      note: 'Codex は /hooks でのハッシュ信頼承認が必須です。'
+      note: 'Codex は /hooks でのハッシュ信頼承認が必須'
     },
     {
       intent: '使用モデル・推論強度を切り替える',
       codex: '/model',
       claude: '/model',
       agy: '/model',
-      note: '推論強度は Codex が /reasoning (App)、Claude / Antigravity が /effort。'
+      note: '推論強度は Codex が /reasoning (App)、Claude / Antigravity が /effort'
     },
     {
       intent: '作業ツリーの差分（Git diff）を確認',
       codex: '/diff',
       claude: '/diff',
       agy: '/diff',
-      note: '3ツールすべて /diff に対応。'
+      note: '3ツールすべて /diff に対応'
     },
     {
       intent: 'AI コードレビューを実行する',
       codex: '/review',
       claude: '/code-review',
       agy: '/run-workflow',
-      note: 'Claude は --fix や ultra クラウドレビュー、セキュリティ専門の /security-review も内蔵。'
+      note: 'Claude は --fix や ultra クラウドレビュー、セキュリティ専門の /security-review も内蔵'
     },
     {
       intent: '過去の会話スレッドを再開する',
       codex: '/resume',
       claude: '/resume',
       agy: '/resume',
-      note: 'CLI起動フラグも codex resume / claude -r / agy -c で対応。'
+      note: 'CLI起動フラグも codex resume / claude -r / agy -c で対応'
     },
     {
       intent: '会話を複製・分岐して別案を試す',
       codex: '/fork',
       claude: '/branch',
       agy: '/fork',
-      note: 'Claude は手元切替が /branch、裏で並列続行が /fork と明確に分かれています。'
+      note: 'Claude は手元切替が /branch、裏で並列続行が /fork と明確に分かれている'
     },
     {
       intent: 'チェックポイントまで巻き戻す（Undo）',
       codex: 'Esc Esc',
       claude: '/rewind',
       agy: '/rewind',
-      note: 'Codex CLI では空欄で Esc 2回により直前メッセージを編集・やり直し可能。'
+      note: 'Codex CLI では空欄で Esc 2回により直前メッセージを編集・やり直し可能'
     },
     {
       intent: 'コンテキスト消費量・使用枠を確認',
       codex: '/status',
       claude: '/context',
       agy: '/context',
-      note: '利用枠・コストは3ツールとも /usage で確認できます。'
+      note: '利用枠・コストは3ツールとも /usage で確認できる'
     },
     {
       intent: 'ツール権限・承認ポリシーを変更',
       codex: '/permissions',
       claude: '/permissions',
       agy: '/permissions',
-      note: 'Claude と Antigravity は Shift+Tab で権限モード循環切替が可能。'
+      note: 'Claude と Antigravity は Shift+Tab で権限モードを循環切替できる'
     },
     {
       intent: '大規模並列タスク・マルチエージェント実行',
       codex: '/worktree',
       claude: '/batch',
       agy: '/swarm',
-      note: 'Antigravity は /swarm・/teamwork・/run-workflow の3層オーケストレーションを搭載。'
+      note: 'Antigravity は /swarm・/teamwork・/run-workflow の3層オーケストレーションを搭載'
     },
     {
       intent: 'ブラウザを自動操作して UI 検証する',
       codex: 'Computer Use',
       claude: '/claude-in-chrome',
       agy: '/browser',
-      note: 'Antigravity は /browser で専用ブラウザサブエージェントを起動できます。'
+      note: 'Antigravity は /browser で専用ブラウザサブエージェントを起動できる'
     },
     {
       intent: '別デバイス・Web から遠隔操作する',
       codex: 'codex remote-control',
       claude: '/remote-control',
       agy: '/remote-control',
-      note: 'いずれもローカル実行環境をブラウザやスマホから安全に操作可能。'
+      note: 'いずれもローカル実行環境をブラウザやスマホから安全に操作可能'
     },
     {
       intent: '定期スケジュール実行を登録する',
       codex: 'Scheduled tasks',
       claude: '/loop',
       agy: '/schedule',
-      note: 'Claude はセッション内が /loop、クラウド常駐が /schedule。Antigravity は App 側で /automation も利用可。'
+      note: 'Claude はセッション内が /loop、クラウド常駐が /schedule。Antigravity は App 側で /automation も利用可'
     },
     {
       intent: '他エージェントから設定を移行する',
       codex: '/import',
       claude: '/import',
       agy: 'Migrate UI',
-      note: 'Codex・Claude・Antigravity 間で AGENTS.md / Skills / MCP の相互移行が進んでいます。'
+      note: 'Codex・Claude・Antigravity 間で AGENTS.md / Skills / MCP の相互移行が進んでいる'
     }
   ];
 
