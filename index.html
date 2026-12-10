@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Codex・Claude Code・Antigravity 比較リファレンス</title>
   <meta name="description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
-  <link rel="canonical" href="https://pg-darksan.github.io/ai-coding-cli-guide/">
+  <link rel="canonical" href="https://ai-coding-cli-guide.hisator-notebook.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Codex・Claude Code・Antigravity 比較リファレンス">
   <meta property="og:description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
-  <meta property="og:url" content="https://pg-darksan.github.io/ai-coding-cli-guide/">
-  <meta property="og:site_name" content="AI CLI 徹底リファレンス">
+  <meta property="og:url" content="https://ai-coding-cli-guide.hisator-notebook.com/">
+  <meta property="og:site_name" content="AI CLI リファレンス">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:image" content="https://pg-darksan.github.io/ai-coding-cli-guide/ogp.png">
+  <meta property="og:image" content="https://ai-coding-cli-guide.hisator-notebook.com/ogp.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Codex・Claude Code・Antigravity 比較リファレンス">
+  <meta name="twitter:description" content="Codex・Claude Code・Antigravity のスラッシュコマンド190件を検索・コピーでき、3ツール分の MCP 設定ビルダーと、内蔵ツール・Hooks・Skills・CLI フラグの対照表をまとめた非公式リファレンス">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "AI CLI 徹底リファレンス",
-    "url": "https://pg-darksan.github.io/ai-coding-cli-guide/",
+    "name": "AI CLI リファレンス",
+    "url": "https://ai-coding-cli-guide.hisator-notebook.com/",
     "description": "OpenAI Codex・Anthropic Claude Code・Google Antigravity のスラッシュコマンド・MCP 設定・内蔵ツール・Hooks・Skills・CLI フラグを横断して引ける非公式の日本語リファレンス",
     "inLanguage": "ja"
   }
@@ -33,30 +35,23 @@
   <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-  <!-- ================= Sticky Header ================= -->
+  <a class="skip-link" href="#workspace-main">本文へスキップ</a>
+
+  <!-- ================= Clean Sticky Header ================= -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="AI CLI 徹底リファレンス トップへ">
+      <a href="#compare" class="brand" id="brand-home-link" aria-label="AI CLI リファレンス トップへ">
         <span class="brand-mark" aria-hidden="true">&gt;_</span>
-        <span>
-          <span class="brand-title">AI CLI 徹底リファレンス</span>
+        <span class="brand-text">
+          <span class="brand-title">AI CLI リファレンス</span>
           <span class="brand-sub">Codex · Claude Code · Antigravity</span>
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="主要セクション">
-        <a href="#compare" class="nav-link">比較表</a>
-        <a href="#slash-commands" class="nav-link">コマンド</a>
-        <a href="#mcp-guide" class="nav-link">MCP</a>
-        <a href="#architecture" class="nav-link">ツール・Hooks</a>
-        <a href="#cli-shortcuts" class="nav-link">CLI・キー</a>
-        <a href="#migration" class="nav-link">移行ガイド</a>
-      </nav>
-
       <div class="header-actions">
         <button type="button" class="header-search-trigger" id="header-search-trigger" aria-label="コマンドを検索">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <span>コマンド検索</span>
+          <span class="header-search-label">コマンド検索</span>
           <kbd>/</kbd>
         </button>
 
@@ -65,499 +60,527 @@
     </div>
   </header>
 
-  <main id="top">
-    <!-- ================= Editorial Hero ================= -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="hero-eyebrow">
-          <span>2026年12月 公式ドキュメント準拠</span>
-          <span class="hero-eyebrow-sep" aria-hidden="true">/</span>
-          <span>日本語リファレンス &amp; MCP設定ジェネレーター</span>
-        </div>
+  <!-- ================= Compact, Readable Hero ================= -->
+  <section class="hero" id="top" aria-labelledby="hero-heading">
+    <div class="container">
+      <p class="hero-kicker">2026年12月 公式ドキュメント準拠 · 日本語リファレンス</p>
+      <h1 class="hero-title" id="hero-heading">Codex・Claude Code・Antigravity 比較リファレンス</h1>
+      <p class="hero-lead">
+        OpenAI <strong>Codex</strong>、Anthropic <strong>Claude Code</strong>、Google <strong>Antigravity</strong> の3大AIコーディングエージェントを横断解説。スラッシュコマンドの検索・コピー、3ツール分を同時に出す MCP 設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ・ショートカットを下のタブで切り替えて引ける
+      </p>
 
-        <h1 class="hero-title" id="hero-heading">Codex・Claude Code・Antigravity 比較リファレンス</h1>
-
-        <p class="hero-lead">
-          OpenAI <strong>Codex</strong>、Anthropic <strong>Claude Code</strong>、Google <strong>Antigravity</strong> の3大AIコーディングエージェントを横断解説。
-          スラッシュコマンドの検索・コピー、3ツール分を同時に出す MCP 設定ビルダー、内蔵ツール、ライフサイクルフック、Agent Skills、CLIフラグ・ショートカットをまとめた
-        </p>
-
-        <div class="hero-stats" aria-label="収録データ数">
-          <div class="hero-stat">
-            <span class="hero-stat-num" id="stat-slash-total">180+</span>
-            <span class="hero-stat-label">スラッシュコマンド解説</span>
+      <div class="platform-trio" aria-label="対象ツール概要">
+        <article class="platform-card">
+          <div class="platform-card-head">
+            <div class="platform-name-wrap">
+              <span class="platform-dot platform-dot--codex" aria-hidden="true"></span>
+              <h2 class="platform-name">Codex</h2>
+            </div>
+            <span class="platform-vendor">OpenAI</span>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" id="stat-tools-total">46</span>
-            <span class="hero-stat-label">内蔵ツール仕様</span>
+          <p class="platform-summary">
+            TOML 設定と OS サンドボックスを軸に、CLI・Desktop・Cloud 間で MCP や Skills を統一
+          </p>
+          <dl class="platform-specs">
+            <div class="platform-spec-row"><dt>設定</dt><dd>~/.codex/config.toml</dd></div>
+            <div class="platform-spec-row"><dt>指示</dt><dd>AGENTS.md · .agents/skills/</dd></div>
+          </dl>
+          <div class="platform-card-foot">
+            <button type="button" class="platform-filter-btn" data-jump-tool="codex" id="jump-codex-btn">コマンドを見る →</button>
+            <a href="https://developers.openai.com/codex/cli" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" id="stat-cli-total">36</span>
-            <span class="hero-stat-label">CLIサブコマンド &amp; フラグ</span>
+        </article>
+
+        <article class="platform-card">
+          <div class="platform-card-head">
+            <div class="platform-name-wrap">
+              <span class="platform-dot platform-dot--claude" aria-hidden="true"></span>
+              <h2 class="platform-name">Claude Code</h2>
+            </div>
+            <span class="platform-vendor">Anthropic</span>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" id="stat-shortcuts-total">16</span>
-            <span class="hero-stat-label">ショートカット対照項目</span>
+          <p class="platform-summary">
+            多数のコマンド、20種超の Hooks、MCP Tool Search、<code>/batch</code> 並列実行を備える
+          </p>
+          <dl class="platform-specs">
+            <div class="platform-spec-row"><dt>設定</dt><dd>~/.claude/settings.json</dd></div>
+            <div class="platform-spec-row"><dt>指示</dt><dd>CLAUDE.md · .claude/skills/</dd></div>
+          </dl>
+          <div class="platform-card-foot">
+            <button type="button" class="platform-filter-btn" data-jump-tool="claude" id="jump-claude-btn">コマンドを見る →</button>
+            <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
           </div>
-        </div>
+        </article>
 
-        <!-- 3 Platform Overview Cards -->
-        <div class="platform-trio">
-          <article class="platform-card">
-            <div class="platform-card-head">
-              <div class="platform-name-wrap">
-                <span class="platform-dot platform-dot--codex" aria-hidden="true"></span>
-                <h2 class="platform-name">Codex</h2>
-              </div>
-              <span class="platform-vendor">OpenAI</span>
+        <article class="platform-card">
+          <div class="platform-card-head">
+            <div class="platform-name-wrap">
+              <span class="platform-dot platform-dot--agy" aria-hidden="true"></span>
+              <h2 class="platform-name">Antigravity</h2>
             </div>
-            <p class="platform-summary">
-              TOML ベースの一貫した設定と OS サンドボックスを強みに、CLI・ChatGPT Desktop・IDE・Codex Cloud 間で MCP や Skills を共有。<code>mcp_tool</code> フックや Worktree 分離にも対応。
-            </p>
-            <dl class="platform-specs">
-              <div class="platform-spec-row"><dt>CLI / 設定</dt><dd>codex · ~/.codex/config.toml</dd></div>
-              <div class="platform-spec-row"><dt>指示 / Skills</dt><dd>AGENTS.md · .agents/skills/</dd></div>
-              <div class="platform-spec-row"><dt>MCP 設定</dt><dd>[mcp_servers.&lt;id&gt;] (TOML)</dd></div>
-            </dl>
-            <div class="platform-card-foot">
-              <button type="button" class="platform-filter-btn" data-jump-tool="codex" id="jump-codex-btn">Codex コマンドを見る →</button>
-              <a href="https://developers.openai.com/codex/cli" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
-            </div>
-          </article>
-
-          <article class="platform-card">
-            <div class="platform-card-head">
-              <div class="platform-name-wrap">
-                <span class="platform-dot platform-dot--claude" aria-hidden="true"></span>
-                <h2 class="platform-name">Claude Code</h2>
-              </div>
-              <span class="platform-vendor">Anthropic</span>
-            </div>
-            <p class="platform-summary">
-              多数のコマンドと20種超の Hooks・Auto Mode 分類器・MCP Tool Search 遅延読込・WebSocket Channels・<code>/batch</code> 並列 worktree 実行・自身を MCP 化する <code>claude mcp serve</code> まで備える。
-            </p>
-            <dl class="platform-specs">
-              <div class="platform-spec-row"><dt>CLI / 設定</dt><dd>claude · ~/.claude/settings.json</dd></div>
-              <div class="platform-spec-row"><dt>指示 / Skills</dt><dd>CLAUDE.md · .claude/skills/</dd></div>
-              <div class="platform-spec-row"><dt>MCP 設定</dt><dd>.mcp.json / ~/.claude.json</dd></div>
-            </dl>
-            <div class="platform-card-foot">
-              <button type="button" class="platform-filter-btn" data-jump-tool="claude" id="jump-claude-btn">Claude Code を見る →</button>
-              <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
-            </div>
-          </article>
-
-          <article class="platform-card">
-            <div class="platform-card-head">
-              <div class="platform-name-wrap">
-                <span class="platform-dot platform-dot--agy" aria-hidden="true"></span>
-                <h2 class="platform-name">Antigravity</h2>
-              </div>
-              <span class="platform-vendor">Google</span>
-            </div>
-            <p class="platform-summary">
-              App・CLI・IDE・ACP を横断し、<code>/grill-me</code> 設計インタビュー、<code>/swarm</code> 共有ボード並列、<code>/run-workflow</code> Python 動的ワークフロー、実ブラウザ検証、対話 UI 付き MCP Apps (<code>ui://</code>) を標準搭載。
-            </p>
-            <dl class="platform-specs">
-              <div class="platform-spec-row"><dt>CLI / 設定</dt><dd>agy · ~/.gemini/antigravity-cli/</dd></div>
-              <div class="platform-spec-row"><dt>指示 / Skills</dt><dd>GEMINI.md · .agents/skills/</dd></div>
-              <div class="platform-spec-row"><dt>MCP 設定</dt><dd>.agents/mcp_config.json</dd></div>
-            </dl>
-            <div class="platform-card-foot">
-              <button type="button" class="platform-filter-btn" data-jump-tool="agy" id="jump-agy-btn">Antigravity を見る →</button>
-              <a href="https://antigravity.google/docs/cli/reference/" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
-            </div>
-          </article>
-        </div>
+            <span class="platform-vendor">Google</span>
+          </div>
+          <p class="platform-summary">
+            <code>/grill-me</code> 設計対話、<code>/swarm</code> 協調並列、実ブラウザ検証、対話 UI 付き MCP Apps に対応
+          </p>
+          <dl class="platform-specs">
+            <div class="platform-spec-row"><dt>設定</dt><dd>.agents/mcp_config.json</dd></div>
+            <div class="platform-spec-row"><dt>指示</dt><dd>GEMINI.md · .agents/skills/</dd></div>
+          </dl>
+          <div class="platform-card-foot">
+            <button type="button" class="platform-filter-btn" data-jump-tool="agy" id="jump-agy-btn">コマンドを見る →</button>
+            <a href="https://antigravity.google/docs/cli/reference/" target="_blank" rel="noopener noreferrer" class="platform-doc-link">公式 Docs ↗</a>
+          </div>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
+  <!-- ================= Sticky Primary Section Navigation ================= -->
+  <nav class="section-nav-bar" id="primary-nav-bar" aria-label="リファレンスセクション切替">
+    <div class="container">
+      <div class="section-nav-tabs" id="primary-tabs" role="tablist">
+        <button type="button" class="primary-tab is-active" role="tab" aria-selected="true" aria-controls="view-compare" data-section="compare" id="nav-tab-compare">
+          比較・早見表
+        </button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="view-commands" data-section="commands" id="nav-tab-commands">
+          コマンド辞典 <span class="primary-tab-badge" id="badge-slash-total">150+</span>
+        </button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="view-mcp" data-section="mcp" id="nav-tab-mcp">
+          MCP ガイド
+        </button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="view-architecture" data-section="architecture" id="nav-tab-architecture">
+          ツール・Hooks・Skills
+        </button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="view-cli" data-section="cli" id="nav-tab-cli">
+          CLI・ショートカット
+        </button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="view-migration" data-section="migration" id="nav-tab-migration">
+          使い分け・移行
+        </button>
+      </div>
+    </div>
+  </nav>
 
-    <!-- ================= Section 1: Comparison Matrix & Rosetta Stone ================= -->
-    <section class="section" id="compare" aria-labelledby="compare-heading">
+  <!-- ================= Focused Workspace Main ================= -->
+  <main class="workspace-main" id="workspace-main" tabindex="-1">
+
+    <!-- ========== VIEW 1: 比較・早見表 ========== -->
+    <section class="workspace-section" id="view-compare" role="tabpanel" aria-labelledby="nav-tab-compare" data-section-panel="compare">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">01 · ARCHITECTURE OVERVIEW</span>
-            <h2 class="section-title" id="compare-heading">3大AIコーディングエージェント 総合比較マトリクス</h2>
+            <h2 class="section-title">3ツール比較・やりたいこと別早見表</h2>
             <p class="section-desc">
-              設定ファイル形式、MCP接続とコンテキスト最適化、Skills・Hooks・マルチエージェント機構の違いを一目で比較できる。
+              やりたいこと別のコマンド早見表と、設定ファイル形式・MCP接続とコンテキスト最適化・Skills・Hooks・マルチエージェント機構の比較表。コマンドチップはクリックでコピーできる
             </p>
           </div>
         </div>
 
-        <div class="table-frame">
-          <div class="table-scroll">
-            <table class="ref-table">
-              <thead>
-                <tr>
-                  <th scope="col" class="col-axis">比較軸</th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>OpenAI Codex</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Google Antigravity</span></th>
-                </tr>
-              </thead>
-              <tbody id="comparison-tbody"></tbody>
-            </table>
+        <div class="subtabs-bar" id="compare-subtabs" role="tablist" aria-label="比較表示切替">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-subtab-group="compare" data-subtab-target="panel-rosetta" id="subtab-rosetta">
+            やりたいこと別 早見表（Rosetta Stone）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="compare" data-subtab-target="panel-matrix" id="subtab-matrix">
+            機能・アーキテクチャ比較表
+          </button>
+        </div>
+
+        <div class="subtab-panel" id="panel-rosetta" data-subtab-panel="compare">
+          <div class="table-frame">
+            <div class="table-scroll">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th scope="col" class="col-intent">やりたいこと</th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity</span></th>
+                  </tr>
+                </thead>
+                <tbody id="rosetta-tbody"></tbody>
+              </table>
+            </div>
           </div>
         </div>
 
-        <h3 class="subsection-title" id="rosetta">やりたいこと別・コマンド早見対照表（Rosetta Stone）</h3>
-        <p class="section-desc" style="margin-bottom:16px;">
-          3つのツールを行き来するときに迷いがちな操作を意図別にマッピング。各コマンドチップをクリックするとそのままコピーできる。
-        </p>
-
-        <div class="table-frame">
-          <div class="table-scroll">
-            <table class="ref-table">
-              <thead>
-                <tr>
-                  <th scope="col">やりたいこと（開発シナリオ）</th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity</span></th>
-                </tr>
-              </thead>
-              <tbody id="rosetta-tbody"></tbody>
-            </table>
+        <div class="subtab-panel" id="panel-matrix" data-subtab-panel="compare" hidden>
+          <div class="table-frame">
+            <div class="table-scroll">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th scope="col" class="col-axis">比較軸</th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>OpenAI Codex</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Google Antigravity</span></th>
+                  </tr>
+                </thead>
+                <tbody id="comparison-tbody"></tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= Section 2: Slash Command Explorer ================= -->
-    <section class="section" id="slash-commands" aria-labelledby="slash-heading">
+    <!-- ========== VIEW 2: スラッシュコマンド辞典 ========== -->
+    <section class="workspace-section" id="view-commands" role="tabpanel" aria-labelledby="nav-tab-commands" data-section-panel="commands" hidden>
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">02 · SLASH COMMANDS REFERENCE</span>
-            <h2 class="section-title" id="slash-heading">スラッシュコマンド完全辞典</h2>
+            <h2 class="section-title">スラッシュコマンド辞典</h2>
             <p class="section-desc">
               CLI・Desktop App・バンドルスキル・動的ワークフローまで網羅。ツール別タブ・カテゴリ・キーワード検索（<code>/</code> または <code>⌘K</code>）で即座に絞り込める。
             </p>
           </div>
         </div>
 
-        <div class="explorer-toolbar" role="region" aria-label="コマンド検索とフィルタ">
-          <div class="toolbar-top">
-            <div class="platform-tabs" id="cmd-platform-tabs" role="tablist" aria-label="対象ツール切替">
-              <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-cmd-tool="all" id="tab-all">
-                すべて <span class="tab-count" id="count-tab-all">0</span>
-              </button>
-              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="codex" id="tab-codex">
-                <span class="platform-dot platform-dot--codex" aria-hidden="true"></span>Codex <span class="tab-count" id="count-tab-codex">0</span>
-              </button>
-              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="claude" id="tab-claude">
-                <span class="platform-dot platform-dot--claude" aria-hidden="true"></span>Claude Code <span class="tab-count" id="count-tab-claude">0</span>
-              </button>
-              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="agy" id="tab-agy">
-                <span class="platform-dot platform-dot--agy" aria-hidden="true"></span>Antigravity <span class="tab-count" id="count-tab-agy">0</span>
-              </button>
-            </div>
-
-            <div class="toolbar-right">
-              <div class="search-box">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                <label for="cmd-search-input" class="sr-only">スラッシュコマンドを検索</label>
-                <input
-                  type="search"
-                  id="cmd-search-input"
-                  class="search-input"
-                  placeholder="コマンド名・用途で検索（例: compact, mcp）"
-                  autocomplete="off"
-                >
-                <button type="button" class="search-clear" id="cmd-search-clear" aria-label="検索語をクリア" hidden>×</button>
-              </div>
-
-              <div class="view-toggle" role="group" aria-label="表示形式切替">
-                <button type="button" class="view-btn is-active" data-cmd-view="cards" aria-pressed="true" id="view-cards-btn">カード</button>
-                <button type="button" class="view-btn" data-cmd-view="table" aria-pressed="false" id="view-table-btn">一覧表</button>
-              </div>
-            </div>
+        <div class="explorer-toolbar" role="region" aria-label="コマンド検索と絞り込み">
+          <div class="platform-tabs" id="cmd-platform-tabs" role="tablist" aria-label="対象ツール切替">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-cmd-tool="all" id="tab-all">
+              すべて <span class="tab-count" id="count-tab-all">0</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="codex" id="tab-codex">
+              <span class="platform-dot platform-dot--codex" aria-hidden="true"></span>Codex <span class="tab-count" id="count-tab-codex">0</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="claude" id="tab-claude">
+              <span class="platform-dot platform-dot--claude" aria-hidden="true"></span>Claude Code <span class="tab-count" id="count-tab-claude">0</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cmd-tool="agy" id="tab-agy">
+              <span class="platform-dot platform-dot--agy" aria-hidden="true"></span>Antigravity <span class="tab-count" id="count-tab-agy">0</span>
+            </button>
           </div>
 
-          <div class="category-chips" id="cmd-category-chips" aria-label="カテゴリで絞り込み"></div>
+          <div class="toolbar-controls">
+            <div class="search-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <label for="cmd-search-input" class="sr-only">スラッシュコマンドを検索</label>
+              <input
+                type="search"
+                id="cmd-search-input"
+                class="search-input"
+                placeholder="コマンド名・用途で検索（例: compact, mcp）"
+                autocomplete="off"
+              >
+              <button type="button" class="search-clear" id="cmd-search-clear" aria-label="検索語をクリア" hidden>×</button>
+            </div>
+
+            <div class="select-wrap">
+              <label for="cmd-category-select" class="sr-only">カテゴリで絞り込み</label>
+              <select id="cmd-category-select" class="filter-select" aria-label="カテゴリで絞り込み"></select>
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="表示形式切替">
+              <button type="button" class="view-btn is-active" data-cmd-view="cards" aria-pressed="true" id="view-cards-btn">カード</button>
+              <button type="button" class="view-btn" data-cmd-view="table" aria-pressed="false" id="view-table-btn">一覧表</button>
+            </div>
+          </div>
         </div>
 
         <div class="explorer-status">
           <span id="cmd-status-text">読み込み中…</span>
-          <button type="button" class="reset-filters-btn" id="cmd-reset-btn" hidden>すべてのフィルタを解除</button>
+          <div class="explorer-status-actions">
+            <button type="button" class="link-action-btn" id="cmd-show-all-btn" hidden>全件表示</button>
+            <button type="button" class="link-action-btn" id="cmd-reset-btn" hidden>条件をリセット</button>
+          </div>
         </div>
 
         <div id="cmd-results" aria-live="polite"></div>
+        <nav class="pagination-bar" id="cmd-pagination" aria-label="ページ送り" hidden></nav>
       </div>
     </section>
 
-    <!-- ================= Section 3: MCP Complete Guide & Live Builder ================= -->
-    <section class="section" id="mcp-guide" aria-labelledby="mcp-heading">
+    <!-- ========== VIEW 3: MCP ガイド ========== -->
+    <section class="workspace-section" id="view-mcp" role="tabpanel" aria-labelledby="nav-tab-mcp" data-section-panel="mcp" hidden>
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">03 · MODEL CONTEXT PROTOCOL</span>
-            <h2 class="section-title" id="mcp-heading">MCP（Model Context Protocol）完全解説 &amp; 設定ジェネレーター</h2>
+            <h2 class="section-title">MCP（Model Context Protocol）ガイド</h2>
             <p class="section-desc">
-              3大エージェント共通の外部ツール接続標準「MCP」の仕組み、設定ファイル形式（TOML / JSON）、コンテキスト肥大を防ぐ遅延ロード設計、OAuth・セキュリティまで解説
+              3大エージェント共通の外部ツール接続標準「MCP」の仕組み、設定ファイル形式（TOML / JSON）、コンテキスト肥大を防ぐ遅延ロード設計、OAuth・セキュリティを解説。プリセットから3ツール分の設定を同時に生成でき、管理コマンドも対照できる
             </p>
           </div>
         </div>
 
-        <!-- Clean Inline SVG Architecture Diagram -->
-        <div class="diagram-panel" aria-label="MCP アーキテクチャ概念図">
-          <svg class="diagram-svg" viewBox="0 0 1120 228" role="img" aria-label="AIエージェント（Host / Client）とローカルSTDIOおよびリモートStreamable HTTP MCPサーバーの接続構成図">
-            <defs>
-              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" opacity="0.55"/>
-              </marker>
-            </defs>
-            <!-- Host Box -->
-            <rect x="12" y="20" width="286" height="186" rx="12" fill="var(--bg-well)" stroke="var(--border-strong)" stroke-width="1.2"/>
-            <text x="30" y="47" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">MCP HOST / CLIENT</text>
-            <text x="30" y="73" font-size="15" font-weight="700" fill="var(--ink-primary)">AI コーディングエージェント</text>
-            <rect x="30" y="90" width="250" height="27" rx="6" fill="var(--codex-soft)"/>
-            <text x="42" y="108" font-size="12" font-weight="700" fill="var(--codex-ink)" font-family="var(--font-mono)">Codex · config.toml</text>
-            <rect x="30" y="124" width="250" height="27" rx="6" fill="var(--claude-soft)"/>
-            <text x="42" y="142" font-size="12" font-weight="700" fill="var(--claude-ink)" font-family="var(--font-mono)">Claude Code · .mcp.json</text>
-            <rect x="30" y="158" width="250" height="27" rx="6" fill="var(--agy-soft)"/>
-            <text x="42" y="176" font-size="12" font-weight="700" fill="var(--agy-ink)" font-family="var(--font-mono)">Antigravity · mcp_config.json</text>
-
-            <!-- Transport Layer -->
-            <line x1="300" y1="74" x2="352" y2="74" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-            <line x1="300" y1="154" x2="352" y2="154" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-
-            <rect x="358" y="32" width="268" height="76" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.2"/>
-            <text x="376" y="56" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">LOCAL TRANSPORT</text>
-            <text x="376" y="77" font-size="14" font-weight="700" fill="var(--ink-primary)">STDIO（子プロセス実行）</text>
-            <text x="376" y="96" font-size="11.5" fill="var(--ink-secondary)" font-family="var(--font-mono)">npx / uvx / python / node</text>
-
-            <rect x="358" y="120" width="268" height="76" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.2"/>
-            <text x="376" y="144" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">REMOTE TRANSPORT</text>
-            <text x="376" y="165" font-size="14" font-weight="700" fill="var(--ink-primary)">Streamable HTTP / WS</text>
-            <text x="376" y="184" font-size="11.5" fill="var(--ink-secondary)" font-family="var(--font-mono)">OAuth PKCE · CIMD · Bearer · ADC</text>
-
-            <!-- Capabilities -->
-            <line x1="628" y1="74" x2="678" y2="74" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)"/>
-            <line x1="628" y1="154" x2="678" y2="154" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)"/>
-
-            <rect x="684" y="20" width="424" height="186" rx="12" fill="var(--bg-well)" stroke="var(--border-strong)" stroke-width="1.2"/>
-            <text x="704" y="47" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">MCP SERVER PRIMITIVES</text>
-            <text x="704" y="76" font-size="13.5" font-weight="700" fill="var(--ink-primary)">1. Tools — 外部アクション実行（DB・PR・API）</text>
-            <text x="704" y="104" font-size="13.5" font-weight="700" fill="var(--ink-primary)">2. Resources — スキーマ・ログ等の読取データ</text>
-            <text x="704" y="132" font-size="13.5" font-weight="700" fill="var(--ink-primary)">3. Prompts — /mcp__server__prompt 定型指示</text>
-            <text x="704" y="160" font-size="13.5" font-weight="700" fill="var(--ink-primary)">4. UI Apps (ui://) &amp; Channels — 双方向UI・通知</text>
-            <text x="704" y="186" font-size="11.5" fill="var(--ink-muted)">GitHub / Postgres / Context7 / Notion / Sentry / Figma ...</text>
-          </svg>
+        <div class="subtabs-bar" id="mcp-subtabs" role="tablist" aria-label="MCP セクション切替">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-subtab-group="mcp" data-subtab-target="panel-mcp-builder" id="subtab-mcp-builder">
+            設定ジェネレーター
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="mcp" data-subtab-target="panel-mcp-concepts" id="subtab-mcp-concepts">
+            しくみ・運用のポイント
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="mcp" data-subtab-target="panel-mcp-cli" id="subtab-mcp-cli">
+            管理 CLI コマンド対照表
+          </button>
         </div>
 
-        <!-- Interactive Live 3-Tool MCP Config Builder -->
-        <div class="mcp-builder" id="mcp-builder">
-          <div class="mcp-builder-head">
-            <div>
-              <h3 class="mcp-builder-title">3ツール同時生成・インタラクティブ MCP 設定ビルダー</h3>
+        <!-- MCP Panel 1: Builder -->
+        <div class="subtab-panel" id="panel-mcp-builder" data-subtab-panel="mcp">
+          <div class="mcp-builder" id="mcp-builder">
+            <div class="mcp-builder-head">
+              <h3 class="mcp-builder-title">3ツール同時生成 MCP 設定ビルダー</h3>
               <p class="mcp-builder-sub">代表的なプリセットを選ぶか任意のサーバー情報を入力すると、Codex・Claude Code・Antigravity の CLI コマンドと設定ファイルを同時に生成する</p>
             </div>
-          </div>
 
-          <div class="mcp-presets" id="mcp-presets" aria-label="人気MCPサーバープリセット"></div>
+            <div class="mcp-presets" id="mcp-presets" aria-label="人気MCPサーバープリセット"></div>
 
-          <form class="mcp-form" onsubmit="return false;" aria-label="MCPサーバー設定入力フォーム">
-            <div class="form-field">
-              <label for="mcp-name">サーバー識別名</label>
-              <input type="text" id="mcp-name" value="context7" placeholder="例: github">
-            </div>
-
-            <div class="form-field">
-              <label for="mcp-transport">トランスポート方式</label>
-              <select id="mcp-transport">
-                <option value="stdio">STDIO（ローカル実行）</option>
-                <option value="http">Streamable HTTP（リモート）</option>
-              </select>
-            </div>
-
-            <div class="form-field" data-transport-only="stdio">
-              <label for="mcp-command">実行コマンド</label>
-              <input type="text" id="mcp-command" value="npx" placeholder="npx / uvx / node / python3">
-            </div>
-
-            <div class="form-field" data-transport-only="stdio">
-              <label for="mcp-args">引数（スペース区切り）</label>
-              <input type="text" id="mcp-args" value="-y @upstash/context7-mcp" placeholder="-y @scope/mcp-server">
-            </div>
-
-            <div class="form-field form-field--wide" data-transport-only="http" hidden>
-              <label for="mcp-url">リモート MCP エンドポイント URL</label>
-              <input type="url" id="mcp-url" value="https://api.example.com/mcp" placeholder="https://mcp.example.com/mcp">
-            </div>
-
-            <div class="form-field">
-              <label for="mcp-env-key">認証 / 環境変数名（任意）</label>
-              <input type="text" id="mcp-env-key" value="" placeholder="例: GITHUB_TOKEN">
-            </div>
-
-            <div class="form-field">
-              <label for="mcp-env-val">トークン / 値サンプル（任意）</label>
-              <input type="text" id="mcp-env-val" value="" placeholder="例: ghp_xxxx">
-            </div>
-          </form>
-
-          <div class="mcp-output-grid">
-            <!-- Codex Output -->
-            <div class="mcp-output-col">
-              <div class="mcp-output-col-head">
-                <span class="tool-tag tool-tag--codex">Codex</span>
-                <span class="mcp-file-path">~/.codex/config.toml</span>
+            <form class="mcp-form" onsubmit="return false;" aria-label="MCPサーバー設定入力フォーム">
+              <div class="form-field">
+                <label for="mcp-name">サーバー識別名</label>
+                <input type="text" id="mcp-name" value="context7" placeholder="例: github">
               </div>
-              <div class="code-block code-block--wrap">
-                <div class="code-block-head">
-                  <span>CLI コマンド</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-codex-cli" data-copy-label="Codex CLI コマンド">コピー</button>
+
+              <div class="form-field">
+                <label for="mcp-transport">接続方式</label>
+                <select id="mcp-transport">
+                  <option value="stdio">STDIO（ローカル実行）</option>
+                  <option value="http">Streamable HTTP（リモート）</option>
+                </select>
+              </div>
+
+              <div class="form-field" data-transport-only="stdio">
+                <label for="mcp-command">実行コマンド</label>
+                <input type="text" id="mcp-command" value="npx" placeholder="npx / uvx / node">
+              </div>
+
+              <div class="form-field" data-transport-only="stdio">
+                <label for="mcp-args">引数（スペース区切り）</label>
+                <input type="text" id="mcp-args" value="-y @upstash/context7-mcp" placeholder="-y @scope/mcp-server">
+              </div>
+
+              <div class="form-field form-field--wide" data-transport-only="http" hidden>
+                <label for="mcp-url">リモート MCP エンドポイント URL</label>
+                <input type="url" id="mcp-url" value="https://api.example.com/mcp" placeholder="https://mcp.example.com/mcp">
+              </div>
+
+              <div class="form-field">
+                <label for="mcp-env-key">認証 / 環境変数名（任意）</label>
+                <input type="text" id="mcp-env-key" value="" placeholder="例: GITHUB_TOKEN">
+              </div>
+
+              <div class="form-field">
+                <label for="mcp-env-val">トークン / 値サンプル（任意）</label>
+                <input type="text" id="mcp-env-val" value="" placeholder="例: ghp_xxxx">
+              </div>
+            </form>
+
+            <div class="mcp-output-tabs" id="mcp-output-tabs" role="tablist" aria-label="生成コード表示対象">
+              <button type="button" class="chip-btn is-active" role="tab" aria-selected="true" data-mcp-out="codex">
+                <span class="platform-dot platform-dot--codex"></span> Codex
+              </button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-mcp-out="claude">
+                <span class="platform-dot platform-dot--claude"></span> Claude Code
+              </button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-mcp-out="agy">
+                <span class="platform-dot platform-dot--agy"></span> Antigravity
+              </button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-mcp-out="all">
+                3ツール並べて表示
+              </button>
+            </div>
+
+            <div class="mcp-output-grid is-single" id="mcp-output-grid">
+              <div class="mcp-output-col" data-mcp-col="codex">
+                <div class="mcp-output-col-head">
+                  <span class="tool-tag tool-tag--codex">Codex</span>
+                  <span class="mcp-file-path">~/.codex/config.toml</span>
                 </div>
-                <pre><code id="out-codex-cli"></code></pre>
-              </div>
-              <div class="code-block">
-                <div class="code-block-head">
-                  <span>config.toml</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-codex-cfg" data-copy-label="Codex config.toml">コピー</button>
+                <div class="code-block code-block--wrap">
+                  <div class="code-block-head">
+                    <span>CLI コマンド</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-codex-cli" data-copy-label="Codex CLI コマンド">コピー</button>
+                  </div>
+                  <pre><code id="out-codex-cli"></code></pre>
                 </div>
-                <pre><code id="out-codex-cfg"></code></pre>
+                <div class="code-block">
+                  <div class="code-block-head">
+                    <span>config.toml</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-codex-cfg" data-copy-label="Codex config.toml">コピー</button>
+                  </div>
+                  <pre><code id="out-codex-cfg"></code></pre>
+                </div>
               </div>
-            </div>
 
-            <!-- Claude Code Output -->
-            <div class="mcp-output-col">
-              <div class="mcp-output-col-head">
-                <span class="tool-tag tool-tag--claude">Claude Code</span>
-                <span class="mcp-file-path">.mcp.json</span>
-              </div>
-              <div class="code-block code-block--wrap">
-                <div class="code-block-head">
-                  <span>CLI コマンド</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-claude-cli" data-copy-label="Claude Code CLI コマンド">コピー</button>
+              <div class="mcp-output-col" data-mcp-col="claude" hidden>
+                <div class="mcp-output-col-head">
+                  <span class="tool-tag tool-tag--claude">Claude Code</span>
+                  <span class="mcp-file-path">.mcp.json</span>
                 </div>
-                <pre><code id="out-claude-cli"></code></pre>
-              </div>
-              <div class="code-block">
-                <div class="code-block-head">
-                  <span>.mcp.json</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-claude-cfg" data-copy-label="Claude Code .mcp.json">コピー</button>
+                <div class="code-block code-block--wrap">
+                  <div class="code-block-head">
+                    <span>CLI コマンド</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-claude-cli" data-copy-label="Claude Code CLI コマンド">コピー</button>
+                  </div>
+                  <pre><code id="out-claude-cli"></code></pre>
                 </div>
-                <pre><code id="out-claude-cfg"></code></pre>
+                <div class="code-block">
+                  <div class="code-block-head">
+                    <span>.mcp.json</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-claude-cfg" data-copy-label="Claude Code .mcp.json">コピー</button>
+                  </div>
+                  <pre><code id="out-claude-cfg"></code></pre>
+                </div>
               </div>
-            </div>
 
-            <!-- Antigravity Output -->
-            <div class="mcp-output-col">
-              <div class="mcp-output-col-head">
-                <span class="tool-tag tool-tag--agy">Antigravity</span>
-                <span class="mcp-file-path">.agents/mcp_config.json</span>
-              </div>
-              <div class="code-block code-block--wrap">
-                <div class="code-block-head">
-                  <span>CLI コマンド</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-agy-cli" data-copy-label="Antigravity CLI コマンド">コピー</button>
+              <div class="mcp-output-col" data-mcp-col="agy" hidden>
+                <div class="mcp-output-col-head">
+                  <span class="tool-tag tool-tag--agy">Antigravity</span>
+                  <span class="mcp-file-path">.agents/mcp_config.json</span>
                 </div>
-                <pre><code id="out-agy-cli"></code></pre>
-              </div>
-              <div class="code-block">
-                <div class="code-block-head">
-                  <span>mcp_config.json</span>
-                  <button type="button" class="code-copy-btn" data-copy-target="out-agy-cfg" data-copy-label="Antigravity mcp_config.json">コピー</button>
+                <div class="code-block code-block--wrap">
+                  <div class="code-block-head">
+                    <span>CLI コマンド</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-agy-cli" data-copy-label="Antigravity CLI コマンド">コピー</button>
+                  </div>
+                  <pre><code id="out-agy-cli"></code></pre>
                 </div>
-                <pre><code id="out-agy-cfg"></code></pre>
+                <div class="code-block">
+                  <div class="code-block-head">
+                    <span>mcp_config.json</span>
+                    <button type="button" class="code-copy-btn" data-copy-target="out-agy-cfg" data-copy-label="Antigravity mcp_config.json">コピー</button>
+                  </div>
+                  <pre><code id="out-agy-cfg"></code></pre>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- MCP Deep-Dive Cards -->
-        <h3 class="subsection-title">MCP 運用で差がつく 4 つの高度な技術ポイント</h3>
-        <div class="feature-grid-2">
-          <article class="editorial-card">
-            <h3>1. コンテキスト肥大を防ぐツール遅延ロード設計</h3>
-            <p>
-              MCP サーバーを多数つなぐと数十〜数百ツールの JSON Schema が毎ターンのトークンを圧迫する。各ツールは2026年仕様でそれぞれ高度な最適化を備えている。
-            </p>
-            <ul class="editorial-list">
-              <li><strong>Antigravity（Lazy / Eager 分離）:</strong> デフォルトで全 MCP ツールをディスク（<code>~/.gemini/.../mcp/</code>）にキャッシュし、必要時のみ <code>call_mcp_tool</code> で実行。頻用ツールだけ <code>"tools": {"read_query": {"eager": true}}</code> で常時宣言化できる</li>
-              <li><strong>Claude Code（Tool Search &amp; Cache）:</strong> <code>ENABLE_TOOL_SEARCH=auto</code> で大量ツールを遅延化し <code>ToolSearch</code> で検索ロード。<code>MCP_DISCOVERY_CACHE=1</code> で初回接続待ちも省略可能</li>
-              <li><strong>Codex（フィルタ &amp; Instructions）:</strong> <code>enabled_tools</code> / <code>disabled_tools</code> で露出ツールを絞り込み、サーバー初期化時の <code>instructions</code>（先頭512文字）でツール利用方針を伝達する</li>
-            </ul>
-          </article>
+        <!-- MCP Panel 2: Concepts & Architecture -->
+        <div class="subtab-panel" id="panel-mcp-concepts" data-subtab-panel="mcp" hidden>
+          <div class="diagram-panel" aria-label="MCP アーキテクチャ概念図">
+            <svg class="diagram-svg" viewBox="0 0 1120 228" role="img" aria-label="AIエージェントとローカルSTDIOおよびリモートStreamable HTTP MCPサーバーの接続構成図">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" opacity="0.55"/>
+                </marker>
+              </defs>
+              <rect x="12" y="20" width="286" height="186" rx="12" fill="var(--bg-well)" stroke="var(--border-strong)" stroke-width="1.2"/>
+              <text x="30" y="47" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">MCP HOST / CLIENT</text>
+              <text x="30" y="73" font-size="15" font-weight="700" fill="var(--ink-primary)">AI コーディングエージェント</text>
+              <rect x="30" y="90" width="250" height="27" rx="6" fill="var(--codex-soft)"/>
+              <text x="42" y="108" font-size="12" font-weight="700" fill="var(--codex-ink)" font-family="var(--font-mono)">Codex · config.toml</text>
+              <rect x="30" y="124" width="250" height="27" rx="6" fill="var(--claude-soft)"/>
+              <text x="42" y="142" font-size="12" font-weight="700" fill="var(--claude-ink)" font-family="var(--font-mono)">Claude Code · .mcp.json</text>
+              <rect x="30" y="158" width="250" height="27" rx="6" fill="var(--agy-soft)"/>
+              <text x="42" y="176" font-size="12" font-weight="700" fill="var(--agy-ink)" font-family="var(--font-mono)">Antigravity · mcp_config.json</text>
 
-          <article class="editorial-card">
-            <h3>2. 認証・OAuth（PKCE / CIMD / DCR）とセキュリティ</h3>
-            <p>
-              リモート MCP の主流は Streamable HTTP + OAuth 2.0 PKCE へ移行し、API キーを平文設定ファイルに書かない運用が標準になっている。
-            </p>
-            <ul class="editorial-list">
-              <li><strong>CIMD &amp; DCR 自動登録:</strong> Codex と Antigravity は Client ID Metadata Document（CIMD）や Dynamic Client Registration（RFC 7591）を自動検出し、クライアント ID の手動発行なしに OAuth ログインできる</li>
-              <li><strong>Google ADC / 動的ヘッダー:</strong> Antigravity は <code>"authProviderType": "google_credentials"</code> で GCP 認証を自動付与。Claude Code は <code>headersHelper</code> スクリプトで短命トークンを接続時に動的生成できる</li>
-              <li><strong>ワークスペース信頼保護:</strong> リポジトリ内の <code>.mcp.json</code> や <code>.codex/config.toml</code> はクローン直後には自動起動されず、ユーザーの信頼承認を経て初めて接続される</li>
-            </ul>
-          </article>
+              <line x1="300" y1="74" x2="352" y2="74" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+              <line x1="300" y1="154" x2="352" y2="154" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 
-          <article class="editorial-card">
-            <h3>3. タイムアウト設計とサイレント失敗の回避</h3>
-            <p>
-              初回起動時にパッケージ取得や DB 接続を行う MCP サーバーは、デフォルトタイムアウトが短すぎると無言で接続失敗扱いになる。
-            </p>
-            <ul class="editorial-list">
-              <li><strong>Codex:</strong> <code>startup_timeout_sec</code> はデフォルト <strong>10秒</strong>、<code>tool_timeout_sec</code> は <strong>60秒</strong>。重い <code>npx</code> サーバーでは 20〜30秒へ引き上げが定石</li>
-              <li><strong>Claude Code:</strong> 環境変数 <code>MCP_TIMEOUT</code>（デフォルト 30秒）で起動待機時間を制御。長時間実行ツールは自動でバックグラウンド化または MCP Tasks として非同期処理される</li>
-              <li><strong>Antigravity:</strong> <code>timeoutSeconds</code> で接続（既定300秒）とツール実行（既定180秒）を一括指定。<code>-1</code> で無制限、ツール個別に <code>"background": "always"</code> も指定可能</li>
-            </ul>
-          </article>
+              <rect x="358" y="32" width="268" height="76" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.2"/>
+              <text x="376" y="56" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">LOCAL TRANSPORT</text>
+              <text x="376" y="77" font-size="14" font-weight="700" fill="var(--ink-primary)">STDIO（子プロセス実行）</text>
+              <text x="376" y="96" font-size="11.5" fill="var(--ink-secondary)" font-family="var(--font-mono)">npx / uvx / python / node</text>
 
-          <article class="editorial-card">
-            <h3>4. ツールを超えた MCP 拡張：UI Apps・Channels・ACP</h3>
-            <p>
-              2026年の MCP エコシステムは単純な関数呼び出しを超え、リッチ UI・プッシュ通知・エディタ相互運用まで拡張されている。
-            </p>
-            <ul class="editorial-list">
-              <li><strong>MCP Apps（Antigravity App）:</strong> ツールが <code>ui://</code> HTML リソースを返すことで、チャット内カード・サイドパネル・全画面ビューにインタラクティブ UI を描画できる（<code>/mcp-app-development</code> で開発支援）</li>
-              <li><strong>MCP Channels（Claude Code）:</strong> <code>--channels</code> と WebSocket/HTTP サーバーを組み合わせ、Telegram・Discord・Webhook からの外部イベントを進行中セッションへプッシュ通知できる</li>
-              <li><strong>エージェント自身のサーバー化:</strong> Claude Code は <code>claude mcp serve</code> で自身を他クライアントから呼べる MCP サーバーにでき、Antigravity は <code>agy acp</code> で Zed 等の外部エディタと接続する</li>
-            </ul>
-          </article>
+              <rect x="358" y="120" width="268" height="76" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.2"/>
+              <text x="376" y="144" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">REMOTE TRANSPORT</text>
+              <text x="376" y="165" font-size="14" font-weight="700" fill="var(--ink-primary)">Streamable HTTP / WS</text>
+              <text x="376" y="184" font-size="11.5" fill="var(--ink-secondary)" font-family="var(--font-mono)">OAuth PKCE · CIMD · Bearer · ADC</text>
+
+              <line x1="628" y1="74" x2="678" y2="74" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)"/>
+              <line x1="628" y1="154" x2="678" y2="154" stroke="var(--ink-secondary)" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+              <rect x="684" y="20" width="424" height="186" rx="12" fill="var(--bg-well)" stroke="var(--border-strong)" stroke-width="1.2"/>
+              <text x="704" y="47" font-size="11" font-weight="700" fill="var(--ink-muted)" font-family="var(--font-mono)">MCP SERVER PRIMITIVES</text>
+              <text x="704" y="76" font-size="13.5" font-weight="700" fill="var(--ink-primary)">1. Tools — 外部アクション実行（DB・PR・API）</text>
+              <text x="704" y="104" font-size="13.5" font-weight="700" fill="var(--ink-primary)">2. Resources — スキーマ・ログ等の読取データ</text>
+              <text x="704" y="132" font-size="13.5" font-weight="700" fill="var(--ink-primary)">3. Prompts — /mcp__server__prompt 定型指示</text>
+              <text x="704" y="160" font-size="13.5" font-weight="700" fill="var(--ink-primary)">4. UI Apps (ui://) &amp; Channels — 双方向UI・通知</text>
+              <text x="704" y="186" font-size="11.5" fill="var(--ink-muted)">GitHub / Postgres / Context7 / Notion / Sentry / Figma ...</text>
+            </svg>
+          </div>
+
+          <div class="feature-grid-2">
+            <article class="editorial-card">
+              <h3>1. コンテキスト肥大を防ぐツール遅延ロード</h3>
+              <p>
+                MCP サーバーを多数つなぐと数十〜数百ツールの JSON Schema が毎ターンのトークンを圧迫する。各ツールは2026年仕様でそれぞれ高度な最適化を備えている。
+              </p>
+              <ul class="editorial-list">
+                <li><strong>Antigravity（Lazy / Eager 分離）:</strong> デフォルトで全 MCP ツールをディスク（<code>~/.gemini/.../mcp/</code>）にキャッシュし、必要時のみ <code>call_mcp_tool</code> で実行。頻用ツールだけ <code>"tools": {"read_query": {"eager": true}}</code> で常時宣言化できる</li>
+                <li><strong>Claude Code（Tool Search &amp; Cache）:</strong> <code>ENABLE_TOOL_SEARCH=auto</code> で大量ツールを遅延化し <code>ToolSearch</code> で検索ロード。<code>MCP_DISCOVERY_CACHE=1</code> で初回接続待ちも省略可能</li>
+                <li><strong>Codex（フィルタ &amp; Instructions）:</strong> <code>enabled_tools</code> / <code>disabled_tools</code> で露出ツールを絞り込み、サーバー初期化時の <code>instructions</code>（先頭512文字）でツール利用方針を伝達する</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card">
+              <h3>2. OAuth 認証（PKCE / CIMD / DCR）とセキュリティ</h3>
+              <p>
+                リモート MCP の主流は Streamable HTTP + OAuth 2.0 PKCE へ移行し、API キーを平文設定ファイルに書かない運用が標準になっている。
+              </p>
+              <ul class="editorial-list">
+                <li><strong>CIMD &amp; DCR 自動登録:</strong> Codex と Antigravity は Client ID Metadata Document（CIMD）や Dynamic Client Registration（RFC 7591）を自動検出し、クライアント ID の手動発行なしに OAuth ログインできる</li>
+                <li><strong>Google ADC / 動的ヘッダー:</strong> Antigravity は <code>"authProviderType": "google_credentials"</code> で GCP 認証を自動付与。Claude Code は <code>headersHelper</code> スクリプトで短命トークンを接続時に動的生成できる</li>
+                <li><strong>ワークスペース信頼保護:</strong> リポジトリ内の <code>.mcp.json</code> や <code>.codex/config.toml</code> はクローン直後には自動起動されず、ユーザーの信頼承認を経て初めて接続される</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card">
+              <h3>3. タイムアウト設計とサイレント失敗の回避</h3>
+              <p>
+                初回起動時にパッケージ取得や DB 接続を行う MCP サーバーは、デフォルトタイムアウトが短すぎると無言で接続失敗扱いになる。
+              </p>
+              <ul class="editorial-list">
+                <li><strong>Codex:</strong> <code>startup_timeout_sec</code> はデフォルト <strong>10秒</strong>、<code>tool_timeout_sec</code> は <strong>60秒</strong>。重い <code>npx</code> サーバーでは 20〜30秒へ引き上げが定石</li>
+                <li><strong>Claude Code:</strong> 環境変数 <code>MCP_TIMEOUT</code>（デフォルト 30秒）で起動待機時間を制御。長時間実行ツールは自動でバックグラウンド化または MCP Tasks として非同期処理される</li>
+                <li><strong>Antigravity:</strong> <code>timeoutSeconds</code> で接続（既定300秒）とツール実行（既定180秒）を一括指定。<code>-1</code> で無制限、ツール個別に <code>"background": "always"</code> も指定可能</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card">
+              <h3>4. ツールを超えた拡張：UI Apps・Channels・ACP</h3>
+              <p>
+                2026年の MCP エコシステムは単純な関数呼び出しを超え、リッチ UI・プッシュ通知・エディタ相互運用まで拡張されている。
+              </p>
+              <ul class="editorial-list">
+                <li><strong>MCP Apps（Antigravity App）:</strong> ツールが <code>ui://</code> HTML リソースを返すことで、チャット内カード・サイドパネル・全画面ビューにインタラクティブ UI を描画できる（<code>/mcp-app-development</code> で開発支援）</li>
+                <li><strong>MCP Channels（Claude Code）:</strong> <code>--channels</code> と WebSocket/HTTP サーバーを組み合わせ、Telegram・Discord・Webhook からの外部イベントを進行中セッションへプッシュ通知できる</li>
+                <li><strong>エージェント自身のサーバー化:</strong> Claude Code は <code>claude mcp serve</code> で自身を他クライアントから呼べる MCP サーバーにでき、Antigravity は <code>agy acp</code> で Zed 等の外部エディタと接続する</li>
+              </ul>
+            </article>
+          </div>
         </div>
 
-        <h3 class="subsection-title">MCP 管理 CLI サブコマンド対照表</h3>
-        <div class="table-frame">
-          <div class="table-scroll">
-            <table class="ref-table">
-              <thead>
-                <tr>
-                  <th scope="col" class="col-axis">操作</th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex CLI</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code CLI</span></th>
-                  <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity CLI</span></th>
-                </tr>
-              </thead>
-              <tbody id="mcp-cli-tbody"></tbody>
-            </table>
+        <!-- MCP Panel 3: CLI Table -->
+        <div class="subtab-panel" id="panel-mcp-cli" data-subtab-panel="mcp" hidden>
+          <div class="table-frame">
+            <div class="table-scroll">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th scope="col" class="col-axis">操作</th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex CLI</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code CLI</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity CLI</span></th>
+                  </tr>
+                </thead>
+                <tbody id="mcp-cli-tbody"></tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-
-    <!-- ================= Section 4: Built-in Tools, Hooks, Skills, Multi-Agent ================= -->
-    <section class="section" id="architecture" aria-labelledby="arch-heading">
+    <!-- ========== VIEW 4: ツール・Hooks・Skills ========== -->
+    <section class="workspace-section" id="view-architecture" role="tabpanel" aria-labelledby="nav-tab-architecture" data-section-panel="architecture" hidden>
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">04 · EXTENSIBILITY &amp; HARNESS</span>
-            <h2 class="section-title" id="arch-heading">内蔵ツール・ライフサイクルフック・Skills・並列オーケストレーション</h2>
+            <h2 class="section-title">内蔵ツール・Hooks・Skills・並列実行</h2>
             <p class="section-desc">
               エージェント本体が持つ内蔵ツール名（権限ルールや Hook Matcher で指定する正確な識別子）、フック契約、Agent Skills 標準、並列実行アーキテクチャを整理
             </p>
           </div>
         </div>
 
-        <div class="subtabs-bar" id="arch-subtabs" role="tablist" aria-label="アーキテクチャ解説カテゴリ">
+        <div class="subtabs-bar" id="arch-subtabs" role="tablist" aria-label="拡張機構カテゴリ">
           <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-subtab-group="arch" data-subtab-target="panel-tools" id="subtab-tools">内蔵ツール一覧</button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="arch" data-subtab-target="panel-hooks" id="subtab-hooks">ライフサイクルフック</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="arch" data-subtab-target="panel-skills" id="subtab-skills">Agent Skills &amp; パス構成</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="arch" data-subtab-target="panel-multi" id="subtab-multi">マルチエージェント並列実行</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="arch" data-subtab-target="panel-skills" id="subtab-skills">Agent Skills &amp; パス</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="arch" data-subtab-target="panel-multi" id="subtab-multi">マルチエージェント並列</button>
         </div>
 
         <!-- Panel 1: Built-in Tools -->
@@ -569,14 +592,14 @@
               <button type="button" class="chip-btn" data-bt-tool="agy">Antigravity</button>
               <button type="button" class="chip-btn" data-bt-tool="codex">Codex</button>
             </div>
-            <div class="search-box" style="max-width:300px;">
+            <div class="search-box search-box--compact">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               <label for="builtin-tool-search" class="sr-only">内蔵ツールを検索</label>
               <input type="search" id="builtin-tool-search" class="search-input" placeholder="ツール名で絞り込み（例: LSP, mcp）">
             </div>
           </div>
 
-          <div class="table-frame" style="margin-bottom:22px;">
+          <div class="table-frame">
             <div class="table-scroll">
               <table class="ref-table">
                 <thead>
@@ -592,46 +615,49 @@
             </div>
           </div>
 
-          <div class="feature-grid-3">
-            <article class="editorial-card">
-              <h3>Claude Code 権限ルール構文</h3>
-              <p><code>settings.json</code> や <code>--allowedTools</code> で <code>ToolName(specifier)</code> 形式を指定する</p>
-              <div class="code-block">
-                <div class="code-block-head"><span>.claude/settings.json</span></div>
-                <pre><code>"allow": [
+          <details class="clean-details">
+            <summary>各ツールの権限ルール・サンドボックス記述例を見る</summary>
+            <div class="feature-grid-3 details-body">
+              <article class="editorial-card">
+                <h3>Claude Code 権限ルール</h3>
+                <p><code>settings.json</code> や <code>--allowedTools</code> で <code>ToolName(specifier)</code> 形式を指定する</p>
+                <div class="code-block">
+                  <div class="code-block-head"><span>.claude/settings.json</span></div>
+                  <pre><code>"allow": [
   "Bash(npm test *)",
   "Edit(/src/**)",
   "WebFetch(domain:docs.rs)",
   "mcp__github__*"
 ]</code></pre>
-              </div>
-            </article>
+                </div>
+              </article>
 
-            <article class="editorial-card">
-              <h3>Antigravity 権限ルール構文</h3>
-              <p>ファイル・コマンド・URL・ブラウザ・MCP をアクション単位で明示的に許可／拒否する</p>
-              <div class="code-block">
-                <div class="code-block-head"><span>access_grants / permissions</span></div>
-                <pre><code>read_file(/workspace/src)
+              <article class="editorial-card">
+                <h3>Antigravity 権限ルール</h3>
+                <p>ファイル・コマンド・URL・ブラウザ・MCP をアクション単位で明示的に許可／拒否する</p>
+                <div class="code-block">
+                  <div class="code-block-head"><span>access_grants / permissions</span></div>
+                  <pre><code>read_file(/workspace/src)
 write_file(/workspace/src)
 command(npm test)
 read_url(github.com)
 mcp(postgres/read_query)</code></pre>
-              </div>
-            </article>
+                </div>
+              </article>
 
-            <article class="editorial-card">
-              <h3>Codex サンドボックス &amp; 承認</h3>
-              <p>OS コンテインメント（読取専用／作業ツリー書込可）と <code>execpolicy</code> ルールを組み合わせて制御する</p>
-              <div class="code-block">
-                <div class="code-block-head"><span>~/.codex/config.toml</span></div>
-                <pre><code>sandbox_mode = "workspace-write"
+              <article class="editorial-card">
+                <h3>Codex サンドボックス &amp; 承認</h3>
+                <p>OS コンテインメント（読取専用／作業ツリー書込可）と <code>execpolicy</code> ルールを組み合わせて制御する</p>
+                <div class="code-block">
+                  <div class="code-block-head"><span>~/.codex/config.toml</span></div>
+                  <pre><code>sandbox_mode = "workspace-write"
 approval_policy = "on-request"
 # テスト評価コマンド:
 # codex execpolicy check ...</code></pre>
-              </div>
-            </article>
-          </div>
+                </div>
+              </article>
+            </div>
+          </details>
         </div>
 
         <!-- Panel 2: Lifecycle Hooks -->
@@ -642,9 +668,9 @@ approval_policy = "on-request"
                 <thead>
                   <tr>
                     <th scope="col" class="col-axis">ライフサイクル段階</th>
-                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex（hooks.json / TOML）</span></th>
-                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code（settings.json）</span></th>
-                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity（hooks.json）</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--codex"></span>Codex</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--claude"></span>Claude Code</span></th>
+                    <th scope="col"><span class="th-tool"><span class="platform-dot platform-dot--agy"></span>Antigravity</span></th>
                   </tr>
                 </thead>
                 <tbody id="hooks-tbody"></tbody>
@@ -654,7 +680,7 @@ approval_policy = "on-request"
 
           <div class="feature-grid-3">
             <article class="editorial-card">
-              <h3>Codex：編集後に MCP スキャナを自動起動</h3>
+              <h3>Codex：編集後に MCP ツール起動</h3>
               <p>Codex 独自の <code>mcp_tool</code> フックなら、ファイル編集直後に接続済み MCP サーバーへ構造化引数を直接渡せる</p>
               <div class="code-block">
                 <div class="code-block-head">
@@ -679,7 +705,7 @@ approval_policy = "on-request"
             </article>
 
             <article class="editorial-card">
-              <h3>Claude Code：<code>if</code> 条件で危険コマンド遮断</h3>
+              <h3>Claude Code：危険コマンドを遮断</h3>
               <p><code>matcher</code> と <code>if</code> の2段フィルタにより、対象コマンド時のみスクリプトを起動してオーバーヘッドを抑える</p>
               <div class="code-block">
                 <div class="code-block-head">
@@ -702,8 +728,8 @@ approval_policy = "on-request"
             </article>
 
             <article class="editorial-card">
-              <h3>Antigravity：実行前検査＆引数書換</h3>
-              <p><code>PreToolUse</code> で <code>decision</code> によるブロックだけでなく、<code>overwrite</code> で引数マージや <code>SessionStart</code> で動的コンテキスト注入が可能。</p>
+              <h3>Antigravity：編集後に自動整形</h3>
+              <p><code>PreToolUse</code> での遮断・引数書換や、<code>PostToolUse</code> での自動フォーマットに対応。</p>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>.agents/hooks.json</span>
@@ -746,7 +772,7 @@ approval_policy = "on-request"
 
           <div class="feature-grid-2">
             <article class="editorial-card">
-              <h3>オープン標準 Agent Skills（<code>SKILL.md</code>）のベストプラクティス</h3>
+              <h3>共通標準 <code>SKILL.md</code> の書き方のコツ</h3>
               <p>
                 Codex・Claude Code・Antigravity の3ツールすべてが <strong>Progressive Disclosure（段階的開示）</strong> 方式の <code>SKILL.md</code> 形式を採用している。
                 毎ターン読み込まれるのは <code>name</code> と <code>description</code> のみで、該当タスク時のみ本文や <code>references/</code> を展開するためコンテキスト効率に優れる。
@@ -759,7 +785,7 @@ approval_policy = "on-request"
             </article>
 
             <article class="editorial-card">
-              <h3>3ツール共通でそのまま使える <code>SKILL.md</code> テンプレート</h3>
+              <h3>3ツール共通 <code>SKILL.md</code> テンプレート</h3>
               <div class="code-block">
                 <div class="code-block-head">
                   <span>.agents/skills/db-migration/SKILL.md</span>
@@ -774,9 +800,9 @@ description: >-
 ---
 # Database Migration 手順
 
-1. まず `scripts/check-schema.sh --help` を確認して現行スキーマ差分を検査する。
+1. まず `scripts/check-schema.sh --help` で現行スキーマ差分を検査する。
 2. 破壊的変更（DROP COLUMN / 型縮小）が含まれる場合は必ずユーザーに確認する。
-3. 詳細なロールバック規約は `references/rollback-policy.md` を必要時のみ参照する。</code></pre>
+3. ロールバック規約は `references/rollback-policy.md` を必要時のみ参照する。</code></pre>
               </div>
             </article>
           </div>
@@ -787,31 +813,31 @@ description: >-
           <div class="feature-grid-3">
             <article class="editorial-card">
               <span class="tool-tag tool-tag--codex" style="align-self:flex-start;">Codex</span>
-              <h3>Subagents + Worktree + Cloud 並列</h3>
+              <h3>Subagents + Worktree + Cloud</h3>
               <ul class="editorial-list">
-                <li><strong>専用 Subagents:</strong> <code>.codex/agents/*.toml</code> や <code>[agents]</code> で役割ごとにモデル・推論強度・MCP を分離。</li>
-                <li><strong>Git Worktree 分離:</strong> <code>--worktree</code> や <code>/worktree</code> で独立ブランチ作業を並列実行。</li>
-                <li><strong>Command Center:</strong> <code>codex agents</code> で複数セッションを一元監視し、<code>codex queue</code> で非同期メッセージ投入。</li>
+                <li><strong>専用 Subagents：</strong> <code>.codex/agents/*.toml</code> で役割ごとにモデル・推論強度・MCP を分離。</li>
+                <li><strong>Git Worktree 分離：</strong> <code>--worktree</code> や <code>/worktree</code> で独立ブランチ作業を並列化。</li>
+                <li><strong>一元監視：</strong> <code>codex agents</code> で複数セッションを監視、<code>codex queue</code> で非同期投入。</li>
               </ul>
             </article>
 
             <article class="editorial-card">
               <span class="tool-tag tool-tag--claude" style="align-self:flex-start;">Claude Code</span>
-              <h3>Subagents・Agent Teams・<code>/batch</code></h3>
+              <h3>Subagents・Teams・<code>/batch</code></h3>
               <ul class="editorial-list">
-                <li><strong><code>/subtask</code> &amp; Agent ツール:</strong> 調査やテスト実行を独立コンテキストへ逃がし結果のみ返却。</li>
-                <li><strong><code>/batch</code> 大規模並列:</strong> リポジトリ横断の変更を 5〜30 単位へ分解し、各独立 Worktree で並列実装＋テスト＋PR作成。</li>
-                <li><strong>クロスセッション通信:</strong> <code>/list-agents</code>・<code>SendMessage</code> でローカル／クラウド／Remote Control セッション間連携。</li>
+                <li><strong><code>/subtask</code>：</strong> 調査やテストを独立コンテキストへ逃がして結果だけ返却。</li>
+                <li><strong><code>/batch</code> 並列実行：</strong> 横断変更を 5〜30 単位に分解し、独立 Worktree で並列実装＋PR作成。</li>
+                <li><strong>セッション間連携：</strong> <code>/list-agents</code>・<code>SendMessage</code> で複数セッション間を協調。</li>
               </ul>
             </article>
 
             <article class="editorial-card">
               <span class="tool-tag tool-tag--agy" style="align-self:flex-start;">Antigravity</span>
-              <h3>Swarms・Teamwork・Dynamic Workflows</h3>
+              <h3>Swarms・Teamwork・Workflows</h3>
               <ul class="editorial-list">
-                <li><strong><code>/swarm</code> 共有ボード協調:</strong> 最大10体のワーカーと Verifier が共有メッセージボード上で分担・相互検証（<code>Alt+S</code> で監視）。</li>
-                <li><strong><code>/run-workflow</code> Python 制御:</strong> エージェント自身が <code>parallel()</code> / <code>pipeline()</code> を組む Python スクリプトを生成し、構造化 JSON で集約。</li>
-                <li><strong><code>/teamwork</code> 長期自律チーム:</strong> センチネル＋オーケストレーター構成で長期プロジェクトを継続推進。</li>
+                <li><strong><code>/swarm</code> 共有ボード：</strong> 最大10体のワーカーと Verifier がボード上で分担・相互検証。</li>
+                <li><strong><code>/run-workflow</code>：</strong> <code>parallel()</code> / <code>pipeline()</code> を組む Python スクリプトを動的生成。</li>
+                <li><strong><code>/teamwork</code>：</strong> 長期プロジェクトを自律的に継続推進するチーム構成。</li>
               </ul>
             </article>
           </div>
@@ -819,22 +845,22 @@ description: >-
       </div>
     </section>
 
-    <!-- ================= Section 5: CLI Subcommands, Flags & Shortcuts ================= -->
-    <section class="section" id="cli-shortcuts" aria-labelledby="cli-heading">
+    <!-- ========== VIEW 5: CLI・ショートカット ========== -->
+    <section class="workspace-section" id="view-cli" role="tabpanel" aria-labelledby="nav-tab-cli" data-section-panel="cli" hidden>
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">05 · CLI &amp; KEYBINDINGS</span>
-            <h2 class="section-title" id="cli-heading">CLI サブコマンド・起動フラグ &amp; ショートカット完全対照</h2>
+            <h2 class="section-title">CLI サブコマンド・CI 実行例・ショートカット</h2>
             <p class="section-desc">
               ターミナルからの起動オプション、CI/CD で使えるヘッドレス・JSON Schema 出力、TUI 操作を加速するキーボードショートカットを一覧化
             </p>
           </div>
         </div>
 
-        <div class="subtabs-bar" id="cli-subtabs" role="tablist" aria-label="CLIとショートカット切替">
+        <div class="subtabs-bar" id="cli-subtabs" role="tablist" aria-label="CLI・ショートカット切替">
           <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-subtab-group="cli" data-subtab-target="panel-cli-cmds" id="subtab-cli-cmds">CLI サブコマンド &amp; フラグ</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="cli" data-subtab-target="panel-shortcuts" id="subtab-shortcuts">キーボードショートカット対照表</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="cli" data-subtab-target="panel-cli-ci" id="subtab-cli-ci">CI / ヘッドレス実行例</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-subtab-group="cli" data-subtab-target="panel-shortcuts" id="subtab-shortcuts">キーボードショートカット</button>
         </div>
 
         <!-- Panel A: CLI Subcommands & Flags -->
@@ -848,7 +874,7 @@ description: >-
             </div>
           </div>
 
-          <div class="table-frame" style="margin-bottom:24px;">
+          <div class="table-frame">
             <div class="table-scroll">
               <table class="ref-table">
                 <thead>
@@ -863,48 +889,65 @@ description: >-
               </table>
             </div>
           </div>
+        </div>
 
-          <h3 class="subsection-title">CI / スクリプト向け ヘッドレス実行チートシート</h3>
+        <!-- Panel B: CI / Headless Cheatsheet -->
+        <div class="subtab-panel" id="panel-cli-ci" data-subtab-panel="cli" hidden>
           <div class="feature-grid-3">
-            <div class="code-block">
-              <div class="code-block-head">
-                <span>Codex（codex exec / review）</span>
-                <button type="button" class="code-copy-btn" data-copy-target="ci-codex" data-copy-label="Codex CI コマンド">コピー</button>
-              </div>
-              <pre><code id="ci-codex"># 非対話実行＋Worktree分離
+            <article class="editorial-card">
+              <span class="tool-tag tool-tag--codex" style="align-self:flex-start;">Codex</span>
+              <h3><code>codex exec</code> / <code>review</code></h3>
+              <p>Worktree 分離での自動修正や、ブランチ差分の非対話コードレビューに向く</p>
+              <div class="code-block">
+                <div class="code-block-head">
+                  <span>bash</span>
+                  <button type="button" class="code-copy-btn" data-copy-target="ci-codex" data-copy-label="Codex CI コマンド">コピー</button>
+                </div>
+                <pre><code id="ci-codex"># 非対話実行＋Worktree分離
 codex exec --worktree "型エラーを修正してテスト実行"
 
 # PR差分を非対話コードレビュー
 codex review --base main</code></pre>
-            </div>
-
-            <div class="code-block">
-              <div class="code-block-head">
-                <span>Claude Code（claude -p）</span>
-                <button type="button" class="code-copy-btn" data-copy-target="ci-claude" data-copy-label="Claude Code CI コマンド">コピー</button>
               </div>
-              <pre><code id="ci-claude"># パイプ入力＋JSON構造化＋予算上限
+            </article>
+
+            <article class="editorial-card">
+              <span class="tool-tag tool-tag--claude" style="align-self:flex-start;">Claude Code</span>
+              <h3><code>claude -p</code>（パイプ＆予算上限）</h3>
+              <p>標準入力パイプ・JSON 出力・コスト上限指定を組み合わせた CI 自動化に向く</p>
+              <div class="code-block">
+                <div class="code-block-head">
+                  <span>bash</span>
+                  <button type="button" class="code-copy-btn" data-copy-target="ci-claude" data-copy-label="Claude Code CI コマンド">コピー</button>
+                </div>
+                <pre><code id="ci-claude"># パイプ入力＋JSON構造化＋予算上限
 git diff | claude -p --bare \
   --output-format json \
   --max-budget-usd 1.50 \
   "重大なバグのみJSONで報告して"</code></pre>
-            </div>
-
-            <div class="code-block">
-              <div class="code-block-head">
-                <span>Antigravity（agy -p）</span>
-                <button type="button" class="code-copy-btn" data-copy-target="ci-agy" data-copy-label="Antigravity CI コマンド">コピー</button>
               </div>
-              <pre><code id="ci-agy"># Sandbox＋JSON Schema強制出力
+            </article>
+
+            <article class="editorial-card">
+              <span class="tool-tag tool-tag--agy" style="align-self:flex-start;">Antigravity</span>
+              <h3><code>agy -p</code>（JSON Schema 強制）</h3>
+              <p>サンドボックス実行と JSON Schema による厳格な構造化出力をそのまま CI へ組み込める</p>
+              <div class="code-block">
+                <div class="code-block-head">
+                  <span>bash</span>
+                  <button type="button" class="code-copy-btn" data-copy-target="ci-agy" data-copy-label="Antigravity CI コマンド">コピー</button>
+                </div>
+                <pre><code id="ci-agy"># Sandbox＋JSON Schema強制出力
 agy -p --sandbox \
   --output-format json \
   --json-schema ./schema.json \
   "セキュリティ監査レポートを生成"</code></pre>
-            </div>
+              </div>
+            </article>
           </div>
         </div>
 
-        <!-- Panel B: Keyboard Shortcuts -->
+        <!-- Panel C: Keyboard Shortcuts -->
         <div class="subtab-panel" id="panel-shortcuts" data-subtab-panel="cli" hidden>
           <div class="table-frame">
             <div class="table-scroll">
@@ -925,113 +968,121 @@ agy -p --sandbox \
       </div>
     </section>
 
-    <!-- ================= Section 6: Migration & Practical Playbook ================= -->
-    <section class="section" id="migration" aria-labelledby="migration-heading">
+    <!-- ========== VIEW 6: 使い分け・移行 ========== -->
+    <section class="workspace-section" id="view-migration" role="tabpanel" aria-labelledby="nav-tab-migration" data-section-panel="migration" hidden>
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">06 · PRACTICAL PLAYBOOK</span>
-            <h2 class="section-title" id="migration-heading">設定の相互移行と 3ツール使い分け実践ガイド</h2>
-            <p class="section-desc">
-              2026年現在、<code>AGENTS.md</code>・<code>.agents/skills/</code>・Streamable HTTP MCP の3層で互換性が急速に進んでいる。複数ツールを併用・移行する最短構成をまとめた
-            </p>
+        <div class="reading-column">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">設定の相互移行と 3ツール使い分けガイド</h2>
+              <p class="section-desc">
+                2026年現在、<code>AGENTS.md</code>・<code>.agents/skills/</code>・Streamable HTTP MCP の3層で互換性が急速に進んでいる。複数ツールを併用・移行する最短構成をまとめた
+              </p>
+            </div>
           </div>
-        </div>
 
-        <div class="feature-grid-3">
-          <article class="editorial-card">
-            <h3>1. 共通資産を1箇所で管理する設計</h3>
-            <p>
-              リポジトリ直下に <strong><code>.agents/skills/</code></strong> と <strong><code>AGENTS.md</code></strong> を整備すると、Codex と Antigravity はそのまま読み込み、Claude Code でも <code>/import</code> やシンボリックリンク・<code>CLAUDE.md</code> からの参照で二重管理を防げる。
-            </p>
-            <ul class="editorial-list">
-              <li>Codex → Claude Code 移行：<code>claude import codex --dry-run</code></li>
-              <li>Claude Code → Codex 移行：Codex 内で <code>/import</code></li>
-              <li>Claude Code → Antigravity 移行：App 内の Migrate from Claude Code で MCP・Skills・Rules を一括変換</li>
-            </ul>
-          </article>
+          <div class="reading-stack">
+            <article class="editorial-card">
+              <h3>1. 共通資産を1箇所で管理する</h3>
+              <p>
+                リポジトリ直下に <strong><code>.agents/skills/</code></strong> と <strong><code>AGENTS.md</code></strong> を整備すると、Codex と Antigravity はそのまま読み込み、Claude Code でも <code>/import</code> やシンボリックリンク・<code>CLAUDE.md</code> からの参照で二重管理を防げる。
+              </p>
+              <ul class="editorial-list">
+                <li><strong>Codex → Claude Code：</strong> <code>claude import codex --dry-run</code> で設定差分を確認してから取り込み</li>
+                <li><strong>Claude Code → Codex：</strong> Codex 内で <code>/import</code> を実行</li>
+                <li><strong>Claude Code → Antigravity：</strong> App 内の Migrate from Claude Code で MCP・Skills・Rules を一括変換</li>
+              </ul>
+            </article>
 
-          <article class="editorial-card">
-            <h3>2. シーン別・おすすめの使い分け指針</h3>
-            <ul class="editorial-list">
-              <li><strong>堅牢な差分レビュー＆TOML統一管理：</strong> Codex の <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが向く。</li>
-              <li><strong>細粒度 Hooks・CI 自動化・大規模一括移行：</strong> Claude Code の <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が向く。</li>
-              <li><strong>仕様詰め・実ブラウザ検証・大規模並列設計：</strong> Antigravity の <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が向く。</li>
-            </ul>
-          </article>
+            <article class="editorial-card">
+              <h3>2. シーン別・おすすめの使い分け</h3>
+              <ul class="editorial-list">
+                <li><strong>堅牢な差分レビュー＆TOML統一管理（Codex）：</strong> <code>codex review</code>・<code>--approve-for-me</code>・Desktop 差分パネル＋<code>mcp_tool</code> フックが向く。</li>
+                <li><strong>細粒度 Hooks・CI 自動化・大規模一括移行（Claude Code）：</strong> <code>/batch</code>・<code>/security-review</code>・HTTP/Prompt Hooks・<code>claude -p --max-budget-usd</code> が向く。</li>
+                <li><strong>仕様詰め・実ブラウザ検証・大規模並列設計（Antigravity）：</strong> <code>/grill-me</code>・<code>/browser</code>・<code>/swarm</code>・<code>/run-workflow</code>・MCP Apps UI が向く。</li>
+              </ul>
+            </article>
 
-          <article class="editorial-card">
-            <h3>3. 3ツール併用を加速するワークスペース運用</h3>
-            <p>
-              設計図（マインドマップ）や仕様メモを手元に置きつつ、タスクの特性に応じて <strong>Claude Code・Codex CLI・Antigravity CLI</strong> を切り替えて並列稼働させる開発スタイルが主流。
-            </p>
-          </article>
+            <article class="editorial-card">
+              <h3>3. 複数ツール併用時の運用チェックリスト</h3>
+              <ul class="editorial-list">
+                <li><strong>シークレットは設定ファイルに直書きしない：</strong> 環境変数参照や OAuth（PKCE / CIMD）を使い、リポジトリ共有時の漏洩を防ぐ</li>
+                <li><strong>作業ブランチを分離する：</strong> 並列稼働させる場合は Git Worktree（<code>--worktree</code> 等）で競合を防ぐ</li>
+                <li><strong>スキル記述は短く保つ：</strong> どのツールでも説明文がコンテキストを消費するため、手順の詳細は <code>references/</code> へ分ける</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <aside class="pr-strip" aria-label="広告 HisatorNotebook" id="pr-banner-end">
-    <div class="container">
-      <div class="pr-strip-card">
-        <div class="pr-strip-left">
-          <img class="pr-icon" src="./assets/images/hisator-icon.png" width="44" height="44" alt="" decoding="async">
-          <div class="pr-strip-copy">
-            <div class="pr-strip-meta">
-              <span class="pr-badge">PR</span>
-              <span class="pr-domain">広告</span>
-            </div>
-            <span class="pr-strip-title">HisatorNotebook</span>
-            <span class="pr-strip-desc">マインドマップ・ノート・PDF・AI を 1 つのアプリに（Windows / Android）</span>
-          </div>
-        </div>
-        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" class="pr-cta" id="pr-cta-end">公式サイト ↗</a>
-      </div>
+  <aside class="ad-slot" id="ad-slot" aria-label="広告 HisatorNotebook">
+    <span class="ad-slot-label">広告</span>
+    <img class="ad-slot-logo" src="./ad/hisator-logo.webp" width="32" height="32" alt="" decoding="async">
+    <div class="ad-slot-text">
+      <p class="ad-slot-name">HisatorNotebook</p>
+      <p class="ad-slot-desc">マインドマップ・ノート・PDF・AI を 1 つのアプリに（Windows / Android）</p>
     </div>
+    <a class="ad-btn ad-btn-secondary ad-slot-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">公式サイト ↗</a>
   </aside>
 
-  <!-- ================= Footer ================= -->
+  <!-- ================= Clean Footer + Visitor Counter ================= -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="#top" class="brand" style="margin-bottom:10px;">
-            <span class="brand-mark" aria-hidden="true">&gt;_</span>
-            <span>
-              <span class="brand-title">AI CLI 徹底リファレンス</span>
-              <span class="brand-sub">Codex · Claude Code · Antigravity</span>
-            </span>
-          </a>
-          <p class="section-desc" style="font-size:13px;">
-            OpenAI Codex、Anthropic Claude Code、Google Antigravity のスラッシュコマンド・MCP・内蔵ツール・Hooks・Skills・CLI仕様を横断的に整理した非公式日本語リファレンス。
-          </p>
-        </div>
-
-        <div>
-          <h3 class="footer-heading">公式ドキュメント</h3>
-          <ul class="footer-links">
-            <li><a href="https://developers.openai.com/codex/cli" target="_blank" rel="noopener noreferrer">OpenAI Codex Docs ↗</a></li>
-            <li><a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer">Anthropic Claude Code Docs ↗</a></li>
-            <li><a href="https://antigravity.google/docs/cli/reference/" target="_blank" rel="noopener noreferrer">Google Antigravity Docs ↗</a></li>
-            <li><a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">Model Context Protocol (MCP) ↗</a></li>
-          </ul>
-        </div>
-
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">
+          <span class="brand-mark brand-mark--sm" aria-hidden="true">&gt;_</span>
+          <span>AI CLI リファレンス</span>
+        </span>
+        <span class="footer-visitors" id="footer-visitors" hidden>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          <span>来客数</span>
+          <span class="footer-visitors-count" id="footer-visitors-count"></span>
+        </span>
       </div>
 
-      <div class="footer-bottom">
-        <span>最終検証：2026年12月 公式ドキュメント基準 · 非公式リファレンスサイト</span>
-        <span>各製品名・商標は OpenAI / Anthropic / Google に帰属</span>
-        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="footer-license-btn" data-open-license>広告非表示</button>
+        <a href="https://developers.openai.com/codex/cli" target="_blank" rel="noopener noreferrer" class="footer-link">Codex Docs ↗</a>
+        <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer" class="footer-link">Claude Code Docs ↗</a>
+        <a href="https://antigravity.google/docs/cli/reference/" target="_blank" rel="noopener noreferrer" class="footer-link">Antigravity Docs ↗</a>
+        <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer" class="footer-link">MCP ↗</a>
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" class="footer-link">HisatorNotebook (PR)</a>
       </div>
     </div>
+    <div class="container footer-meta">
+      <span>最終検証：2026年12月 公式ドキュメント基準 · 非公式日本語リファレンス</span>
+      <span>各製品名・商標は OpenAI / Anthropic / Google に帰属</span>
+    </div>
   </footer>
+
+  <!-- ================= Dialog: 広告非表示（HisatorNotebook 利用者 ID） ================= -->
+  <div class="modal-overlay" id="dialog-adfree" role="dialog" aria-modal="true" aria-labelledby="dialog-adfree-title" hidden>
+    <div class="modal-panel adfree-modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-adfree-title" tabindex="-1">広告非表示</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="adfree-dialog-body"></div>
+    </div>
+  </div>
 
   <!-- Toast for 1-click copy feedback -->
   <div class="toast" id="copy-toast" role="status" aria-live="polite"></div>
 
   <script src="./js/data-commands.js" defer></script>
   <script src="./js/data-mcp-tools.js" defer></script>
+  <script src="./js/license.js" defer></script>
   <script src="./js/app.js" defer></script>
 </body>
 </html>
