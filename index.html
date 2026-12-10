@@ -815,7 +815,7 @@ description: >-
               <span class="tool-tag tool-tag--codex" style="align-self:flex-start;">Codex</span>
               <h3>Subagents + Worktree + Cloud</h3>
               <ul class="editorial-list">
-                <li><strong>専用 Subagents：</strong> <code>.codex/agents/*.toml</code> で役割ごとにモデル・推論強度・MCP を分離。</li>
+                <li><strong>専用 Subagents：</strong> <code>.codex/agents/*.toml</code> や <code>[agents]</code> で役割ごとにモデル・推論強度・MCP を分離。</li>
                 <li><strong>Git Worktree 分離：</strong> <code>--worktree</code> や <code>/worktree</code> で独立ブランチ作業を並列化。</li>
                 <li><strong>一元監視：</strong> <code>codex agents</code> で複数セッションを監視、<code>codex queue</code> で非同期投入。</li>
               </ul>
@@ -825,9 +825,9 @@ description: >-
               <span class="tool-tag tool-tag--claude" style="align-self:flex-start;">Claude Code</span>
               <h3>Subagents・Teams・<code>/batch</code></h3>
               <ul class="editorial-list">
-                <li><strong><code>/subtask</code>：</strong> 調査やテストを独立コンテキストへ逃がして結果だけ返却。</li>
-                <li><strong><code>/batch</code> 並列実行：</strong> 横断変更を 5〜30 単位に分解し、独立 Worktree で並列実装＋PR作成。</li>
-                <li><strong>セッション間連携：</strong> <code>/list-agents</code>・<code>SendMessage</code> で複数セッション間を協調。</li>
+                <li><strong><code>/subtask</code>・Agent ツール：</strong> 調査やテストを独立コンテキストへ逃がして結果だけ返却。</li>
+                <li><strong><code>/batch</code> 並列実行：</strong> 横断変更を 5〜30 単位に分解し、独立 Worktree で並列実装＋テスト＋PR作成。</li>
+                <li><strong>セッション間連携：</strong> <code>/list-agents</code>・<code>SendMessage</code> でローカル／クラウド／Remote Control のセッション間を協調。</li>
               </ul>
             </article>
 
@@ -835,9 +835,9 @@ description: >-
               <span class="tool-tag tool-tag--agy" style="align-self:flex-start;">Antigravity</span>
               <h3>Swarms・Teamwork・Workflows</h3>
               <ul class="editorial-list">
-                <li><strong><code>/swarm</code> 共有ボード：</strong> 最大10体のワーカーと Verifier がボード上で分担・相互検証。</li>
-                <li><strong><code>/run-workflow</code>：</strong> <code>parallel()</code> / <code>pipeline()</code> を組む Python スクリプトを動的生成。</li>
-                <li><strong><code>/teamwork</code>：</strong> 長期プロジェクトを自律的に継続推進するチーム構成。</li>
+                <li><strong><code>/swarm</code> 共有ボード：</strong> 最大10体のワーカーと Verifier がボード上で分担・相互検証（<code>Alt+S</code> で監視）。</li>
+                <li><strong><code>/run-workflow</code>：</strong> <code>parallel()</code> / <code>pipeline()</code> を組む Python スクリプトを動的生成し、構造化 JSON で集約。</li>
+                <li><strong><code>/teamwork</code>：</strong> センチネル＋オーケストレーター構成で長期プロジェクトを自律的に継続推進。</li>
               </ul>
             </article>
           </div>
